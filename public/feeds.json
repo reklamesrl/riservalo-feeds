@@ -1,7 +1,34 @@
 {
-  "generated": "2026-11-28T15:08:53.305087+00:00",
+  "generated": "2026-11-28T23:25:18.244020+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Cappuccino fatto in casa: gli errori da evitare, dalla scelta del latte alla temperatura perfetta",
+        "description": "Scopri gli errori principali nel cappuccino domestico: dalla scelta del latte freddo alla temperatura giusta tra 60-62°C per una schiuma stabile e cremosa.…",
+        "link": "https://www.gustoblog.it/2026/11/28/errori-cappuccino-fatto-casa/",
+        "pubDate": "2026-11-28T22:22:04+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Pane, ricotta e cioccolato: la merenda golosa che si prepara in 10 minuti e nutre davvero",
+        "description": "Scopri come preparare il pane ricotta e cioccolato, una merenda semplice e nutriente pronta in pochi minuti con soli tre ingredienti.…",
+        "link": "https://www.gustoblog.it/2026/11/28/pane-ricotta-cioccolato-merenda/",
+        "pubDate": "2026-11-28T17:43:01+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Illuminanti, oli glitter e smalti luminosi: i prodotti beauty per un look scintillante durante le feste",
+        "description": "Dagli illuminanti agli smalti glitter, cinque prodotti per dare una marcia in più al beauty look di dicembre. Perché durante le feste un po' di luminosità non g…",
+        "link": "https://www.stylosophy.it/articolo/illuminanti-oli-glitter-e-smalti-luminosi-i-prodotti-beauty-per-un-look-scintillante-durante-le-feste/254496/",
+        "pubDate": "2026-11-28T15:30:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Patate classiche o patate dolci? Ecco come scegliere in base ai tuoi obiettivi nutrizionali",
         "description": "Scopri le differenze tra patate classiche e patate dolci: calorie, indice glicemico, vitamine e minerali per scelte consapevoli a dieta.…",
@@ -21,6 +48,15 @@
         "source": "Stylosophy"
       },
       {
+        "title": "Alla prima vendemmia i cinghiali gli mangiano l’uva. Oggi producono vino in un angolo dimenticato dell’Umbria",
+        "description": "Niccolò Zavattoni e Linda Casadei hanno recuperato due ettari di vigna ad alberello a Calvi dell'Umbria, dove oggi producono cinque vini…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/podere-lucagnolo-vino-calvi-umbria-niccolo-linda/",
+        "pubDate": "2026-11-28T13:10:23+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
         "title": "Dazi Usa: il Prosecco paga, lo Champagne no",
         "description": "Una proposta dell'ufficio del Rappresentante per il Commercio degli Stati Uniti prevede un aumento dei dazi per le bollicine italiane e non solo, ma lo Champagn…",
         "link": "https://www.dissapore.com/notizie/dazi-usa-il-prosecco-paga-lo-champagne-no/",
@@ -37,6 +73,15 @@
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
+      },
+      {
+        "title": "Come cambia la pasticceria italiana. Il nuovo mensile del Gambero Rosso",
+        "description": "La nostra rivista mensile,, in edicola dal 1° dicembre, celebra i 40 anni della testata con un focus su Gino Fabbri e la pasticceria. Da non perdere, poi, i gra…",
+        "link": "https://www.gamberorosso.it/notizie/mensile/gambero-rosso-dicembre-2026/",
+        "pubDate": "2026-11-28T11:03:45+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       },
       {
         "title": "L’Italia delle DOP ha un nuovo motore, ed è il formaggio",
@@ -93,6 +138,24 @@
         "source": "Gambero Rosso"
       },
       {
+        "title": "Choker mania: sono loro l’accessorio indispensabile per un inverno da vera cool girl",
+        "description": "Gli accessori sono da sempre una parte integrante e importantissima dei nostri look. Orecchini, collane, anelli, braccialetti, spille e chi più ne ha più ne met…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/choker-collana-donna-argento-oro-perle-strass-velluto-zara-mango-bijoux-1017462",
+        "pubDate": "2026-11-28T07:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_chocker.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Come svoltare un look total grey? Ce lo insegna Gwyneth Paltrow che lo abbina al burgundy e alla pelle nera per un tocco grintoso",
+        "description": "Il quiet luxury secondo Gwyneth Paltrow? Rigoroso ma con un twist! Bastano un tocco bordeaux ai piedi e una giacca in pelle lucida per trasformare un completo g…",
+        "link": "https://www.grazia.it/moda/get-the-look/come-abbinare-il-grigio-a-50-anni-gwyneth-paltrow-look-abbinamenti-giacca-di-pelle-vestirsi-bene-donne-over-cinquanta-1017809",
+        "pubDate": "2026-11-28T06:30:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/gwyneth-apertura.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
         "title": "Zuppe cremose in casa: gli ingredienti e i trucchi per trasformarle da semplici a irresistibili",
         "description": "Scopri come rendere le zuppe cremose e avvolgenti con tecniche professionali: amidi naturali, brodi, mantecatura e leganti che trasformano una zuppa liquida in …",
         "link": "https://www.gustoblog.it/2026/11/28/zuppe-cremose-tecniche-ingredienti/",
@@ -118,72 +181,18 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "Vite apre un laboratorio di grandi lievitati con Pietro Marchi",
-        "description": "Vite amplia il proprio progetto gastronomico con l&#8217;apertura di un nuovo laboratorio dedicato ai grandi lievitati, realizzato insieme a Pietro Marchi, pres…",
-        "link": "https://www.winemag.it/vite-apre-un-laboratorio-di-grandi-lievitati-con-pietro-marchi/",
-        "pubDate": "2026-11-28T05:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Secondi piatti vegetariani: cotolette di funghi e torta di patate, due ricette facili da portare in tavola",
-        "description": "Due ricette di secondi piatti vegetariani a base di funghi: cotolette croccanti con purè di cavolfiore e torta di patate ai funghi, piatti sostanziosi e nutrien…",
-        "link": "https://www.gustoblog.it/2026/11/28/secondi-piatti-vegetariani-funghi-patate/",
-        "pubDate": "2026-11-28T01:48:45+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "La crisi del vino c’è davvero? La verità dei Vignaioli indipendenti FIVI",
-        "description": "Il Mercato dei Vini dei Vignaioli Indipendenti 2026 ha visto un aumento di presenze e interesse, suggerendo che una parte dei consumatori è ancora disposta a sp…",
-        "link": "https://www.winemag.it/crisi-vino-davvero-verita-vignaioli-indipendenti-fivi-mercato-2026/",
-        "pubDate": "2026-11-28T01:10:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Elezioni ONAV, l’appello: «Abbassiamo i toni e saremo ancora una famiglia»",
-        "description": "«Ma che vino stiamo bevendo? Sarà mica un vino annacquato, adulterato o addirittura avvelenato?». È con una metafora enologica che la delegazione di Chieti dell…",
-        "link": "https://www.winemag.it/elezioni-onav-2026-appello-chieti-polemiche-grassini-frassineti/",
-        "pubDate": "2026-11-27T23:18:45+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Gnocchi: 5 condimenti cremosi perfetti per l’autunno",
-        "description": "Scopri i migliori condimenti gnocchi autunno: da cavolo viola e pecorino a salsiccia e radicchio. Ricette cremose e comfort food in 25-35 minuti.…",
-        "link": "https://www.gustoblog.it/2026/11/27/condimenti-gnocchi-autunno-ricette/",
-        "pubDate": "2026-11-27T22:39:51+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Antipasti e finger food per le feste: tre ricette facili da preparare oggi in casa",
-        "description": "Scopri antipasti finger food per le feste: cannoli di pancarré, tartine di polenta, fagottini ai broccoli e involtini di patate. Ricette facili da preparare in …",
-        "link": "https://www.gustoblog.it/2026/11/27/antipasti-finger-food-feste-ricette/",
-        "pubDate": "2026-11-27T22:00:49+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Panettoncini con mandarino candito e rosmarino: i lievitati festivi che si preparano in casa per regalare",
-        "description": "Scopri come preparare panettoncini artigianali con mandarino candito e rosmarino. Ricetta lievitata a più fasi, perfetta come regalo natalizio.…",
-        "link": "https://www.gustoblog.it/2026/11/27/panettoncini-ricetta-mandarino-rosmarino/",
-        "pubDate": "2026-11-27T21:40:08+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
       }
     ],
     "moda": [
+      {
+        "title": "Illuminanti, oli glitter e smalti luminosi: i prodotti beauty per un look scintillante durante le feste",
+        "description": "Dagli illuminanti agli smalti glitter, cinque prodotti per dare una marcia in più al beauty look di dicembre. Perché durante le feste un po' di luminosità non g…",
+        "link": "https://www.stylosophy.it/articolo/illuminanti-oli-glitter-e-smalti-luminosi-i-prodotti-beauty-per-un-look-scintillante-durante-le-feste/254496/",
+        "pubDate": "2026-11-28T15:30:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Gaia brilla sul red carpet del GQ Men Of The Year con meraviglioso un abito lungo scintillante",
         "description": "Gaia sul red carpet del GQ Men Of The Year sfoggia un meraviglioso un abito lungo scintillante.…",
@@ -192,6 +201,24 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Choker mania: sono loro l’accessorio indispensabile per un inverno da vera cool girl",
+        "description": "Gli accessori sono da sempre una parte integrante e importantissima dei nostri look. Orecchini, collane, anelli, braccialetti, spille e chi più ne ha più ne met…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/choker-collana-donna-argento-oro-perle-strass-velluto-zara-mango-bijoux-1017462",
+        "pubDate": "2026-11-28T07:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_chocker.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Come svoltare un look total grey? Ce lo insegna Gwyneth Paltrow che lo abbina al burgundy e alla pelle nera per un tocco grintoso",
+        "description": "Il quiet luxury secondo Gwyneth Paltrow? Rigoroso ma con un twist! Bastano un tocco bordeaux ai piedi e una giacca in pelle lucida per trasformare un completo g…",
+        "link": "https://www.grazia.it/moda/get-the-look/come-abbinare-il-grigio-a-50-anni-gwyneth-paltrow-look-abbinamenti-giacca-di-pelle-vestirsi-bene-donne-over-cinquanta-1017809",
+        "pubDate": "2026-11-28T06:30:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/gwyneth-apertura.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Val di Non, quando l’inverno diventa racconto tra neve, borghi e castelli",
@@ -311,24 +338,6 @@
         "source": "Grazia"
       },
       {
-        "title": "Cecilie Bahnsen x Uniqlo: la poesia delle cose semplici",
-        "description": "Un ricamo floreale, una palette di colori delicati, la leggerezza di un dettaglio romantico anche nel più essenziale dei capi quotidiani. È il linguaggio esteti…",
-        "link": "https://www.grazia.it/moda/news-moda/cecilie-bahnsen-uniqlo-seconda-collaborazione-1016987",
-        "pubDate": "2026-11-25T07:51:35+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/cover-articolo.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "5 look per la party season da sfoggiare a 40 anni e oltre",
-        "description": "Ebbene sì: it’s tiiime! La party season è alle porte e tra cene, cocktail, ritrovi con gli amici e brindisi di ogni sorta, l’agenda si sta riempiendo a vista d’…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/come-vestirsi-a-40-anni-natale-capodanno-look-eleganti-party-abbinamenti-outfit-over-quaranta-holiday-season-1016808",
-        "pubDate": "2026-11-25T06:30:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_DESKTOP_party_season_40.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "I trattamenti pre-shampoo per capelli rigenerati, lucenti e forti tutto l’inverno",
         "description": "Un gesto in più che fa la differenza: il pre-shampoo diventa l’alleato segreto per capelli più forti, setosi e luminosi anche nei mesi più freddi. Scopri come t…",
         "link": "https://www.stylosophy.it/articolo/i-trattamenti-pre-shampoo-per-capelli-rigenerati/241874/",
@@ -354,18 +363,27 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "Hailey Bieber festeggia i suoi 30 anni con un total Look firmato Roberto Cavalli",
-        "description": "Hailey Bieber, per i suoi 30 anni. sfoggia un total Look firmato Roberto Cavalli.…",
-        "link": "https://www.stylosophy.it/articolo/hailey-bieber-festeggia-i-suoi-30-anni-con-un-total-look-firmato-roberto-cavalli/254443/",
-        "pubDate": "2026-11-23T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
       }
     ],
     "lifestyle": [
+      {
+        "title": "Cappuccino fatto in casa: gli errori da evitare, dalla scelta del latte alla temperatura perfetta",
+        "description": "Scopri gli errori principali nel cappuccino domestico: dalla scelta del latte freddo alla temperatura giusta tra 60-62°C per una schiuma stabile e cremosa.…",
+        "link": "https://www.gustoblog.it/2026/11/28/errori-cappuccino-fatto-casa/",
+        "pubDate": "2026-11-28T22:22:04+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Pane, ricotta e cioccolato: la merenda golosa che si prepara in 10 minuti e nutre davvero",
+        "description": "Scopri come preparare il pane ricotta e cioccolato, una merenda semplice e nutriente pronta in pochi minuti con soli tre ingredienti.…",
+        "link": "https://www.gustoblog.it/2026/11/28/pane-ricotta-cioccolato-merenda/",
+        "pubDate": "2026-11-28T17:43:01+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
       {
         "title": "Patate classiche o patate dolci? Ecco come scegliere in base ai tuoi obiettivi nutrizionali",
         "description": "Scopri le differenze tra patate classiche e patate dolci: calorie, indice glicemico, vitamine e minerali per scelte consapevoli a dieta.…",
@@ -374,6 +392,15 @@
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
+      },
+      {
+        "title": "Alla prima vendemmia i cinghiali gli mangiano l’uva. Oggi producono vino in un angolo dimenticato dell’Umbria",
+        "description": "Niccolò Zavattoni e Linda Casadei hanno recuperato due ettari di vigna ad alberello a Calvi dell'Umbria, dove oggi producono cinque vini…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/podere-lucagnolo-vino-calvi-umbria-niccolo-linda/",
+        "pubDate": "2026-11-28T13:10:23+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       },
       {
         "title": "Dazi Usa: il Prosecco paga, lo Champagne no",
@@ -392,6 +419,15 @@
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
+      },
+      {
+        "title": "Come cambia la pasticceria italiana. Il nuovo mensile del Gambero Rosso",
+        "description": "La nostra rivista mensile,, in edicola dal 1° dicembre, celebra i 40 anni della testata con un focus su Gino Fabbri e la pasticceria. Da non perdere, poi, i gra…",
+        "link": "https://www.gamberorosso.it/notizie/mensile/gambero-rosso-dicembre-2026/",
+        "pubDate": "2026-11-28T11:03:45+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       },
       {
         "title": "L’Italia delle DOP ha un nuovo motore, ed è il formaggio",
@@ -509,42 +545,6 @@
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
-      },
-      {
-        "title": "Gnocchi: 5 condimenti cremosi perfetti per l’autunno",
-        "description": "Scopri i migliori condimenti gnocchi autunno: da cavolo viola e pecorino a salsiccia e radicchio. Ricette cremose e comfort food in 25-35 minuti.…",
-        "link": "https://www.gustoblog.it/2026/11/27/condimenti-gnocchi-autunno-ricette/",
-        "pubDate": "2026-11-27T22:39:51+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Antipasti e finger food per le feste: tre ricette facili da preparare oggi in casa",
-        "description": "Scopri antipasti finger food per le feste: cannoli di pancarré, tartine di polenta, fagottini ai broccoli e involtini di patate. Ricette facili da preparare in …",
-        "link": "https://www.gustoblog.it/2026/11/27/antipasti-finger-food-feste-ricette/",
-        "pubDate": "2026-11-27T22:00:49+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Panettoncini con mandarino candito e rosmarino: i lievitati festivi che si preparano in casa per regalare",
-        "description": "Scopri come preparare panettoncini artigianali con mandarino candito e rosmarino. Ricetta lievitata a più fasi, perfetta come regalo natalizio.…",
-        "link": "https://www.gustoblog.it/2026/11/27/panettoncini-ricetta-mandarino-rosmarino/",
-        "pubDate": "2026-11-27T21:40:08+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Cena con una sola padella: 5 ricette facili e gustose che arrivano in tavola in 30 minuti",
-        "description": "Scopri come preparare cene complete in una sola padella con ricette testate. Pollo e patate, pasta con melanzane: meno lavoro, più sapore.…",
-        "link": "https://www.gustoblog.it/2026/11/27/cena-sola-padella-ricette/",
-        "pubDate": "2026-11-27T21:22:01+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
       }
     ]
   }
