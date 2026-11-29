@@ -1,7 +1,70 @@
 {
-  "generated": "2026-11-29T15:11:52.083488+00:00",
+  "generated": "2026-11-29T23:45:00.732513+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Torte salate e antipasti vegetariani: le ricette da portare a tavola per buffet e cene informali",
+        "description": "Scopri tre ricette di torte salate vegetariane perfette per buffet e cene informali: cheesecake ai broccoli, torta di patate ai funghi e torta alla genovese.…",
+        "link": "https://www.gustoblog.it/2026/11/29/torte-salate-vegetariane-ricette-buffet/",
+        "pubDate": "2026-11-29T22:23:20+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Gâteau di patate con funghi, speck e provola: la ricetta autunnale napoletana che arriva in tavola in 90 minuti",
+        "description": "Scopri come preparare il gateau di patate napoletano nella variante autunnale con funghi porcini, speck e provola. Ricetta tradizionale con ingredienti e cottur…",
+        "link": "https://www.gustoblog.it/2026/11/29/gateau-patate-ricetta-funghi-speck/",
+        "pubDate": "2026-11-29T17:43:17+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Il rosso del Molise che in soli tre anni da campione regionale è diventato il migliore d’Italia per qualità-prezzo",
+        "description": "Il premio della guida Berebene 2027 del Gambero Rosso va a una tintilia affinata solo in acciaio e bottiglia: un vino fresco, pepato e balsamico che potete acqu…",
+        "link": "https://www.gamberorosso.it/vino/degustazioni/miglior-rosso-sotto-15-euro-tintilia-molise-200-metri/",
+        "pubDate": "2026-11-29T16:52:11+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Abbiamo selezionato mille vini italiani sotto i 25 euro. Ecco i 5 migliori per qualità-prezzo",
+        "description": "Tra le 1000 etichette recensite nella guida Berebene 2027 del Gambero Rosso ci sono cinque vini campioni nazionali per rapporto qualità prezzo nelle diverse tip…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-vini-sotto-25-euro-berebene-2027/",
+        "pubDate": "2026-11-29T16:08:33+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Dalle trattorie di paese ai ristoranti di Milano. Dove mangiare la cucina lombarda",
+        "description": "Dall'Oltrepò Pavese alla Valtellina, le insegne premiate dalla guida Lombardia 2027 per il lavoro sui prodotti locali, la filiera corta e le ricette della tradi…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/migliori-ristoranti-cucina-lombarda-ambasciatori-territorio-2027/",
+        "pubDate": "2026-11-29T15:18:46+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Il miglior vino bianco d’Italia per qualità prezzo è un Verdicchio che costa meno di 15 euro",
+        "description": "La guida Berebene 2027 del Gambero Rosso premia lo Staphylè 2025 di Vini Simonetti, ottenuto dalle uve di un vigneto impiantato nel 1986, Un vino fresco, sapido…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/verdicchio-castelli-jesi-miglior-bianco-sotto-15-euro-2027/",
+        "pubDate": "2026-11-29T15:17:13+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Abbiamo selezionato oltre 800 indirizzi dove mangiare in Lombardia. Ecco i premi speciali",
+        "description": "Oltre 800 indirizzi tra ristoranti, trattorie, pizzerie e pasticcerie. Tutti i premi e le novità della guida Lombardia 2027 del Gambero Rosso…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/migliori-ristoranti-lombardia-2027-guida-gambero-rosso/",
+        "pubDate": "2026-11-29T15:16:04+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
       {
         "title": "Decorazioni dell’albero di Natale, come rinnovarle: le idee da copiare assolutamente!",
         "description": "Scopri come trasformare le vecchie decorazioni natalizie in pezzi unici e di tendenza con tecniche semplici e creative. Rinnova il tuo albero in modo sostenibil…",
@@ -75,6 +138,15 @@
         "source": "Gambero Rosso"
       },
       {
+        "title": "Cyber Monday in arrivo! Ecco le scarpe da mettere subito nel carrello",
+        "description": "Ormai siamo agli sgoccioli, le offerte del Black Friday stanno per volgere al termine, ma se non avete ancora avuto modo di dedicarvi allo shopping e temete di …",
+        "link": "https://www.grazia.it/moda/tendenze-moda/scarpe-da-comprare-con-il-cyber-monday-sconti-sneakers-mocassini-neri-ballerine-stivaletti-stivali-decollete-1017669",
+        "pubDate": "2026-11-29T07:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/COVER_Scarpe_Cyber_Monday.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
         "title": "Verza oltre il contorno: 5 ricette che trasformano l’ortaggio invernale in piatto principale",
         "description": "Scopri 5 ricette con verza per l'inverno: dalla parmigiana alle lasagne, trasforma questo ortaggio in piatti completi e gustosi.…",
         "link": "https://www.gustoblog.it/2026/11/29/ricette-verza-piatti-invernali/",
@@ -93,6 +165,15 @@
         "source": "Gambero Rosso"
       },
       {
+        "title": "Le Feste da Daniel Canzian con cinque menu speciali",
+        "description": "Lo chef Daniel Canzian presenta cinque menu speciali per le festività di dicembre 2026. La proposta comprende un percorso dedicato a Sant’Ambrogio e all’Immacol…",
+        "link": "https://www.winemag.it/feste-daniel-canzian-cinque-menu-speciali/",
+        "pubDate": "2026-11-29T05:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
         "title": "Riso venere, scarola e senape: il primo piatto leggero e colorato che arriva in tavola in 25 minuti",
         "description": "Scopri come preparare il riso venere con scarola e senape: un primo piatto autunnale leggero, ricco di fibre e antiossidanti, pronto in mezz'ora.…",
         "link": "https://www.gustoblog.it/2026/11/29/riso-venere-ricetta-scarola-senape/",
@@ -100,87 +181,6 @@
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
-      },
-      {
-        "title": "Cappuccino fatto in casa: gli errori da evitare, dalla scelta del latte alla temperatura perfetta",
-        "description": "Scopri gli errori principali nel cappuccino domestico: dalla scelta del latte freddo alla temperatura giusta tra 60-62°C per una schiuma stabile e cremosa.…",
-        "link": "https://www.gustoblog.it/2026/11/28/errori-cappuccino-fatto-casa/",
-        "pubDate": "2026-11-28T22:22:04+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Pane, ricotta e cioccolato: la merenda golosa che si prepara in 10 minuti e nutre davvero",
-        "description": "Scopri come preparare il pane ricotta e cioccolato, una merenda semplice e nutriente pronta in pochi minuti con soli tre ingredienti.…",
-        "link": "https://www.gustoblog.it/2026/11/28/pane-ricotta-cioccolato-merenda/",
-        "pubDate": "2026-11-28T17:43:01+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Illuminanti, oli glitter e smalti luminosi: i prodotti beauty per un look scintillante durante le feste",
-        "description": "Dagli illuminanti agli smalti glitter, cinque prodotti per dare una marcia in più al beauty look di dicembre. Perché durante le feste un po' di luminosità non g…",
-        "link": "https://www.stylosophy.it/articolo/illuminanti-oli-glitter-e-smalti-luminosi-i-prodotti-beauty-per-un-look-scintillante-durante-le-feste/254496/",
-        "pubDate": "2026-11-28T15:30:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Patate classiche o patate dolci? Ecco come scegliere in base ai tuoi obiettivi nutrizionali",
-        "description": "Scopri le differenze tra patate classiche e patate dolci: calorie, indice glicemico, vitamine e minerali per scelte consapevoli a dieta.…",
-        "link": "https://www.gustoblog.it/2026/11/28/patate-classiche-vs-patate-dolci/",
-        "pubDate": "2026-11-28T14:46:27+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Gaia brilla sul red carpet del GQ Men Of The Year con meraviglioso un abito lungo scintillante",
-        "description": "Gaia sul red carpet del GQ Men Of The Year sfoggia un meraviglioso un abito lungo scintillante.…",
-        "link": "https://www.stylosophy.it/articolo/gaia-brilla-sul-red-carpet-del-gq-men-of-the-year-con-meraviglioso-un-abito-lungo-scintillante/254491/",
-        "pubDate": "2026-11-28T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Alla prima vendemmia i cinghiali gli mangiano l’uva. Oggi producono vino in un angolo dimenticato dell’Umbria",
-        "description": "Niccolò Zavattoni e Linda Casadei hanno recuperato due ettari di vigna ad alberello a Calvi dell'Umbria, dove oggi producono cinque vini…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/podere-lucagnolo-vino-calvi-umbria-niccolo-linda/",
-        "pubDate": "2026-11-28T13:10:23+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dazi Usa: il Prosecco paga, lo Champagne no",
-        "description": "Una proposta dell'ufficio del Rappresentante per il Commercio degli Stati Uniti prevede un aumento dei dazi per le bollicine italiane e non solo, ma lo Champagn…",
-        "link": "https://www.dissapore.com/notizie/dazi-usa-il-prosecco-paga-lo-champagne-no/",
-        "pubDate": "2026-11-28T13:03:02+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/prosecco-scaffale-supermercato-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Pasta al forno autunnale con melanzane, zucca e formaggi filanti: la ricetta che arriva in tavola in 45 minuti",
-        "description": "Scopri due ricette di pasta al forno autunnale con melanzane e provola affumicata oppure zucca e formaggi filanti. Piatti comfort perfetti per la domenica.…",
-        "link": "https://www.gustoblog.it/2026/11/28/pasta-forno-autunnale-melanzane-zucca/",
-        "pubDate": "2026-11-28T12:02:07+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Come cambia la pasticceria italiana. Il nuovo mensile del Gambero Rosso",
-        "description": "La nostra rivista mensile, in edicola dal 1° dicembre, celebra i 40 anni della testata con un focus su Gino Fabbri e la pasticceria. Da non perdere, poi, i gran…",
-        "link": "https://www.gamberorosso.it/notizie/mensile/gambero-rosso-dicembre-2026/",
-        "pubDate": "2026-11-28T11:03:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
       }
     ],
     "moda": [
@@ -201,6 +201,15 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Cyber Monday in arrivo! Ecco le scarpe da mettere subito nel carrello",
+        "description": "Ormai siamo agli sgoccioli, le offerte del Black Friday stanno per volgere al termine, ma se non avete ancora avuto modo di dedicarvi allo shopping e temete di …",
+        "link": "https://www.grazia.it/moda/tendenze-moda/scarpe-da-comprare-con-il-cyber-monday-sconti-sneakers-mocassini-neri-ballerine-stivaletti-stivali-decollete-1017669",
+        "pubDate": "2026-11-29T07:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/COVER_Scarpe_Cyber_Monday.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Illuminanti, oli glitter e smalti luminosi: i prodotti beauty per un look scintillante durante le feste",
@@ -347,15 +356,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Denim addicted, è il vostro momento! Ecco 7 jeans da acquistare approfittando del Black Friday",
-        "description": "Sono una delle certezze incrollabili del guardaroba e poco importa cosa dicono le tendenze del momento: di jeans non se ne hanno mai abbastanza e per loro ci sa…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/jeans-da-comprare-con-il-black-friday-in-sconto-scontati-levis-diesel-dritti-a-gamba-larga-barrel-tendenze-autunno-1017086",
-        "pubDate": "2026-11-25T11:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/COVER_Jeans_Black_Friday.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "I trattamenti pre-shampoo per capelli rigenerati, lucenti e forti tutto l’inverno",
         "description": "Un gesto in più che fa la differenza: il pre-shampoo diventa l’alleato segreto per capelli più forti, setosi e luminosi anche nei mesi più freddi. Scopri come t…",
         "link": "https://www.stylosophy.it/articolo/i-trattamenti-pre-shampoo-per-capelli-rigenerati/241874/",
@@ -366,6 +366,69 @@
       }
     ],
     "lifestyle": [
+      {
+        "title": "Torte salate e antipasti vegetariani: le ricette da portare a tavola per buffet e cene informali",
+        "description": "Scopri tre ricette di torte salate vegetariane perfette per buffet e cene informali: cheesecake ai broccoli, torta di patate ai funghi e torta alla genovese.…",
+        "link": "https://www.gustoblog.it/2026/11/29/torte-salate-vegetariane-ricette-buffet/",
+        "pubDate": "2026-11-29T22:23:20+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Gâteau di patate con funghi, speck e provola: la ricetta autunnale napoletana che arriva in tavola in 90 minuti",
+        "description": "Scopri come preparare il gateau di patate napoletano nella variante autunnale con funghi porcini, speck e provola. Ricetta tradizionale con ingredienti e cottur…",
+        "link": "https://www.gustoblog.it/2026/11/29/gateau-patate-ricetta-funghi-speck/",
+        "pubDate": "2026-11-29T17:43:17+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Il rosso del Molise che in soli tre anni da campione regionale è diventato il migliore d’Italia per qualità-prezzo",
+        "description": "Il premio della guida Berebene 2027 del Gambero Rosso va a una tintilia affinata solo in acciaio e bottiglia: un vino fresco, pepato e balsamico che potete acqu…",
+        "link": "https://www.gamberorosso.it/vino/degustazioni/miglior-rosso-sotto-15-euro-tintilia-molise-200-metri/",
+        "pubDate": "2026-11-29T16:52:11+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Abbiamo selezionato mille vini italiani sotto i 25 euro. Ecco i 5 migliori per qualità-prezzo",
+        "description": "Tra le 1000 etichette recensite nella guida Berebene 2027 del Gambero Rosso ci sono cinque vini campioni nazionali per rapporto qualità prezzo nelle diverse tip…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-vini-sotto-25-euro-berebene-2027/",
+        "pubDate": "2026-11-29T16:08:33+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Dalle trattorie di paese ai ristoranti di Milano. Dove mangiare la cucina lombarda",
+        "description": "Dall'Oltrepò Pavese alla Valtellina, le insegne premiate dalla guida Lombardia 2027 per il lavoro sui prodotti locali, la filiera corta e le ricette della tradi…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/migliori-ristoranti-cucina-lombarda-ambasciatori-territorio-2027/",
+        "pubDate": "2026-11-29T15:18:46+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Il miglior vino bianco d’Italia per qualità prezzo è un Verdicchio che costa meno di 15 euro",
+        "description": "La guida Berebene 2027 del Gambero Rosso premia lo Staphylè 2025 di Vini Simonetti, ottenuto dalle uve di un vigneto impiantato nel 1986, Un vino fresco, sapido…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/verdicchio-castelli-jesi-miglior-bianco-sotto-15-euro-2027/",
+        "pubDate": "2026-11-29T15:17:13+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Abbiamo selezionato oltre 800 indirizzi dove mangiare in Lombardia. Ecco i premi speciali",
+        "description": "Oltre 800 indirizzi tra ristoranti, trattorie, pizzerie e pasticcerie. Tutti i premi e le novità della guida Lombardia 2027 del Gambero Rosso…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/migliori-ristoranti-lombardia-2027-guida-gambero-rosso/",
+        "pubDate": "2026-11-29T15:16:04+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
       {
         "title": "Il caro patatine fritte: da zero a 250 euro alla tonnellata",
         "description": "Il prezzo delle patate da frittura è passato da zero a quotazioni record in soli sei mesi: colpa del caldo, della siccità e di costi alle stelle, dicono gli esp…",
@@ -439,6 +502,15 @@
         "source": "Gambero Rosso"
       },
       {
+        "title": "Le Feste da Daniel Canzian con cinque menu speciali",
+        "description": "Lo chef Daniel Canzian presenta cinque menu speciali per le festività di dicembre 2026. La proposta comprende un percorso dedicato a Sant’Ambrogio e all’Immacol…",
+        "link": "https://www.winemag.it/feste-daniel-canzian-cinque-menu-speciali/",
+        "pubDate": "2026-11-29T05:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
         "title": "Riso venere, scarola e senape: il primo piatto leggero e colorato che arriva in tavola in 25 minuti",
         "description": "Scopri come preparare il riso venere con scarola e senape: un primo piatto autunnale leggero, ricco di fibre e antiossidanti, pronto in mezz'ora.…",
         "link": "https://www.gustoblog.it/2026/11/29/riso-venere-ricetta-scarola-senape/",
@@ -473,78 +545,6 @@
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
-      },
-      {
-        "title": "Alla prima vendemmia i cinghiali gli mangiano l’uva. Oggi producono vino in un angolo dimenticato dell’Umbria",
-        "description": "Niccolò Zavattoni e Linda Casadei hanno recuperato due ettari di vigna ad alberello a Calvi dell'Umbria, dove oggi producono cinque vini…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/podere-lucagnolo-vino-calvi-umbria-niccolo-linda/",
-        "pubDate": "2026-11-28T13:10:23+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dazi Usa: il Prosecco paga, lo Champagne no",
-        "description": "Una proposta dell'ufficio del Rappresentante per il Commercio degli Stati Uniti prevede un aumento dei dazi per le bollicine italiane e non solo, ma lo Champagn…",
-        "link": "https://www.dissapore.com/notizie/dazi-usa-il-prosecco-paga-lo-champagne-no/",
-        "pubDate": "2026-11-28T13:03:02+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/prosecco-scaffale-supermercato-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Pasta al forno autunnale con melanzane, zucca e formaggi filanti: la ricetta che arriva in tavola in 45 minuti",
-        "description": "Scopri due ricette di pasta al forno autunnale con melanzane e provola affumicata oppure zucca e formaggi filanti. Piatti comfort perfetti per la domenica.…",
-        "link": "https://www.gustoblog.it/2026/11/28/pasta-forno-autunnale-melanzane-zucca/",
-        "pubDate": "2026-11-28T12:02:07+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Come cambia la pasticceria italiana. Il nuovo mensile del Gambero Rosso",
-        "description": "La nostra rivista mensile, in edicola dal 1° dicembre, celebra i 40 anni della testata con un focus su Gino Fabbri e la pasticceria. Da non perdere, poi, i gran…",
-        "link": "https://www.gamberorosso.it/notizie/mensile/gambero-rosso-dicembre-2026/",
-        "pubDate": "2026-11-28T11:03:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "L’Italia delle DOP ha un nuovo motore, ed è il formaggio",
-        "description": "L'economia delle Indicazioni Geografiche italiane raggiunge livelli record, ma gli equilibri stanno cambiando. Chi sale e chi scende nella DOP economy. \nL'artic…",
-        "link": "https://www.dissapore.com/spesa/litalia-delle-dop-ha-un-nuovo-motore-ed-e-il-formaggio/",
-        "pubDate": "2026-11-28T10:56:11+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/prosecco-calici-scaled-e1795855493980.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "“L’acqua distrusse la nostra cantina storica”. Piero Antinori racconta l’alluvione che 60 anni fa devastò Firenze",
-        "description": "Il marchese Antinori aveva 28 anni quando l’Arno sommerse Firenze. Di quei giorni ricorda la città devastata e le bottiglie storiche distrutte, ma anche la soli…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/piero-antinori-alluvione-firenze/",
-        "pubDate": "2026-11-28T10:03:26+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "I 10 food creator da seguire su Instagram se volete imparare davvero qualcosa di cucina",
-        "description": "Dalle cucine professionali alle ricette antispreco, dai lievitati alla gastronomia asiatica: dieci creator da seguire per ampliare le proprie conoscenze in cuci…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-food-creator-instagram-cucina-da-seguire/",
-        "pubDate": "2026-11-28T08:56:38+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "In Sardegna c’è un formaggio che si ricopre di argilla e si conserva fino a sei anni",
-        "description": "A Escalaplano una famiglia di pastori custodisce l'antica tecnica di affinamento del formaggio con argilla e olio di lentisco. È il Casu in s'Axridda, Presidio …",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/axridda-formaggio-sardo-argilla-escalaplano-rino-farci/",
-        "pubDate": "2026-11-28T08:33:54+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
       }
     ]
   }
