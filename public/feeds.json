@@ -1,190 +1,253 @@
 {
-  "generated": "2026-11-30T18:32:29.828326+00:00",
+  "generated": "2026-12-02T01:24:31.858605+00:00",
   "feeds": {
     "offerte": [
       {
-        "title": "Castagnelle pugliesi, la ricetta originale dei biscotti natalizi di Bari che si prepara in casa",
-        "description": "La ricetta originale delle castagnelle pugliesi, i dolcetti natalizi di Bari con mandorle, cacao e cannella. Ingredienti e passaggi per prepararli fragranti e m…",
-        "link": "https://www.gustoblog.it/2026/11/30/castagnelle-pugliesi-ricetta-originale/",
-        "pubDate": "2026-11-30T17:43:08+00:00",
+        "title": "Rotaria, un passo più lungo della gamba del Roero",
+        "description": "Rotaria, ovvero un nuovo modo di raccontare i vini del Roero attraverso i suoli, suddividendoli tra sabbia, argilla e marna. Quattordici produttori hanno aderit…",
+        "link": "https://www.winemag.it/rotaria-roero-vini-suoli-sabbia-argilla-marna/",
+        "pubDate": "2026-12-01T23:15:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Girelle alla cannella vegane: la ricetta per preparare oggi in casa rotoli morbidi e golosi senza uova né burro",
+        "description": "Scopri come preparare cinnamon rolls vegani morbidi e golosi senza uova né burro, con sostituti plant-based e glassa vegana.…",
+        "link": "https://www.gustoblog.it/2026/12/01/cinnamon-rolls-vegani-ricetta/",
+        "pubDate": "2026-12-01T22:20:21+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "I panettoni al cioccolato da comprare a Natale 2026",
-        "description": "Dal cacao monorigine al sigaro cubano, dal pepe di Sichuan alle infusioni di rabarbaro, genziana e china: 22 grandi lievitati al cioccolato per il Natale 2026, …",
-        "link": "https://www.dissapore.com/spesa/i-panettoni-al-cioccolato-da-comprare-a-natale-2026/",
-        "pubDate": "2026-11-30T17:35:42+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/panettone-ciacco-papalele-al-cioccolato.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Il weekend di Sant’Ambrogio: 4 idee per una gita fuori porta nei dintorni di Milano",
-        "description": "Tra Como, Cernobbio e Varenna, quattro idee per scoprire il territorio tra luci, tradizioni e luoghi suggestivi.…",
-        "link": "https://www.stylosophy.it/articolo/il-weekend-di-santambrogio-4-idee-per-una-gita-fuori-porta-nei-dintorni-di-milano/254517/",
-        "pubDate": "2026-11-30T16:45:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Kim Kardashian a Las Vegas con il Look in pelle rosso fuoco che rilegge l’estetica racing",
-        "description": "Kim Kardashian a Las Vegas sfoggia il Look in pelle rosso fuoco.…",
-        "link": "https://www.stylosophy.it/articolo/kim-kardashian-a-las-vegas-con-il-look-in-pelle-rosso-fuoco-che-rilegge-lestetica-racing/254513/",
-        "pubDate": "2026-11-30T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Gli italiani risparmiano su tutto tranne che sull’aperitivo in casa",
-        "description": "Secondo i dati di un recente report di NielsenIQ gli italiani sono i consumatori più cauti d'Europa, ma non rinunciano proprio a tutto.\nL'articolo Gli italiani …",
-        "link": "https://www.dissapore.com/notizie/gli-italiani-risparmiano-su-tutto-tranne-che-sullaperitivo-in-casa/",
-        "pubDate": "2026-11-30T13:56:35+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/kiwi-giallo-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Chiude dopo 27 anni il bistrot di New York famoso per i pancakes e i film di Hollywood",
-        "description": "Dopo 27 anni chiude il Pershing Square, il bistrot di Manhattan famoso per i pancakes e le apparizioni nei film. Ora i residenti si interrogano sul suo futuro…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/pershing-square-new-york-chiusura-ristorante-pancakes/",
-        "pubDate": "2026-11-30T13:28:48+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Addio ad Angelino, il barista romano che per 70 anni ha servito caffè in giacca e cravatta",
-        "description": "Angelo Salis aveva 88 anni e lavorava al Bar Farnese di Roma da quando ne aveva 17. A ricordarlo anche Jason Horowitz, giornalista del New York Times…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/angelo-salis-bar-farnese-roma-morto-barista/",
-        "pubDate": "2026-11-30T13:08:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Fratello e sorella aprono a Milano un’osteria dove non si prenota. E conquistano il Gambero Rosso",
-        "description": "Vladimiro e Caterina Poma hanno aperto a Lambrate un'osteria senza prenotazioni e un bistrot da 24 coperti, premiati come Novità dell'anno dal Gambero Rosso…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/sorelle-poma-milano-osteria-bistrot-lambrate/",
-        "pubDate": "2026-11-30T13:05:42+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il piatto contadino siciliano ricco di proteine che era vegano prima che diventasse di moda",
-        "description": "Nato dalla cucina contadina, il macco è una crema di fave secche diffusa soprattutto nel Sud Italia. Un piatto essenziale, naturalmente vegetale, che racconta s…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/macco-fave-storia-piatto-contadino-sicilia/",
-        "pubDate": "2026-11-30T12:44:44+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Matteo Bassetti: “Il prossimo cibo demonizzato? Scommetterei sulla carne”",
-        "description": "Continuiamo a trattare iil cibo come una religione: dogmi, peccati, demoni. Nascono mode alimentari e si definiscono alimenti tabù. E così continuerà in futuro…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/matteo-bassetti-carne-alimentazione-cibi-demonizzati/",
-        "pubDate": "2026-11-30T12:43:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Ad Asti c’è una pasticceria di oltre cent’anni che prepara una polentina senza mais",
-        "description": "Fondata nel 1912, la pasticceria Giordanino di Asti conserva gli arredi storici e le ricette di dolci come la Polentina delle tre mandorle, nata nel 1928…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pasticceria-giordanino-asti-polentina-tre-mandorle/",
-        "pubDate": "2026-11-30T12:40:52+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Crumpet: le focaccine spugnose inglesi che si preparano oggi in casa in 30 minuti",
-        "description": "Scopri come fare i crumpet, le focaccine spugnose inglesi. Ricetta base, storia e differenze con pancake e waffle per prepararli perfetti a casa.…",
-        "link": "https://www.gustoblog.it/2026/11/30/crumpet-ricetta-focaccine-inglesi/",
-        "pubDate": "2026-11-30T12:01:10+00:00",
+        "title": "Polpo alla luciana: la ricetta napoletana autentica che arriva in tavola in un’ora",
+        "description": "Scopri come preparare il polpo alla luciana tradizionale con pomodori e olive: la ricetta napoletana passo dopo passo, pronta in un'ora.…",
+        "link": "https://www.gustoblog.it/2026/12/01/polpo-alla-luciana-ricetta/",
+        "pubDate": "2026-12-01T17:44:31+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Cantine ancora piene di vino: la campagna 2026 si chiude con un aumento delle scorte del 13,5%",
-        "description": "Nel triennio, si è passati da una percentuale dall'86,9% del 2025 al 97,7% del 202. Possibili effetti su immobilizzazioni finanziarie, costi di stoccaggio e pre…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/giacenze-vino-cantine-campagna-2026/",
-        "pubDate": "2026-11-30T11:30:06+00:00",
+        "title": "Barolo Docg 2022 Cannubi, Fratelli Serio & Battista Borgogno",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezioni migliori vini italiani 2026\nL'articolo Barolo Docg 2022 Cannubi, Fratelli Serio   Battista Borgogno proviene da Winema…",
+        "link": "https://www.winemag.it/barolo-docg-2022-cannubi-fratelli-serio-battista-borgogno/",
+        "pubDate": "2026-12-01T17:04:15+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg Bussia Vigna Pianpolvere 2020, Famiglia Anselma",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezioni migliori vini italiani 2026\nL'articolo Barolo Docg Bussia Vigna Pianpolvere 2020, Famiglia Anselma proviene da Winemag…",
+        "link": "https://www.winemag.it/barolo-docg-bussia-vigna-pianpolvere-2020-famiglia-anselma/",
+        "pubDate": "2026-12-01T17:04:14+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg del Comune di Serralunga 2020, Famiglia Anselma",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezioni migliori vini italiani 2026\nL'articolo Barolo Docg del Comune di Serralunga 2020, Famiglia Anselma proviene da Winemag…",
+        "link": "https://www.winemag.it/barolo-docg-del-comune-di-serralunga-2020-famiglia-anselma/",
+        "pubDate": "2026-12-01T17:04:13+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Nebbiolo d’Alba Doc 2023 Parigi, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 92 / 100 Medaglia Silver Guida Winemag 2027\nL'articolo Nebbiolo d&#8217;Alba Doc 2023 Parigi, Mauro Sebaste proviene da Winemag.it - Davide Bo…",
+        "link": "https://www.winemag.it/nebbiolo-dalba-doc-2023-parigi-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:12+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg 2022 Cerretta, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 96 / 100 Medaglia Grand Gold Guida Winemag 2027\nL'articolo Barolo Docg 2022 Cerretta, Mauro Sebaste proviene da Winemag.it - Davide Bortone: w…",
+        "link": "https://www.winemag.it/barolo-docg-2022-cerretta-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:11+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg 2022 Trèsüri, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 96 / 100 Medaglia Grand Gold Guida Winemag 2027\nL'articolo Barolo Docg 2022 Trèsüri, Mauro Sebaste proviene da Winemag.it - Davide Bortone: wi…",
+        "link": "https://www.winemag.it/barolo-docg-2022-tresuri-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:10+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg Riserva 2020 Ghè, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 92 / 100 Medaglia Silver Guida Winemag 2027\nL'articolo Barolo Docg Riserva 2020 Ghè, Mauro Sebaste proviene da Winemag.it - Davide Bortone: wi…",
+        "link": "https://www.winemag.it/barolo-docg-riserva-2020-ghe-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:09+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Valpolicella Doc Classico Superiore 2022 Fabriseria, Tedeschi",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Valpolicella Doc Classico Superiore 2022 Fabriseria, Tedeschi proviene da Winemag.it - Da…",
+        "link": "https://www.winemag.it/valpolicella-doc-classico-superiore-2022-fabriseria-tedeschi/",
+        "pubDate": "2026-12-01T17:04:08+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg 2020, Famiglia Anselma",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Barolo Docg 2020, Famiglia Anselma proviene da Winemag.it - Davide Bortone: wine magazine…",
+        "link": "https://www.winemag.it/barolo-docg-2020-famiglia-anselma/",
+        "pubDate": "2026-12-01T17:04:07+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Bye bye nero: questi sono i due 2 colori invernali perfetti per “illuminare” dopo i 40 anni (e la nuance da evitare assolutamente)",
+        "description": "Ogni autunno, molte donne over 40 si rifugiano nel nero senza accorgersi che spegne il viso. Tre colori insospettabili e un grigio traditore cambiano radicalmen…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/colori-autunno-da-indossare-dopo-40-anni-abbigliamento-donna-quater-993628",
+        "pubDate": "2026-12-01T16:02:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/08/colori-autunno-dopo-a40-anni.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Perché a Shanghai vanno matti per la cucina italiana. I 13 locali premiati dal Gambero Rosso",
+        "description": "Da Vittorio, Niko Romito, le pizzerie dei fratelli Salvo e il Bar Leone di Lorenzo Antinori: i 13 locali premiati a Shanghai dalla guida Top Italian Restaurants…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/migliori-ristoranti-italiani-shanghai-2027/",
+        "pubDate": "2026-12-01T15:54:11+00:00",
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
       },
       {
-        "title": "Quando (e dove) Dissapore premierà i migliori panettoni e pandori del 2026",
-        "description": "Per la prima volta al Mercato Centrale di Roma, mercoledì 2 dicembre dalle 16, sarà svelata la classifica di panettoni e pandori di Dissapore 2026.\nL'articolo Q…",
-        "link": "https://www.dissapore.com/notizie/quando-e-dove-dissapore-premiera-i-migliori-panettoni-e-pandori-del-2026/",
-        "pubDate": "2026-11-30T10:55:22+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2024/11/NELLYS-INTERO-2.jpg?width=660&amp;height=0&amp;quality=75",
+        "title": "Dal ballet pink al bordeaux vinile: la guida ai rossetti più chic per il Natale 2026",
+        "description": "Dalle tonalità rosa effetto naturale ai rossi profondi con finish lucido, i rossetti delle Feste puntano su colore, idratazione e brillantezza. Ecco come scegli…",
+        "link": "https://www.stylosophy.it/articolo/dal-ballet-pink-al-bordeaux-vinile-la-guida-ai-rossetti-piu-chic-per-il-natale-2026/254525/",
+        "pubDate": "2026-12-01T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "The Great Pizza Guide 2027: quali sono le 100 migliori pizzerie d’Italia",
+        "description": "La seconda edizione della selezione delle 100 migliori pizzerie italiane è stata presentata alla Città della Scienza di Napoli, e ci sono novità interessanti.\nL…",
+        "link": "https://www.dissapore.com/pizzerie/the-great-pizza-guide-2027-quali-sono-le-100-migliori-pizzerie-ditalia/",
+        "pubDate": "2026-12-01T14:51:05+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/great-pizza-cover.jpg?width=660&amp;height=0&amp;quality=75",
         "cat": "Food",
         "source": "Dissapore"
       },
       {
-        "title": "Perché ci piace quando il cibo arriva in tavola così caldo da doverci soffiare sopra",
-        "description": "Dalla scienza del gusto al gesto di soffiare sul cucchiaio di un bambino. Cosa racconta il nostro rapporto con il cibo caldo e il piacere di mangiare…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/cibo-caldo-temperatura-gusto-piacere-soffiare-piatto/",
-        "pubDate": "2026-11-30T10:12:49+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "title": "kolor × Zara: la nuova collaborazione riscrive le regole del guardaroba quotidiano",
+        "description": "Ci sono collaborazioni destinate a portare una ventata di novità nel guardaroba di tutti i giorni. È il caso di kolor x Zara, il nuovo progetto che mette in dia…",
+        "link": "https://www.grazia.it/moda/news-moda/kolor-zara-collezione-debutto-nel-mondo-kidswear-1018486",
+        "pubDate": "2026-12-01T14:17:52+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/ok-aperura.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Ilary Blasi in rosso fuoco alla finale del Gf Vip: l’abito perfetto per le feste 2026",
+        "description": "Ilary Blasi chiude questa edizione del Grande Fratello Vip con l'abito rosso fuoco perfetto per le feste 2026.…",
+        "link": "https://www.stylosophy.it/articolo/ilary-blasi-in-rosso-fuoco-alla-finale-del-gf-vip-labito-perfetto-per-le-feste-2026/254521/",
+        "pubDate": "2026-12-01T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Ugly Christmas sweater: i maglioni più divertenti e cool da sfoggiare a Natale e dintorni",
+        "description": "Il conto alla rovescia per Natale 2026 è ufficialmente cominciato e, insieme al profumo di cannella, alle luci scintillanti e alla corsa ai regali, torna puntua…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/maglioni-natalizi-donna-divertenti-frasi-a-tema-slogan-natale-2026-pullover-ugly-christmas-sweater-1017988",
+        "pubDate": "2026-12-01T13:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_ugly_xmas_sweater.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Risotto alle castagne: il primo autunnale cremoso che si prepara in 30 minuti",
+        "description": "Scopri come preparare il risotto alle castagne autunnale e cremoso. Ricetta con Carnaroli o Arborio, castagne tostate e mantecatura perfetta.…",
+        "link": "https://www.gustoblog.it/2026/12/01/risotto-castagne-cremoso-30-minuti/",
+        "pubDate": "2026-12-01T11:59:30+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Un pizzaiolo e uno chef di alta cucina firmano insieme un menu. E ora aprono a Palermo",
-        "description": "Il pizzaiolo Daniele Cacciuolo e lo chef Pierluigi Gallo firmano una nuova carta a quattro mani. A gennaio è prevista l'apertura di una seconda sede a Palermo…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/daniele-cacciuolo-pierluigi-gallo-pizzeria-palermo/",
-        "pubDate": "2026-11-30T10:11:04+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché la zuppa inglese si chiama così se gli inglesi non la conoscono?",
-        "description": "Dalle zuppe dolci medievali ai ricettari dell'Ottocento. Le origini della zuppa inglese e le ragioni per cui oggi fatica a competere con il tiramisù…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/zuppa-inglese-origini-storia-nome-tiramisu/",
-        "pubDate": "2026-11-30T10:10:30+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Vini, spiriti e aceti: 3 miliardi di euro nella distribuzione moderna nei primi nove mesi del 2026",
-        "description": "Il mercato italiano dei comparti Vini, Spiriti e Aceti raggiunge i 3 miliardi di euro nei primi nove mesi del 2026 nella distribuzione moderna. Sul fronte inter…",
-        "link": "https://www.winemag.it/vini-spiriti-e-aceti-3-miliardi-di-euro-nella-distribuzione-moderna-nei-primi-nove-mesi-del-2026/",
-        "pubDate": "2026-11-30T09:51:05+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Mamertino DOC, Carmelo Grasso è il nuovo presidente del Consorzio di tutela",
-        "description": "Il Consorzio di Tutela del Mamertino DOC rinnova i propri organi sociali e affida la presidenza a Carmelo Grasso, titolare di Feudo Solarìa. Il nuovo Consiglio …",
-        "link": "https://www.winemag.it/mamertino-doc-carmelo-grasso-nuovo-presidente-consorzio-tutela/",
-        "pubDate": "2026-11-30T09:39:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Il 3 dicembre arriva a Napoli “In Panettone Veritas”",
-        "description": "Il panettone artigianale campano incontra i vini delle Donne del Vino della Campania in un percorso di degustazione tra le boutique e le attività commerciali di…",
-        "link": "https://www.winemag.it/3-dicembre-arriva-napoli-panettone-veritas/",
-        "pubDate": "2026-11-30T08:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
+        "source": "Gustoblog"
       }
     ],
     "moda": [
       {
+        "title": "Bye bye nero: questi sono i due 2 colori invernali perfetti per “illuminare” dopo i 40 anni (e la nuance da evitare assolutamente)",
+        "description": "Ogni autunno, molte donne over 40 si rifugiano nel nero senza accorgersi che spegne il viso. Tre colori insospettabili e un grigio traditore cambiano radicalmen…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/colori-autunno-da-indossare-dopo-40-anni-abbigliamento-donna-quater-993628",
+        "pubDate": "2026-12-01T16:02:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/08/colori-autunno-dopo-a40-anni.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Dal ballet pink al bordeaux vinile: la guida ai rossetti più chic per il Natale 2026",
+        "description": "Dalle tonalità rosa effetto naturale ai rossi profondi con finish lucido, i rossetti delle Feste puntano su colore, idratazione e brillantezza. Ecco come scegli…",
+        "link": "https://www.stylosophy.it/articolo/dal-ballet-pink-al-bordeaux-vinile-la-guida-ai-rossetti-piu-chic-per-il-natale-2026/254525/",
+        "pubDate": "2026-12-01T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "kolor × Zara: la nuova collaborazione riscrive le regole del guardaroba quotidiano",
+        "description": "Ci sono collaborazioni destinate a portare una ventata di novità nel guardaroba di tutti i giorni. È il caso di kolor x Zara, il nuovo progetto che mette in dia…",
+        "link": "https://www.grazia.it/moda/news-moda/kolor-zara-collezione-debutto-nel-mondo-kidswear-1018486",
+        "pubDate": "2026-12-01T14:17:52+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/ok-aperura.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Ilary Blasi in rosso fuoco alla finale del Gf Vip: l’abito perfetto per le feste 2026",
+        "description": "Ilary Blasi chiude questa edizione del Grande Fratello Vip con l'abito rosso fuoco perfetto per le feste 2026.…",
+        "link": "https://www.stylosophy.it/articolo/ilary-blasi-in-rosso-fuoco-alla-finale-del-gf-vip-labito-perfetto-per-le-feste-2026/254521/",
+        "pubDate": "2026-12-01T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Ugly Christmas sweater: i maglioni più divertenti e cool da sfoggiare a Natale e dintorni",
+        "description": "Il conto alla rovescia per Natale 2026 è ufficialmente cominciato e, insieme al profumo di cannella, alle luci scintillanti e alla corsa ai regali, torna puntua…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/maglioni-natalizi-donna-divertenti-frasi-a-tema-slogan-natale-2026-pullover-ugly-christmas-sweater-1017988",
+        "pubDate": "2026-12-01T13:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_ugly_xmas_sweater.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Fashion Awards 2026: i look delle celeb sul red carpet",
+        "description": "Ieri sera alla Royal Albert Hall di Londra si è svolto uno degli appuntamenti più importanti dell’industria della moda: i Fashion Awards 2026, l’evento organizz…",
+        "link": "https://www.grazia.it/moda/party-eventi/fashion-awards-2026-londra-red-carpet-celeb-vincitori-tilda-swinton-lily-james-pamela-anderson-1018399",
+        "pubDate": "2026-12-01T09:11:59+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Fashion_Awards_2026.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Fashion crush del mese: cosa comprare a Dicembre",
+        "description": "In questo periodo dell’anno la nostra lista dei desideri è più lunga che mai. Tra i party look da sfoggiare alle prossime occasioni speciali e i regali da mette…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/cosa-comprare-a-dicembre-shopping-delle-feste-natalizio-idee-donna-inverno-cappotto-pantaloni-ampi-ballerine-1018212",
+        "pubDate": "2026-12-01T06:30:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_DESKTOP_fashion_crush_DICEMBRE_2026.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
         "title": "Il weekend di Sant’Ambrogio: 4 idee per una gita fuori porta nei dintorni di Milano",
         "description": "Tra Como, Cernobbio e Varenna, quattro idee per scoprire il territorio tra luci, tradizioni e luoghi suggestivi.…",
         "link": "https://www.stylosophy.it/articolo/il-weekend-di-santambrogio-4-idee-per-una-gita-fuori-porta-nei-dintorni-di-milano/254517/",
@@ -194,6 +257,15 @@
         "source": "Stylosophy"
       },
       {
+        "title": "Piumini per l’inverno: i nuovi modelli che uniscono funzionalità e stile",
+        "description": "Un certezza che si rinnova: i piumini dell&#8217;inverno 2026 continuano ad essere una costante nel guardaroba donna della stagione fredda. Ancora nuove interpr…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/piumini-inverno-2026-i-nuovi-modelli-tra-funzionalita-e-stile-1016681",
+        "pubDate": "2026-11-30T15:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_piumini.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
         "title": "Kim Kardashian a Las Vegas con il Look in pelle rosso fuoco che rilegge l’estetica racing",
         "description": "Kim Kardashian a Las Vegas sfoggia il Look in pelle rosso fuoco.…",
         "link": "https://www.stylosophy.it/articolo/kim-kardashian-a-las-vegas-con-il-look-in-pelle-rosso-fuoco-che-rilegge-lestetica-racing/254513/",
@@ -201,6 +273,42 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Con quali scarpe abbinare i pantaloni larghi? Ecco i modelli da avere nell’armadio quest’autunno",
+        "description": "Hanno da sempre un posto in prima fila nella nostra cabina armadio e si rivelano la scelta ideale per coniugare alla perfezione praticità e stile: i pantaloni l…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/con-quali-scarpe-abbinare-i-pantaloni-larghi-come-indossare-over-40-scarpe-basse-alte-eleganti-tacco-sneakers-mocassini-stivaletti-ter-1004287",
+        "pubDate": "2026-11-30T13:32:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/10/COVER_Scarpe_per_pantaloni_larghi.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Time to Make a Wish: il nuovo charm Marlù che invita a non smettere di sognare",
+        "description": "Ci sono gesti che non hanno bisogno di parole per essere compresi. Soffiare su un dente di leone e affidare al vento un desiderio è uno di questi: un piccolo ri…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/marlu-time-to-make-a-wish-nuovo-charm-non-smettere-di-sognare-gioielli-2026-1016437",
+        "pubDate": "2026-11-30T13:06:58+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/MARLU-DESKTOP-.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Come abbinare gli anfibi: 5 idee rubate alle trendsetter da copiare in questa stagione",
+        "description": "Sono uno dei grandi must del guardaroba anni ’90, si rivelano una scelta azzeccatissima nei giorni di pioggia e con la loro allure audace e grintosa sono gli al…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/come-abbinare-gli-anfibi-stivali-con-cosa-indossare-idee-outfit-donna-autunno-con-la-gonna-pantaloni-eleganti-1018046",
+        "pubDate": "2026-11-30T11:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/COVER_Come_abbinare_anfibi.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Quali sono gli accessori più cool della stagione fredda? Dai guanti in pelle alle calze animalier, ecco i preferiti delle It girl",
+        "description": "Se in estate abbiamo occhiali da sole, foulard indossati come bandana, belly chains, cappelli in paglia e chi più ne ha più ne metta, in inverno… cosa abbiamo? …",
+        "link": "https://www.grazia.it/moda/tendenze-moda/accessori-invernali-guanti-in-pelle-collant-animalier-calze-colorate-cappelli-foulard-di-lana-1017500",
+        "pubDate": "2026-11-30T06:30:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_accessori_IG.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Decorazioni dell’albero di Natale, come rinnovarle: le idee da copiare assolutamente!",
@@ -221,15 +329,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Cyber Monday in arrivo! Ecco le scarpe da mettere subito nel carrello",
-        "description": "Ormai siamo agli sgoccioli, le offerte del Black Friday stanno per volgere al termine, ma se non avete ancora avuto modo di dedicarvi allo shopping e temete di …",
-        "link": "https://www.grazia.it/moda/tendenze-moda/scarpe-da-comprare-con-il-cyber-monday-sconti-sneakers-mocassini-neri-ballerine-stivaletti-stivali-decollete-1017669",
-        "pubDate": "2026-11-29T07:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/COVER_Scarpe_Cyber_Monday.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Illuminanti, oli glitter e smalti luminosi: i prodotti beauty per un look scintillante durante le feste",
         "description": "Dagli illuminanti agli smalti glitter, cinque prodotti per dare una marcia in più al beauty look di dicembre. Perché durante le feste un po' di luminosità non g…",
         "link": "https://www.stylosophy.it/articolo/illuminanti-oli-glitter-e-smalti-luminosi-i-prodotti-beauty-per-un-look-scintillante-durante-le-feste/254496/",
@@ -248,24 +347,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Choker mania: sono loro l’accessorio indispensabile per un inverno da vera cool girl",
-        "description": "Gli accessori sono da sempre una parte integrante e importantissima dei nostri look. Orecchini, collane, anelli, braccialetti, spille e chi più ne ha più ne met…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/choker-collana-donna-argento-oro-perle-strass-velluto-zara-mango-bijoux-1017462",
-        "pubDate": "2026-11-28T07:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_chocker.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Come svoltare un look total grey? Ce lo insegna Gwyneth Paltrow che lo abbina al burgundy e alla pelle nera per un tocco grintoso",
-        "description": "Il quiet luxury secondo Gwyneth Paltrow? Rigoroso ma con un twist! Bastano un tocco bordeaux ai piedi e una giacca in pelle lucida per trasformare un completo g…",
-        "link": "https://www.grazia.it/moda/get-the-look/come-abbinare-il-grigio-a-50-anni-gwyneth-paltrow-look-abbinamenti-giacca-di-pelle-vestirsi-bene-donne-over-cinquanta-1017809",
-        "pubDate": "2026-11-28T06:30:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/gwyneth-apertura.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Val di Non, quando l’inverno diventa racconto tra neve, borghi e castelli",
         "description": "Le visite a Castel Valer, narrate idealmente dall'ultimo conte, un borgo che si illumina in un vecchio rione che porta al lago ghiacciato, suggestive ciaspolate…",
         "link": "https://www.stylosophy.it/articolo/val-di-non-quando-linverno-diventa-racconto-tra-neve-borghi-e-castelli/254478/",
@@ -275,15 +356,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Fashion Pills: cos’è successo questa settimana nel mondo della moda in 7 news!",
-        "description": "Le feste iniziano a farsi sentire e anche la moda si lascia contagiare dall’atmosfera natalizia. Tra suggestioni glamour, idee regalo fuori dal coro, celebrazio…",
-        "link": "https://www.grazia.it/moda/news-moda/notizie-moda-occhiali-devotion-foundation-dolce-gabbana-lamilanesa-indomita-valsport-imperfetta-pietro-terzini-ovs-momoni-opera-dressing-frey-designer-village-natale-holliday-and-brown-1017742",
-        "pubDate": "2026-11-27T15:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/Senza-titolo-65.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Hailey Bieber detta tendenza anche in inverno: ma il look è prettamente estivo!",
         "description": "Se c&#8217;è qualcuno che ama trascorrere una vacanza rigenerante in una meta al caldo durante l&#8217;inverno, il look sfoggiato da Hailey Bieber in occasione …",
         "link": "https://www.stylosophy.it/articolo/hailey-bieber-detta-tendenza-anche-in-inverno-ma-il-look-e-prettamente-estivo/254485/",
@@ -291,260 +363,188 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "Addio pantaloni della tuta: questi morbidissimi leggings in cashmere sono l’opzione più cozy e chic che potrete indossare questo inverno",
-        "description": "Nell’inverno 2026-2027 i leggings in cashmere rubano la scena ai pantaloni da jogging, tra passerelle e divani di casa. Quanto possono cambiare il tuo modo di v…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/leggings-termici-cashmere-pantaloni-comodi-caldi-inverno-1017310",
-        "pubDate": "2026-11-27T13:33:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/leggings-cashmere-apertura-.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Gwyneth Paltrow, Marion Cotillard, Olivia Dean e tutte le star meglio vestite della settimana",
-        "description": "Ci sono settimane in cui basta uno sguardo al red carpet per ritrovare tutta la voglia di giocare con la moda. Questa è una di quelle. Tra abiti che sembrano us…",
-        "link": "https://www.grazia.it/moda/celebrity-style/gwyneth-paltrow-marion-cotillard-olivia-dean-look-celeb-meglio-vestite-red-carpet-star-best-dressed-1017257",
-        "pubDate": "2026-11-27T08:46:16+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_best_dressed_27_nov.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Compatto, versatile e accessibile: il divano letto IKEA perfetto per il living del tuo monolocale",
-        "description": "Un divano letto IKEA pensato per un monolocale contemporaneo, dove misura, praticità e stile convivono in modo sorprendentemente equilibrato.…",
-        "link": "https://www.stylosophy.it/articolo/il-divano-letto-ikea-perfetto-per-il-living-del-tuo-monolocale/246972/",
-        "pubDate": "2026-11-26T17:52:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Parola d’ordine: scintillare! Ecco gli abiti di paillettes da sfoggiare da qui a Capodanno",
-        "description": "La sparkly season è alle porte e come accoglierla al meglio, se non con un abito scintillante nuovo di zecca? Non c’è nulla che celebri e omaggi meglio questo p…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/abiti-di-paillettes-vestito-strass-dischetti-paillette-feste-natale-capodanno-look-1017312",
-        "pubDate": "2026-11-26T15:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_abiti_paillettes.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Ambra Angiolini è una diva d’altri tempi al Torino Film Festival 2026 con il suo abito total black",
-        "description": "Ambra Angiolini, al Torino Film Festival 2026, sfoggia un meraviglioso abito lungo total black.…",
-        "link": "https://www.stylosophy.it/articolo/ambra-angiolini-e-una-diva-daltri-tempi-al-torino-film-festival-2026-con-il-suo-abito-total-black/254470/",
-        "pubDate": "2026-11-26T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Quali borse acquistare con il Black Friday? Ecco 7 modelli da puntare al volo",
-        "description": "Non facciamo altro che inserire nuovi modelli alla nostra wishlist, ogni scusa è buona per acquistarne di nuove e ora che sono iniziate le offerte del Black Fri…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/borse-da-comprare-con-il-black-friday-in-sconto-tote-bag-pochette-tracolla-mini-a-spalla-firmate-furla-demellier-1017376",
-        "pubDate": "2026-11-26T11:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/COVER_Borse_Black_Friday.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Piumini: 6 modi cool per indossarli e trasformarli nel caposalla più fashion della fall-winter",
-        "description": "Se c’è un capospalla in particolare che, per lungo tempo, le cool girls non hanno considerato “in”, è proprio il piumino.In quanto capo “tecnico”, la puffer jac…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/come-abbinare-piumino-donna-inspo-look-instagram-1016970",
-        "pubDate": "2026-11-26T06:32:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_DESKTOP_piumini_IG.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Louis Vuitton celebra Keith Haring: la moda diventa arte",
-        "description": "La collezione Louis Vuitton Keith Haring porta il linguaggio inconfondibile dell&#8217;artista americano nel mondo della moda, trasformando alcune delle creazio…",
-        "link": "https://www.grazia.it/moda/news-moda/louis-vuitton-keith-haring-collezione-borse-1017148",
-        "pubDate": "2026-11-25T15:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/ok-apertura-1-1.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
       }
     ],
     "lifestyle": [
       {
-        "title": "Castagnelle pugliesi, la ricetta originale dei biscotti natalizi di Bari che si prepara in casa",
-        "description": "La ricetta originale delle castagnelle pugliesi, i dolcetti natalizi di Bari con mandorle, cacao e cannella. Ingredienti e passaggi per prepararli fragranti e m…",
-        "link": "https://www.gustoblog.it/2026/11/30/castagnelle-pugliesi-ricetta-originale/",
-        "pubDate": "2026-11-30T17:43:08+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "I panettoni al cioccolato da comprare a Natale 2026",
-        "description": "Dal cacao monorigine al sigaro cubano, dal pepe di Sichuan alle infusioni di rabarbaro, genziana e china: 22 grandi lievitati al cioccolato per il Natale 2026, …",
-        "link": "https://www.dissapore.com/spesa/i-panettoni-al-cioccolato-da-comprare-a-natale-2026/",
-        "pubDate": "2026-11-30T17:35:42+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/panettone-ciacco-papalele-al-cioccolato.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Gli italiani risparmiano su tutto tranne che sull’aperitivo in casa",
-        "description": "Secondo i dati di un recente report di NielsenIQ gli italiani sono i consumatori più cauti d'Europa, ma non rinunciano proprio a tutto.\nL'articolo Gli italiani …",
-        "link": "https://www.dissapore.com/notizie/gli-italiani-risparmiano-su-tutto-tranne-che-sullaperitivo-in-casa/",
-        "pubDate": "2026-11-30T13:56:35+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/kiwi-giallo-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Chiude dopo 27 anni il bistrot di New York famoso per i pancakes e i film di Hollywood",
-        "description": "Dopo 27 anni chiude il Pershing Square, il bistrot di Manhattan famoso per i pancakes e le apparizioni nei film. Ora i residenti si interrogano sul suo futuro…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/pershing-square-new-york-chiusura-ristorante-pancakes/",
-        "pubDate": "2026-11-30T13:28:48+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Addio ad Angelino, il barista romano che per 70 anni ha servito caffè in giacca e cravatta",
-        "description": "Angelo Salis aveva 88 anni e lavorava al Bar Farnese di Roma da quando ne aveva 17. A ricordarlo anche Jason Horowitz, giornalista del New York Times…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/angelo-salis-bar-farnese-roma-morto-barista/",
-        "pubDate": "2026-11-30T13:08:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Fratello e sorella aprono a Milano un’osteria dove non si prenota. E conquistano il Gambero Rosso",
-        "description": "Vladimiro e Caterina Poma hanno aperto a Lambrate un'osteria senza prenotazioni e un bistrot da 24 coperti, premiati come Novità dell'anno dal Gambero Rosso…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/sorelle-poma-milano-osteria-bistrot-lambrate/",
-        "pubDate": "2026-11-30T13:05:42+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il piatto contadino siciliano ricco di proteine che era vegano prima che diventasse di moda",
-        "description": "Nato dalla cucina contadina, il macco è una crema di fave secche diffusa soprattutto nel Sud Italia. Un piatto essenziale, naturalmente vegetale, che racconta s…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/macco-fave-storia-piatto-contadino-sicilia/",
-        "pubDate": "2026-11-30T12:44:44+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Matteo Bassetti: “Il prossimo cibo demonizzato? Scommetterei sulla carne”",
-        "description": "Continuiamo a trattare iil cibo come una religione: dogmi, peccati, demoni. Nascono mode alimentari e si definiscono alimenti tabù. E così continuerà in futuro…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/matteo-bassetti-carne-alimentazione-cibi-demonizzati/",
-        "pubDate": "2026-11-30T12:43:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Ad Asti c’è una pasticceria di oltre cent’anni che prepara una polentina senza mais",
-        "description": "Fondata nel 1912, la pasticceria Giordanino di Asti conserva gli arredi storici e le ricette di dolci come la Polentina delle tre mandorle, nata nel 1928…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pasticceria-giordanino-asti-polentina-tre-mandorle/",
-        "pubDate": "2026-11-30T12:40:52+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Crumpet: le focaccine spugnose inglesi che si preparano oggi in casa in 30 minuti",
-        "description": "Scopri come fare i crumpet, le focaccine spugnose inglesi. Ricetta base, storia e differenze con pancake e waffle per prepararli perfetti a casa.…",
-        "link": "https://www.gustoblog.it/2026/11/30/crumpet-ricetta-focaccine-inglesi/",
-        "pubDate": "2026-11-30T12:01:10+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Cantine ancora piene di vino: la campagna 2026 si chiude con un aumento delle scorte del 13,5%",
-        "description": "Nel triennio, si è passati da una percentuale dall'86,9% del 2025 al 97,7% del 202. Possibili effetti su immobilizzazioni finanziarie, costi di stoccaggio e pre…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/giacenze-vino-cantine-campagna-2026/",
-        "pubDate": "2026-11-30T11:30:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Quando (e dove) Dissapore premierà i migliori panettoni e pandori del 2026",
-        "description": "Per la prima volta al Mercato Centrale di Roma, mercoledì 2 dicembre dalle 16, sarà svelata la classifica di panettoni e pandori di Dissapore 2026.\nL'articolo Q…",
-        "link": "https://www.dissapore.com/notizie/quando-e-dove-dissapore-premiera-i-migliori-panettoni-e-pandori-del-2026/",
-        "pubDate": "2026-11-30T10:55:22+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2024/11/NELLYS-INTERO-2.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Perché ci piace quando il cibo arriva in tavola così caldo da doverci soffiare sopra",
-        "description": "Dalla scienza del gusto al gesto di soffiare sul cucchiaio di un bambino. Cosa racconta il nostro rapporto con il cibo caldo e il piacere di mangiare…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/cibo-caldo-temperatura-gusto-piacere-soffiare-piatto/",
-        "pubDate": "2026-11-30T10:12:49+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Un pizzaiolo e uno chef di alta cucina firmano insieme un menu. E ora aprono a Palermo",
-        "description": "Il pizzaiolo Daniele Cacciuolo e lo chef Pierluigi Gallo firmano una nuova carta a quattro mani. A gennaio è prevista l'apertura di una seconda sede a Palermo…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/daniele-cacciuolo-pierluigi-gallo-pizzeria-palermo/",
-        "pubDate": "2026-11-30T10:11:04+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché la zuppa inglese si chiama così se gli inglesi non la conoscono?",
-        "description": "Dalle zuppe dolci medievali ai ricettari dell'Ottocento. Le origini della zuppa inglese e le ragioni per cui oggi fatica a competere con il tiramisù…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/zuppa-inglese-origini-storia-nome-tiramisu/",
-        "pubDate": "2026-11-30T10:10:30+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Vini, spiriti e aceti: 3 miliardi di euro nella distribuzione moderna nei primi nove mesi del 2026",
-        "description": "Il mercato italiano dei comparti Vini, Spiriti e Aceti raggiunge i 3 miliardi di euro nei primi nove mesi del 2026 nella distribuzione moderna. Sul fronte inter…",
-        "link": "https://www.winemag.it/vini-spiriti-e-aceti-3-miliardi-di-euro-nella-distribuzione-moderna-nei-primi-nove-mesi-del-2026/",
-        "pubDate": "2026-11-30T09:51:05+00:00",
+        "title": "Rotaria, un passo più lungo della gamba del Roero",
+        "description": "Rotaria, ovvero un nuovo modo di raccontare i vini del Roero attraverso i suoli, suddividendoli tra sabbia, argilla e marna. Quattordici produttori hanno aderit…",
+        "link": "https://www.winemag.it/rotaria-roero-vini-suoli-sabbia-argilla-marna/",
+        "pubDate": "2026-12-01T23:15:00+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Mamertino DOC, Carmelo Grasso è il nuovo presidente del Consorzio di tutela",
-        "description": "Il Consorzio di Tutela del Mamertino DOC rinnova i propri organi sociali e affida la presidenza a Carmelo Grasso, titolare di Feudo Solarìa. Il nuovo Consiglio …",
-        "link": "https://www.winemag.it/mamertino-doc-carmelo-grasso-nuovo-presidente-consorzio-tutela/",
-        "pubDate": "2026-11-30T09:39:00+00:00",
+        "title": "Girelle alla cannella vegane: la ricetta per preparare oggi in casa rotoli morbidi e golosi senza uova né burro",
+        "description": "Scopri come preparare cinnamon rolls vegani morbidi e golosi senza uova né burro, con sostituti plant-based e glassa vegana.…",
+        "link": "https://www.gustoblog.it/2026/12/01/cinnamon-rolls-vegani-ricetta/",
+        "pubDate": "2026-12-01T22:20:21+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Polpo alla luciana: la ricetta napoletana autentica che arriva in tavola in un’ora",
+        "description": "Scopri come preparare il polpo alla luciana tradizionale con pomodori e olive: la ricetta napoletana passo dopo passo, pronta in un'ora.…",
+        "link": "https://www.gustoblog.it/2026/12/01/polpo-alla-luciana-ricetta/",
+        "pubDate": "2026-12-01T17:44:31+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Barolo Docg 2022 Cannubi, Fratelli Serio & Battista Borgogno",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezioni migliori vini italiani 2026\nL'articolo Barolo Docg 2022 Cannubi, Fratelli Serio   Battista Borgogno proviene da Winema…",
+        "link": "https://www.winemag.it/barolo-docg-2022-cannubi-fratelli-serio-battista-borgogno/",
+        "pubDate": "2026-12-01T17:04:15+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Il 3 dicembre arriva a Napoli “In Panettone Veritas”",
-        "description": "Il panettone artigianale campano incontra i vini delle Donne del Vino della Campania in un percorso di degustazione tra le boutique e le attività commerciali di…",
-        "link": "https://www.winemag.it/3-dicembre-arriva-napoli-panettone-veritas/",
-        "pubDate": "2026-11-30T08:00:00+00:00",
+        "title": "Barolo Docg Bussia Vigna Pianpolvere 2020, Famiglia Anselma",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezioni migliori vini italiani 2026\nL'articolo Barolo Docg Bussia Vigna Pianpolvere 2020, Famiglia Anselma proviene da Winemag…",
+        "link": "https://www.winemag.it/barolo-docg-bussia-vigna-pianpolvere-2020-famiglia-anselma/",
+        "pubDate": "2026-12-01T17:04:14+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "In Inghilterra i ristoratori non ne possono più di rispondere alle telefonate dell’AI",
-        "description": "Un nuovo agente di Meta sta mettendo in crisi chi si occupa di prenotare i tavoli nei ristoranti: c'è già chi rimpiange le telefonate tra esseri umani.\nL'artico…",
-        "link": "https://www.dissapore.com/notizie/in-inghilterra-i-ristoratori-non-ne-possono-piu-di-rispondere-alle-telefonate-dellai/",
-        "pubDate": "2026-11-30T06:30:41+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/papa-johns-pizza.jpg?width=300&height=150&quality=75",
+        "title": "Barolo Docg del Comune di Serralunga 2020, Famiglia Anselma",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezioni migliori vini italiani 2026\nL'articolo Barolo Docg del Comune di Serralunga 2020, Famiglia Anselma proviene da Winemag…",
+        "link": "https://www.winemag.it/barolo-docg-del-comune-di-serralunga-2020-famiglia-anselma/",
+        "pubDate": "2026-12-01T17:04:13+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Nebbiolo d’Alba Doc 2023 Parigi, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 92 / 100 Medaglia Silver Guida Winemag 2027\nL'articolo Nebbiolo d&#8217;Alba Doc 2023 Parigi, Mauro Sebaste proviene da Winemag.it - Davide Bo…",
+        "link": "https://www.winemag.it/nebbiolo-dalba-doc-2023-parigi-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:12+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg 2022 Cerretta, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 96 / 100 Medaglia Grand Gold Guida Winemag 2027\nL'articolo Barolo Docg 2022 Cerretta, Mauro Sebaste proviene da Winemag.it - Davide Bortone: w…",
+        "link": "https://www.winemag.it/barolo-docg-2022-cerretta-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:11+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg 2022 Trèsüri, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 96 / 100 Medaglia Grand Gold Guida Winemag 2027\nL'articolo Barolo Docg 2022 Trèsüri, Mauro Sebaste proviene da Winemag.it - Davide Bortone: wi…",
+        "link": "https://www.winemag.it/barolo-docg-2022-tresuri-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:10+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg Riserva 2020 Ghè, Mauro Sebaste",
+        "description": "PUNTEGGIO WINEMAG 92 / 100 Medaglia Silver Guida Winemag 2027\nL'articolo Barolo Docg Riserva 2020 Ghè, Mauro Sebaste proviene da Winemag.it - Davide Bortone: wi…",
+        "link": "https://www.winemag.it/barolo-docg-riserva-2020-ghe-mauro-sebaste/",
+        "pubDate": "2026-12-01T17:04:09+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Valpolicella Doc Classico Superiore 2022 Fabriseria, Tedeschi",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Valpolicella Doc Classico Superiore 2022 Fabriseria, Tedeschi proviene da Winemag.it - Da…",
+        "link": "https://www.winemag.it/valpolicella-doc-classico-superiore-2022-fabriseria-tedeschi/",
+        "pubDate": "2026-12-01T17:04:08+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Barolo Docg 2020, Famiglia Anselma",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Barolo Docg 2020, Famiglia Anselma proviene da Winemag.it - Davide Bortone: wine magazine…",
+        "link": "https://www.winemag.it/barolo-docg-2020-famiglia-anselma/",
+        "pubDate": "2026-12-01T17:04:07+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Perché a Shanghai vanno matti per la cucina italiana. I 13 locali premiati dal Gambero Rosso",
+        "description": "Da Vittorio, Niko Romito, le pizzerie dei fratelli Salvo e il Bar Leone di Lorenzo Antinori: i 13 locali premiati a Shanghai dalla guida Top Italian Restaurants…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/migliori-ristoranti-italiani-shanghai-2027/",
+        "pubDate": "2026-12-01T15:54:11+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "The Great Pizza Guide 2027: quali sono le 100 migliori pizzerie d’Italia",
+        "description": "La seconda edizione della selezione delle 100 migliori pizzerie italiane è stata presentata alla Città della Scienza di Napoli, e ci sono novità interessanti.\nL…",
+        "link": "https://www.dissapore.com/pizzerie/the-great-pizza-guide-2027-quali-sono-le-100-migliori-pizzerie-ditalia/",
+        "pubDate": "2026-12-01T14:51:05+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/great-pizza-cover.jpg?width=660&amp;height=0&amp;quality=75",
         "cat": "Cucina",
         "source": "Dissapore"
       },
       {
-        "title": "Brutti ma buoni: la ricetta originale con meringa e nocciole tostate",
-        "description": "Scopri come preparare i brutti ma buoni, il classico biscotto piemontese con meringa e nocciole. Tecnica di montatura, tostatura e conservazione.…",
-        "link": "https://www.gustoblog.it/2026/11/30/ricetta-brutti-ma-buoni-meringa-nocciole/",
-        "pubDate": "2026-11-30T06:25:05+00:00",
+        "title": "Risotto alle castagne: il primo autunnale cremoso che si prepara in 30 minuti",
+        "description": "Scopri come preparare il risotto alle castagne autunnale e cremoso. Ricetta con Carnaroli o Arborio, castagne tostate e mantecatura perfetta.…",
+        "link": "https://www.gustoblog.it/2026/12/01/risotto-castagne-cremoso-30-minuti/",
+        "pubDate": "2026-12-01T11:59:30+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
+      },
+      {
+        "title": "L’Amarone sfida i vini francesi nel fine dining americano con un prezzo medio di 486 dollari",
+        "description": "Nei ristoranti americani Michelin le carte dei vini parlano francese. L'Italia si colloca al terzo posto grazie a denominazioni premium come l'Amarone. Il succe…",
+        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/amarone-carte-vini-stati-uniti/",
+        "pubDate": "2026-12-01T11:32:13+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Il mondo si è dimenticato di proteggere l’ingrediente fondamentale del nostro cibo",
+        "description": "L’ingrediente fondamentale di tutto ciò che mangiamo è anche il grande dimenticato delle politiche ambientali. L’appello degli scienziati per un trattato intern…",
+        "link": "https://www.dissapore.com/alimentazione/il-mondo-si-e-dimenticato-di-proteggere-lingrediente-fondamentale-del-nostro-cibo/",
+        "pubDate": "2026-12-01T10:54:27+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2025/10/terra-cover.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
+      {
+        "title": "A Stoccolma c’è un ristorante italiano del 1978 che insegna agli svedesi a rispettare l’olio extravergine",
+        "description": "Aperto nel 1978, Mancini è un ristorante italiano nel cuore di Stoccolma, con una cucina fondata sulla qualità delle materie prime e una cantina di soli vini it…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/a-stoccolma-ce-un-ristorante-italiano-del-1978-che-insegna-agli-svedesi-a-rispettare-lolio-extravergine/",
+        "pubDate": "2026-12-01T10:03:30+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Una delle migliori pizzerie di Bologna lascia la Bolognina e si trasferisce in centro",
+        "description": "Pasquale Penne trasferisce Bianco Farina, pizzeria premiata con Due Spicchi dal Gambero Rosso, in via San Felice. Il nuovo menu comprende anche pizze fritte e a…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/bianco-farina-bologna-pizzeria-pasquale-penne-nuova-sede/",
+        "pubDate": "2026-12-01T09:55:08+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Ha ingannato i più ricchi collezionisti di vino al mondo. Oggi si fa pagare per le sue imitazioni",
+        "description": "L'ascesa, l'arresto e il ritorno nel mondo del vino di Rudy Kurniawan, il falsario che ha messo in crisi il mercato internazionale delle bottiglie da collezione…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/rudy-kurniawan-falsario-vino-storia-truffa/",
+        "pubDate": "2026-12-01T09:49:21+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       }
     ]
   }
