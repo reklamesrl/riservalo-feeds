@@ -1,7 +1,97 @@
 {
-  "generated": "2026-12-05T23:51:58.756015+00:00",
+  "generated": "2026-12-06T15:19:19.246572+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Scopri gli oli viso da provare per una pelle più morbida, elastica e luminosa d’Inverno",
+        "description": "Quando il freddo mette alla prova la pelle, è il momento di cambiare strategia. Ecco una selezione mirata di oli viso pensati per nutrire, proteggere e restitui…",
+        "link": "https://www.stylosophy.it/articolo/oli-viso-da-provare-per-una-pelle-piu-morbida-elastica-e-luminosa-dinverno/244941/",
+        "pubDate": "2026-12-06T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "In Calabria ha aperto un ristorante dove si può mangiare direttamente in cucina con 80 euro",
+        "description": "La famiglia Abbruzzino chiude lo storico ristorante di Catanzaro e apre Braïa a Soverato, un locale informale dedicato al pescato del giorno e alla cucina alla …",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/in-calabria-ha-aperto-un-ristorante-dove-si-puo-mangiare-direttamente-in-cucina-con-80-euro/",
+        "pubDate": "2026-12-06T13:08:02+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Piatti pronti e sodio: quanto sale nascosto mangiamo davvero in una sola porzione",
+        "description": "Uno studio SINU 2026 rivela che il sodio nei piatti pronti supera i limiti OMS nel 91% dei casi. Una porzione può coprire il 50% del sodio giornaliero consentit…",
+        "link": "https://www.gustoblog.it/2026/12/06/sodio-piatti-pronti-sale-nascosto/",
+        "pubDate": "2026-12-06T11:59:18+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Lo chef che va a pescare di notte in Laguna e guida uno dei migliori ristoranti di Venezia",
+        "description": "Donato Ascani conquista le Tre Forchette del Gambero Rosso con Glam, il ristorante veneziano di Enrico Bartolini, dove sperimenta con i prodotti della Laguna…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/glam-venezia-donato-ascani-ristorante-bartolini/",
+        "pubDate": "2026-12-06T10:30:23+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Nelle Marche c’è un antico piatto di pasta che i contadini preparavano per festeggiare la fine della trebbiatura",
+        "description": "I moccolotti de lo vatte sono un'antica specialità marchigiana con ragù di animali da cortile e lardo, legata ai pranzi collettivi di fine trebbiatura…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/moccolotti-de-lo-vatte-pasta-marchigiana-storia-ricetta/",
+        "pubDate": "2026-12-06T09:01:33+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "I migliori Gewürztraminer secondo il Gambero Rosso, a partire da 11 euro",
+        "description": "Alla scoperta del bianco aromatico nelle versioni più riuscite. Oltre ai fuoriclasse da provare almeno una volta o da regalare, troverete anche etichette dal pi…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-gewurztraminer-2027/",
+        "pubDate": "2026-12-06T08:26:50+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "A Roma c’è un supermercato con terrazza in pieno centro dove si pranza con meno di 10 euro",
+        "description": "In via Tomacelli, a pochi passi da via del Corso, Esselunga ha un supermercato con bistrot, terrazza, circa 100 posti a sedere e un'enoteca da oltre 180 etichet…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/roma-esselunga-laesse-supermercato-terrazza-bistrot/",
+        "pubDate": "2026-12-06T06:47:29+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Ha 27 anni e guida un ristorante che ne ha 269. Per cucinare studia un libro del Settecento",
+        "description": "Francesco Rovai, classe 1999, guida la cucina del Del Cambio di Torino. Per reinterpretare la tradizione piemontese studia un trattato di gastronomia pubblicato…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/francesco-rovai-chef-del-cambio-torino/",
+        "pubDate": "2026-12-06T06:05:26+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Natale e Capodanno 2026, tre mocktail analcolici con HUROM H310A",
+        "description": "Le bevande analcoliche conquistano spazio sulle tavole delle Feste. Per Natale e Capodanno 2026, HUROM propone tre ricette di mocktail a base di frutta, verdura…",
+        "link": "https://www.winemag.it/natale-e-capodanno-2026-tre-mocktail-analcolici-con-hurom-h310a/",
+        "pubDate": "2026-12-06T05:00:00+00:00",
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Cestini di pasta sfoglia: la ricetta base e 4 ripieni per antipasti e aperitivi",
+        "description": "Scopri come preparare i cestini di pasta sfoglia ricetta con la base croccante e quattro varianti di ripieno per antipasti e aperitivi.…",
+        "link": "https://www.gustoblog.it/2026/12/06/cestini-pasta-sfoglia-ricetta/",
+        "pubDate": "2026-12-06T01:50:34+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
       {
         "title": "Elezioni ONAV 2026, Frassineti vince con il 70%: battuta Grassini",
         "description": "Elezioni ONAV 2026: Frassineti nuovo presidente, vince con il 70,12%. Lista Grassini, quattro consiglieri. Tutti i risultati e le preferenze.\nL'articolo Elezion…",
@@ -91,99 +181,18 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "Guida de L’Espresso 2027: Uliassi prende 20/20 e i 5 Cappelli diventano 27",
-        "description": "Novantuno nuovi ingressi, punteggi pieni raddoppiati, Roma che sorpassa Milano e un volume unico per ristoranti e cantine. Ecco cosa c'è da sapere sulla nuova g…",
-        "link": "https://www.dissapore.com/notizie/guida-de-lespresso-2027-uliassi-prende-20-20-e-i-5-cappelli-diventano-27/",
-        "pubDate": "2026-12-05T11:42:04+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/03/15_Cinghiale-dellappennino-in-salse-antiche-con-agresto-duva-acerba-Jessica-Rosval-ph-Andrea-Di-lorenzo-scaled-e1773164304452.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Sette portate a 95 euro. Come si mangia in uno dei ristoranti più originali di Milano",
-        "description": "Nell'ex casa cantoniera sul Naviglio Pavese, Nicola Bonora esplora le potenzialità della pasta con Fuori fuoco, il nuovo percorso degustazione di Motelombroso a…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/motelombroso-milano-nicola-bonora-menu-pasta/",
-        "pubDate": "2026-12-05T11:09:09+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Cosa comprare da H&M a Dicembre: 10 “chicche” della stagione fredda da non perdere",
-        "description": "Dicembre è il mese in cui la voglia di osare un po&#8217; di più con il look diventa quasi irresistibile, tra serate di gala, cene in famiglia, aperitivi con le…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/cosa-comprare-da-hm-a-dicembre-10-chicche-della-stagione-fredda-da-non-perdere-1018297",
-        "pubDate": "2026-12-05T11:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_cosa_comprare_HM.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Lavorare senza sosta è davvero la misura dell’artigianalità? La nuova gastronomia riscrive le regole del sacrificio",
-        "description": "Dalla crisi dei bar di quartiere ai nuovi calendari produttivi dei fornai: come cambiano le rappresentazioni del lavoro, del successo professionale e della qual…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/lavoro-soglia-sacrificio-rivoluzione-nuova-gastronomia/",
-        "pubDate": "2026-12-05T10:03:50+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Come sta cambiando il Brunello di Montalcino della cantina che ne ha fatto la storia",
-        "description": "Affinamenti più brevi in legno, maggiore permanenza in bottiglia e una nuova concezione della Riserva. Abbiamo assaggiato in anteprima tre vini di Biondi-Santi…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/biondi-santi-brunello-montalcino-nuove-annate/",
-        "pubDate": "2026-12-05T08:55:41+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché dovremmo abituarci a portare a casa il vino che avanza al ristorante",
-        "description": "Trenta ristoranti di Verona aderiscono al progetto Wine Bag della Camera di Commercio per ridurre gli sprechi e promuovere un consumo responsabile del vino…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/wine-bag-verona-vino-ristorante-bottiglia-casa/",
-        "pubDate": "2026-12-05T08:17:28+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dior e la collezione Fall 2027 che rende omaggio a Dublino e all’Irlanda: 5 highlight dello show",
-        "description": "A Dublino, nella città in cui tutto è cominciato: è proprio qui che Jonathan Anderson ha presentato la collezione Fall 2027 di Dior. Il designer, che nella capi…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/collezione-fall-2027-dior-dublino-old-library-trinity-college-jonathan-anderson-sabrina-carpenter-bar-jacket-tweed-irlanda-1019812",
-        "pubDate": "2026-12-05T07:30:24+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/DESK_Dior.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "“Maglione + gonna”: l’abbinamento cozy e chic di stagione in 5 look da provare",
-        "description": "La prima cosa che ci viene in mente di fare, specialmente in quei giorni in cui siamo di fretta, è tirare fuori dall’armadio il primo pullover che ci capita tra…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/come-abbinare-maglione-gonna-midi-lunga-collo-alto-cardigan-pelle-idee-outfit-donna-1019418",
-        "pubDate": "2026-12-05T06:30:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Maglione_gonna.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Pizzata ligure senza lievito: la ricetta con due sfoglie croccanti e formaggio pronta in un’ora",
-        "description": "La pizzata ligure è una ricetta senza lievito con due sfoglie croccanti e ripieno di formaggio morbido. Preparazione in un'ora, passo dopo passo.…",
-        "link": "https://www.gustoblog.it/2026/12/05/pizzata-ligure-ricetta-sfoglie/",
-        "pubDate": "2026-12-05T06:26:26+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Ha 90 anni e lavora ancora di notte per fare i panettoni. La storia di Achille Zoia",
-        "description": "A 90 anni Achille Zoia lavora ancora in laboratorio. Dagli inizi nella pasticceria del padre all'amicizia con Iginio Massari e alla nascita del Panettone Paradi…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/achille-zoia-storia-pasticcere-panettone-paradiso/",
-        "pubDate": "2026-12-05T06:20:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
       }
     ],
     "moda": [
+      {
+        "title": "Scopri gli oli viso da provare per una pelle più morbida, elastica e luminosa d’Inverno",
+        "description": "Quando il freddo mette alla prova la pelle, è il momento di cambiare strategia. Ecco una selezione mirata di oli viso pensati per nutrire, proteggere e restitui…",
+        "link": "https://www.stylosophy.it/articolo/oli-viso-da-provare-per-una-pelle-piu-morbida-elastica-e-luminosa-dinverno/244941/",
+        "pubDate": "2026-12-06T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Arreda il salotto per le Feste: trucchi e dettagli per un’atmosfera natalizia perfetta",
         "description": "Il cuore pulsante della casa si veste a festa. Vi guidiamo attraverso trucchi di stile, segreti di layering e giochi di luce per creare un salotto avvolgente, c…",
@@ -354,18 +363,90 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "Ilary Blasi in rosso fuoco alla finale del Gf Vip: l’abito perfetto per le feste 2026",
-        "description": "Ilary Blasi chiude questa edizione del Grande Fratello Vip con l'abito rosso fuoco perfetto per le feste 2026.…",
-        "link": "https://www.stylosophy.it/articolo/ilary-blasi-in-rosso-fuoco-alla-finale-del-gf-vip-labito-perfetto-per-le-feste-2026/254521/",
-        "pubDate": "2026-12-01T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
       }
     ],
     "lifestyle": [
+      {
+        "title": "In Calabria ha aperto un ristorante dove si può mangiare direttamente in cucina con 80 euro",
+        "description": "La famiglia Abbruzzino chiude lo storico ristorante di Catanzaro e apre Braïa a Soverato, un locale informale dedicato al pescato del giorno e alla cucina alla …",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/in-calabria-ha-aperto-un-ristorante-dove-si-puo-mangiare-direttamente-in-cucina-con-80-euro/",
+        "pubDate": "2026-12-06T13:08:02+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Piatti pronti e sodio: quanto sale nascosto mangiamo davvero in una sola porzione",
+        "description": "Uno studio SINU 2026 rivela che il sodio nei piatti pronti supera i limiti OMS nel 91% dei casi. Una porzione può coprire il 50% del sodio giornaliero consentit…",
+        "link": "https://www.gustoblog.it/2026/12/06/sodio-piatti-pronti-sale-nascosto/",
+        "pubDate": "2026-12-06T11:59:18+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Lo chef che va a pescare di notte in Laguna e guida uno dei migliori ristoranti di Venezia",
+        "description": "Donato Ascani conquista le Tre Forchette del Gambero Rosso con Glam, il ristorante veneziano di Enrico Bartolini, dove sperimenta con i prodotti della Laguna…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/glam-venezia-donato-ascani-ristorante-bartolini/",
+        "pubDate": "2026-12-06T10:30:23+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Nelle Marche c’è un antico piatto di pasta che i contadini preparavano per festeggiare la fine della trebbiatura",
+        "description": "I moccolotti de lo vatte sono un'antica specialità marchigiana con ragù di animali da cortile e lardo, legata ai pranzi collettivi di fine trebbiatura…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/moccolotti-de-lo-vatte-pasta-marchigiana-storia-ricetta/",
+        "pubDate": "2026-12-06T09:01:33+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "I migliori Gewürztraminer secondo il Gambero Rosso, a partire da 11 euro",
+        "description": "Alla scoperta del bianco aromatico nelle versioni più riuscite. Oltre ai fuoriclasse da provare almeno una volta o da regalare, troverete anche etichette dal pi…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-gewurztraminer-2027/",
+        "pubDate": "2026-12-06T08:26:50+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "A Roma c’è un supermercato con terrazza in pieno centro dove si pranza con meno di 10 euro",
+        "description": "In via Tomacelli, a pochi passi da via del Corso, Esselunga ha un supermercato con bistrot, terrazza, circa 100 posti a sedere e un'enoteca da oltre 180 etichet…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/roma-esselunga-laesse-supermercato-terrazza-bistrot/",
+        "pubDate": "2026-12-06T06:47:29+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Ha 27 anni e guida un ristorante che ne ha 269. Per cucinare studia un libro del Settecento",
+        "description": "Francesco Rovai, classe 1999, guida la cucina del Del Cambio di Torino. Per reinterpretare la tradizione piemontese studia un trattato di gastronomia pubblicato…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/francesco-rovai-chef-del-cambio-torino/",
+        "pubDate": "2026-12-06T06:05:26+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Natale e Capodanno 2026, tre mocktail analcolici con HUROM H310A",
+        "description": "Le bevande analcoliche conquistano spazio sulle tavole delle Feste. Per Natale e Capodanno 2026, HUROM propone tre ricette di mocktail a base di frutta, verdura…",
+        "link": "https://www.winemag.it/natale-e-capodanno-2026-tre-mocktail-analcolici-con-hurom-h310a/",
+        "pubDate": "2026-12-06T05:00:00+00:00",
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Cestini di pasta sfoglia: la ricetta base e 4 ripieni per antipasti e aperitivi",
+        "description": "Scopri come preparare i cestini di pasta sfoglia ricetta con la base croccante e quattro varianti di ripieno per antipasti e aperitivi.…",
+        "link": "https://www.gustoblog.it/2026/12/06/cestini-pasta-sfoglia-ricetta/",
+        "pubDate": "2026-12-06T01:50:34+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
       {
         "title": "Elezioni ONAV 2026, Frassineti vince con il 70%: battuta Grassini",
         "description": "Elezioni ONAV 2026: Frassineti nuovo presidente, vince con il 70,12%. Lista Grassini, quattro consiglieri. Tutti i risultati e le preferenze.\nL'articolo Elezion…",
@@ -464,87 +545,6 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "Come sta cambiando il Brunello di Montalcino della cantina che ne ha fatto la storia",
-        "description": "Affinamenti più brevi in legno, maggiore permanenza in bottiglia e una nuova concezione della Riserva. Abbiamo assaggiato in anteprima tre vini di Biondi-Santi…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/biondi-santi-brunello-montalcino-nuove-annate/",
-        "pubDate": "2026-12-05T08:55:41+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché dovremmo abituarci a portare a casa il vino che avanza al ristorante",
-        "description": "Trenta ristoranti di Verona aderiscono al progetto Wine Bag della Camera di Commercio per ridurre gli sprechi e promuovere un consumo responsabile del vino…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/wine-bag-verona-vino-ristorante-bottiglia-casa/",
-        "pubDate": "2026-12-05T08:17:28+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Pizzata ligure senza lievito: la ricetta con due sfoglie croccanti e formaggio pronta in un’ora",
-        "description": "La pizzata ligure è una ricetta senza lievito con due sfoglie croccanti e ripieno di formaggio morbido. Preparazione in un'ora, passo dopo passo.…",
-        "link": "https://www.gustoblog.it/2026/12/05/pizzata-ligure-ricetta-sfoglie/",
-        "pubDate": "2026-12-05T06:26:26+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Ha 90 anni e lavora ancora di notte per fare i panettoni. La storia di Achille Zoia",
-        "description": "A 90 anni Achille Zoia lavora ancora in laboratorio. Dagli inizi nella pasticceria del padre all'amicizia con Iginio Massari e alla nascita del Panettone Paradi…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/achille-zoia-storia-pasticcere-panettone-paradiso/",
-        "pubDate": "2026-12-05T06:20:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Fiera internazionale dei Tartufi d’Abruzzo 2026: 350 quintali di raccolta e oltre 10 milioni di euro di fatturato",
-        "description": "L’Abruzzo produce circa 350 quintali di tartufo, per un volume d’affari che supera i 10 milioni di euro. Sono circa 3.600 i tartufai registrati e operativi nell…",
-        "link": "https://www.winemag.it/fiera-internazionale-dei-tartufi-dabruzzo-2026-350-quintali-di-raccolta-e-oltre-10-milioni-di-euro-di-fatturato/",
-        "pubDate": "2026-12-05T05:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Pesto di salvia: la ricetta veloce e cremosa che arriva in tavola in 10 minuti",
-        "description": "Scopri come preparare il pesto di salvia, un condimento cremoso e veloce alternativo al classico genovese. Ricetta con ingredienti semplici e procedimento passo…",
-        "link": "https://www.gustoblog.it/2026/12/05/pesto-salvia-ricetta-veloce/",
-        "pubDate": "2026-12-05T01:50:31+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Lasagne di crêpes con ragù di carne: il primo ricco e goloso che si prepara oggi in casa",
-        "description": "Le lasagne di crepes sono un primo elegante e delicato: scopri come prepararle con ragù di carne e besciamella, strato per strato.…",
-        "link": "https://www.gustoblog.it/2026/12/04/lasagne-crepes-ragu-carne/",
-        "pubDate": "2026-12-04T22:20:22+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Olio nuovo: come riconoscerlo davvero e non farsi ingannare dalle etichette",
-        "description": "Scopri come riconoscere l'olio nuovo davvero leggendo l'etichetta, smascherando il marketing ingannevole e i veri indicatori di freschezza secondo la normativa.…",
-        "link": "https://www.gustoblog.it/2026/12/04/olio-nuovo-come-riconoscerlo/",
-        "pubDate": "2026-12-04T17:44:27+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Louis Roederer, primo Champagne Blanc de Noirs in 250 anni",
-        "description": "Il cambiamento climatico apre un nuovo capitolo nella storia di Louis Roederer. Nell’anno del 250° anniversario dalla fondazione, la maison di Champagne present…",
-        "link": "https://www.winemag.it/louis-roederer-champagne-blanc-de-noirs-2019-verzy/",
-        "pubDate": "2026-12-04T17:03:17+00:00",
-        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Louis-Roederer-primo-Champagne-Blanc-de-Noirs-in-250-anni-1.jpg",
-        "cat": "Vino",
-        "source": "Wine Mag"
       }
     ]
   }
