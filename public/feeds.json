@@ -1,33 +1,114 @@
 {
-  "generated": "2026-12-08T17:45:27.329229+00:00",
+  "generated": "2026-12-09T03:19:32.025118+00:00",
   "feeds": {
     "offerte": [
       {
-        "title": "Dieci antipasti di Natale che stupiscono gli ospiti e si preparano in mezz’ora",
-        "description": "Scopri 10 antipasti di Natale facili e scenografici da preparare in meno di mezz'ora: alberelli di frittata, ghirlanda di pasta sfoglia e altre idee per sorpren…",
-        "link": "https://www.gustoblog.it/2026/12/08/antipasti-natale-facili-ricette/",
-        "pubDate": "2026-12-08T17:44:44+00:00",
+        "title": "Panettone gastronomico: 9 abbinamenti salati che vanno oltre salmone e maionese",
+        "description": "Scopri 9 abbinamenti originali per il panettone gastronomico oltre salmone e maionese: tonno, gamberi, formaggi e salumi per farciture sofisticate.…",
+        "link": "https://www.gustoblog.it/2026/12/09/panettone-gastronomico-abbinamenti-salati/",
+        "pubDate": "2026-12-09T00:59:49+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Castagne perfette in tre mosse: forno, padella e friggitrice ad aria, i tempi e le temperature che funzionano",
-        "description": "Scopri come cuocere le castagne con tre metodi diversi: forno, padella e friggitrice ad aria. Tempi, temperature e tecniche per castagne perfette.…",
-        "link": "https://www.gustoblog.it/2026/12/08/come-cuocere-castagne-forno-padella-friggitrice/",
-        "pubDate": "2026-12-08T16:19:37+00:00",
+        "title": "Pollo sempre succoso: 4 tecniche collaudate per secondi piatti cremosi e saporiti",
+        "description": "Scopri come cucinare il pollo cremoso e succoso con 4 tecniche collaudate: dalla besciamella ai funghi nel latte, evitando la carne secca.…",
+        "link": "https://www.gustoblog.it/2026/12/09/pollo-cremoso-ricette-4-metodi/",
+        "pubDate": "2026-12-09T00:52:11+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Conchiglioni ai funghi al forno: la ricetta con besciamella e scamorza che arriva in tavola in un’ora",
-        "description": "Scopri la ricetta dei conchiglioni ai funghi al forno con besciamella e scamorza, un primo piatto pronto in un'ora perfetto per le festività.…",
-        "link": "https://www.gustoblog.it/2026/12/08/conchiglioni-funghi-ricetta-forno/",
-        "pubDate": "2026-12-08T16:12:15+00:00",
+        "title": "Zucca in tavola: dalle zuppe ai contorni, 4 ricette autunnali per novembre",
+        "description": "Scopri 4 ricette zucca autunnali facili e veloci: dal crostone al contorno in padella, fino alla torta rustica. Piatti sostanziosi perfetti per novembre.…",
+        "link": "https://www.gustoblog.it/2026/12/09/ricette-zucca-autunnali-novembre/",
+        "pubDate": "2026-12-09T00:49:43+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
+      },
+      {
+        "title": "Torte salate vegetariane: quattro ricette facili da portare in tavola in meno di un’ora",
+        "description": "Scopri quattro torte salate vegetariane facili da preparare in meno di un'ora: patate ai funghi, zucca e funghi, quiche di finocchi e cheesecake salata vegana.…",
+        "link": "https://www.gustoblog.it/2026/12/09/torte-salate-vegetariane-ricette/",
+        "pubDate": "2026-12-09T00:47:15+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Appius 2015 di San Michele Appiano, undici anni dopo",
+        "description": "Appius 2015 di San Michele Appiano arriva alla degustazione del 2026 con una freschezza sorprendente. Undici anni dopo la vendemmia, la cuvée bianca firmata da …",
+        "link": "https://www.winemag.it/appius-2015-san-michele-appiano-degustazione-2026/",
+        "pubDate": "2026-12-08T23:10:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Appius-2015-di-San-Michele-Appiano-undici-anni-dopo-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Anelli di totano al forno: la panatura croccante che arriva in tavola senza friggere",
+        "description": "Scopri come preparare gli anelli di totano al forno con una panatura croccante e dorata, senza friggere. Ricetta facile e veloce, pronta in 30-35 minuti.…",
+        "link": "https://www.gustoblog.it/2026/12/08/anelli-totano-forno-panatura-croccante/",
+        "pubDate": "2026-12-08T22:20:26+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Tre secondi piatti pronti in meno di 30 minuti: dal pollo al limone in friggitrice ad aria allo spezzatino di funghi",
+        "description": "Tre secondi piatti veloci con friggitrice ad aria pronti in meno di 30 minuti: pollo al limone, scaloppine con cipolle e spezzatino di funghi vegetariano.…",
+        "link": "https://www.gustoblog.it/2026/12/08/secondi-piatti-veloci-friggitrice-aria/",
+        "pubDate": "2026-12-08T22:09:32+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Sfogliatelle di Canosa, la ricetta originale del dolce natalizio pugliese che si prepara oggi in casa",
+        "description": "La ricetta autentica delle sfogliatelle di Canosa, dolce tradizionale pugliese con pasta al vino e ripieno di mandorle, uvetta e spezie.…",
+        "link": "https://www.gustoblog.it/2026/12/08/sfogliatelle-canosa-ricetta/",
+        "pubDate": "2026-12-08T22:07:02+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Cinque ricette con verdure che trasformano la tavola: da contorni a piatti unici, dalla verza ai broccoli",
+        "description": "Scopri ricette con verdure che trasformano broccoli, verza e patate in piatti protagonisti. Patate alla pizzaiola, broccoli alla siciliana e altre idee facili.…",
+        "link": "https://www.gustoblog.it/2026/12/08/ricette-verdure-piatti-semplici/",
+        "pubDate": "2026-12-08T22:02:13+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Legumi secchi: acqua fredda o bollente? La guida pratica per cucinarli perfetti",
+        "description": "Scopri il metodo corretto per cuocere i legumi secchi: perché l'acqua fredda è meglio di quella bollente, tempi di cottura e trucchi per evitare gonfiore.…",
+        "link": "https://www.gustoblog.it/2026/12/08/cottura-legumi-secchi-acqua-fredda-bollente/",
+        "pubDate": "2026-12-08T21:59:25+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Piatti caldi per l’autunno e l’inverno: ricette facili da preparare oggi a casa con ingredienti di stagione",
+        "description": "Scopri ricette autunno inverno facili da preparare con ingredienti di stagione: lasagne ai funghi, risotti, spezzatino e piatti caldi per portare sapore in tavo…",
+        "link": "https://www.gustoblog.it/2026/12/08/ricette-autunno-inverno-piatti-caldi/",
+        "pubDate": "2026-12-08T21:57:03+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Perché l’8 dicembre a Napoli si fa la fila per mangiare la pizza fritta e quella di scarole",
+        "description": "Dalla pizza di scarole alla fritta con ricotta e cicoli: le tradizioni gastronomiche dell'Immacolata a Napoli e otto pizzerie dove assaporarle…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/immacolata-napoli-pizza-scarole-pizza-fritta-dove-mangiare/",
+        "pubDate": "2026-12-08T17:18:59+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       },
       {
         "title": "Natale eco-friendly: idee creative e decorazioni green per le Feste 2026",
@@ -48,25 +129,7 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Antipasti che stupiscono: ricette facili da preparare giorni prima, senza stress in cucina",
-        "description": "Scopri gli antipasti facili da preparare giorni prima senza stress: cestini di pasta sfoglia, profiteroles, crostini di polenta e altre ricette pratiche.…",
-        "link": "https://www.gustoblog.it/2026/12/08/antipasti-facili-preparare-ricette/",
-        "pubDate": "2026-12-08T13:19:26+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Cinque primi cremosi d’autunno pronti in tavola tra i 30 e i 45 minuti",
-        "description": "Scopri i migliori primi cremosi autunno: risotto alla zucca, pasta ai funghi, amatriciana bianca e ragù di nocciole. Ricette veloci e di stagione.…",
-        "link": "https://www.gustoblog.it/2026/12/08/primi-cremosi-autunno-ricette/",
-        "pubDate": "2026-12-08T13:14:24+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Dopo 25 anni di lavoro ha aperto a Roma una pizzeria dove la teglia è bassa e croccante",
+        "title": "Dopo 25 anni di lavoro ha aperto a Roma una pizzeria dove la pizza è bassa e croccante",
         "description": "Dopo le esperienze a Londra e in Giamaica, Ezechiele Onis ha aperto L'Oca Grassa al Portuense: pizza in teglia sottile, 48 ore di lievitazione e condimenti orig…",
         "link": "https://www.gamberorosso.it/rubriche/nuove-aperture/dopo-25-anni-di-lavoro-ha-aperto-a-roma-una-pizzeria-dove-la-teglia-e-bassa-e-croccante/",
         "pubDate": "2026-12-08T12:45:57+00:00",
@@ -84,13 +147,13 @@
         "source": "Dissapore"
       },
       {
-        "title": "Fritto misto di pesce: come friggere in casa senza unto, con la giusta temperatura e i segreti dei professionisti",
-        "description": "Scopri come preparare il fritto misto di pesce a casa con la giusta temperatura dell'olio, asciugatura e panatura per ottenere una frittura croccante e leggera.…",
-        "link": "https://www.gustoblog.it/2026/12/08/fritto-misto-pesce-ricetta/",
-        "pubDate": "2026-12-08T11:59:36+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
+        "title": "Laura Pausini con pantalone black e camicia stampata ci mostra il prossimo look jolly per le  feste",
+        "description": "Ospite della sfilata Métiers d’art di Chanel, la cantante sfoggia un look che ci offre notevoli spunti per la Holiday Season!  Era seduta in front row nelle sal…",
+        "link": "https://www.grazia.it/moda/celebrity-style/laura-pausini-look-pantalone-camicia-stampata-per-feste-chanel-1019208",
+        "pubDate": "2026-12-08T12:03:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/laura-pausini-chanl-aper.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "La valle trentina dove servono 900 ore di lavoro all’anno per coltivare un ettaro di vigna",
@@ -118,69 +181,6 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "Nasce da un’uva che produce pochissimi acini. È il miglior vino da meditazione dell’anno",
-        "description": "Il Collio Picolit 2020 di Pighin conquista un premio nella guida Vini d'Italia 2027. La storia di un raro vitigno friulano…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/miglior-vino-dolce-2027-collio-picolit-pighin/",
-        "pubDate": "2026-12-08T09:28:07+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Anacardi senza guscio: l’olio che brucia e trasforma il lavoro di migliaia di persone",
-        "description": "Gli anacardi arrivano sempre sgusciati perché contengono un olio tossico nel guscio che causa ustioni chimiche. Scopri la chimica e le condizioni di lavoro dei …",
-        "link": "https://www.gustoblog.it/2026/12/08/perche-anacardi-senza-guscio/",
-        "pubDate": "2026-12-08T09:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Perché in Argentina vanno matti per un amaro italiano mescolato alla Coca-Cola",
-        "description": "Nato a Milano nel 1845 e arrivato in Argentina con gli emigranti italiani, il Fernet-Branca ha conquistato il Paese grazie a un cocktail a base di Coca-Cola…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/fernet-branca-coca-cola-argentina-storia-fernandito/",
-        "pubDate": "2026-12-08T08:43:33+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "In Puglia i pastori mangiavano dentro pagnotte di quattro chili. La storia del pancotto",
-        "description": "Nato per sfamare pastori e braccianti della Capitanata, il pancotto si prepara con pane raffermo, patate ed erbe spontanee. Oggi i cuochi foggiani lo riportano …",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pancotto-foggiano-puglia-storia-ricetta-tradizionale/",
-        "pubDate": "2026-12-08T08:04:31+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La pasticceria di Pavia che custodisce dal 1878 la ricetta originale della Torta Paradiso",
-        "description": "La famiglia Vigoni prepara da cinque generazioni la Torta Paradiso, il dolce simbolo di Pavia la cui origine sarebbe legata alla richiesta di un marchese…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/torta-paradiso-pavia-pasticceria-vigoni-storia/",
-        "pubDate": "2026-12-08T07:02:02+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Faceva il pane in una cucina di 7 metri quadrati. Oggi ha aperto a Roma un forno dove si compra solo su prenotazione",
-        "description": "Martina Zennaro e Luca Bizzarri hanno aperto Cón a Centocelle: pane agricolo, farine biologiche e un calendario produttivo pensato per ridurre gli sprechi e lav…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/con-forno-centocelle-roma-martina-zennaro-pane/",
-        "pubDate": "2026-12-08T06:35:50+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dolci per l’Immacolata: dalle sfincette ai roccocò, 10 ricette tradizionali dell’8 dicembre",
-        "description": "Scopri le 10 ricette tradizionali dei dolci per l'Immacolata: sfincette, roccocò, occhi di Santa Lucia e altri dolci regionali dell'8 dicembre.…",
-        "link": "https://www.gustoblog.it/2026/12/08/dolci-immacolata-ricette-tradizionali/",
-        "pubDate": "2026-12-08T06:26:30+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
       }
     ],
     "moda": [
@@ -201,6 +201,24 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Laura Pausini con pantalone black e camicia stampata ci mostra il prossimo look jolly per le  feste",
+        "description": "Ospite della sfilata Métiers d’art di Chanel, la cantante sfoggia un look che ci offre notevoli spunti per la Holiday Season!  Era seduta in front row nelle sal…",
+        "link": "https://www.grazia.it/moda/celebrity-style/laura-pausini-look-pantalone-camicia-stampata-per-feste-chanel-1019208",
+        "pubDate": "2026-12-08T12:03:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/laura-pausini-chanl-aper.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "8 look con protagonista il rosso (da indossare da qui a Natale e oltre!)",
+        "description": "Quando pensiamo alla festive season e al Natale che si avvicina, la parola d’ordine è una sola: rosso. Simbolo indiscusso di dicembre, dei cenoni della Vigilia,…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/come-indossare-il-rosso-inspo-look-natale-capodanno-outfit-abbinamenti-colore-1019220",
+        "pubDate": "2026-12-08T06:30:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/00_DESKTOP_inspo_red_look.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Viaggio nell’entroterra ligure: ecco i Borghi più belli…",
@@ -345,74 +363,119 @@
         "image": "https://www.grazia.it/content/uploads/2026/12/Senza-titolo-78.jpg",
         "cat": "Moda",
         "source": "Grazia"
-      },
-      {
-        "title": "Zendaya, Chiara Ferragni, Rihanna e tutte le star meglio vestite della settimana",
-        "description": "Anche questa settimana il red carpet e gli appuntamenti internazionali si trasformano in un palcoscenico elegante, tra abiti couture e creazioni d’archivio che …",
-        "link": "https://www.grazia.it/moda/celebrity-style/zendaya-rihanna-chiara-ferragni-monica-bellucci-best-dressed-settimana-1019275",
-        "pubDate": "2026-12-04T11:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/00_desktop_best_dressed_4_dic.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Come indossare il cappotto rosso in modo chic quest’autunno? Come Charlotte Casiraghi in front row da Chanel",
-        "description": "Non manca mai un appuntamento, è ormai una presenza fissa alle sfilate di Chanel e infatti l’abbiamo avvistata in front row, questa volta a Roma, per assistere …",
-        "link": "https://www.grazia.it/moda/get-the-look/come-indossare-il-cappotto-rosso-charlotte-casiraghi-principessa-front-row-chanel-roma-nipote-grace-kelly-1019062",
-        "pubDate": "2026-12-04T09:36:54+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Charlotte_Casiraghi.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
       }
     ],
     "lifestyle": [
       {
-        "title": "Dieci antipasti di Natale che stupiscono gli ospiti e si preparano in mezz’ora",
-        "description": "Scopri 10 antipasti di Natale facili e scenografici da preparare in meno di mezz'ora: alberelli di frittata, ghirlanda di pasta sfoglia e altre idee per sorpren…",
-        "link": "https://www.gustoblog.it/2026/12/08/antipasti-natale-facili-ricette/",
-        "pubDate": "2026-12-08T17:44:44+00:00",
+        "title": "Panettone gastronomico: 9 abbinamenti salati che vanno oltre salmone e maionese",
+        "description": "Scopri 9 abbinamenti originali per il panettone gastronomico oltre salmone e maionese: tonno, gamberi, formaggi e salumi per farciture sofisticate.…",
+        "link": "https://www.gustoblog.it/2026/12/09/panettone-gastronomico-abbinamenti-salati/",
+        "pubDate": "2026-12-09T00:59:49+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Castagne perfette in tre mosse: forno, padella e friggitrice ad aria, i tempi e le temperature che funzionano",
-        "description": "Scopri come cuocere le castagne con tre metodi diversi: forno, padella e friggitrice ad aria. Tempi, temperature e tecniche per castagne perfette.…",
-        "link": "https://www.gustoblog.it/2026/12/08/come-cuocere-castagne-forno-padella-friggitrice/",
-        "pubDate": "2026-12-08T16:19:37+00:00",
+        "title": "Pollo sempre succoso: 4 tecniche collaudate per secondi piatti cremosi e saporiti",
+        "description": "Scopri come cucinare il pollo cremoso e succoso con 4 tecniche collaudate: dalla besciamella ai funghi nel latte, evitando la carne secca.…",
+        "link": "https://www.gustoblog.it/2026/12/09/pollo-cremoso-ricette-4-metodi/",
+        "pubDate": "2026-12-09T00:52:11+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Conchiglioni ai funghi al forno: la ricetta con besciamella e scamorza che arriva in tavola in un’ora",
-        "description": "Scopri la ricetta dei conchiglioni ai funghi al forno con besciamella e scamorza, un primo piatto pronto in un'ora perfetto per le festività.…",
-        "link": "https://www.gustoblog.it/2026/12/08/conchiglioni-funghi-ricetta-forno/",
-        "pubDate": "2026-12-08T16:12:15+00:00",
+        "title": "Zucca in tavola: dalle zuppe ai contorni, 4 ricette autunnali per novembre",
+        "description": "Scopri 4 ricette zucca autunnali facili e veloci: dal crostone al contorno in padella, fino alla torta rustica. Piatti sostanziosi perfetti per novembre.…",
+        "link": "https://www.gustoblog.it/2026/12/09/ricette-zucca-autunnali-novembre/",
+        "pubDate": "2026-12-09T00:49:43+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Antipasti che stupiscono: ricette facili da preparare giorni prima, senza stress in cucina",
-        "description": "Scopri gli antipasti facili da preparare giorni prima senza stress: cestini di pasta sfoglia, profiteroles, crostini di polenta e altre ricette pratiche.…",
-        "link": "https://www.gustoblog.it/2026/12/08/antipasti-facili-preparare-ricette/",
-        "pubDate": "2026-12-08T13:19:26+00:00",
+        "title": "Torte salate vegetariane: quattro ricette facili da portare in tavola in meno di un’ora",
+        "description": "Scopri quattro torte salate vegetariane facili da preparare in meno di un'ora: patate ai funghi, zucca e funghi, quiche di finocchi e cheesecake salata vegana.…",
+        "link": "https://www.gustoblog.it/2026/12/09/torte-salate-vegetariane-ricette/",
+        "pubDate": "2026-12-09T00:47:15+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Cinque primi cremosi d’autunno pronti in tavola tra i 30 e i 45 minuti",
-        "description": "Scopri i migliori primi cremosi autunno: risotto alla zucca, pasta ai funghi, amatriciana bianca e ragù di nocciole. Ricette veloci e di stagione.…",
-        "link": "https://www.gustoblog.it/2026/12/08/primi-cremosi-autunno-ricette/",
-        "pubDate": "2026-12-08T13:14:24+00:00",
+        "title": "Appius 2015 di San Michele Appiano, undici anni dopo",
+        "description": "Appius 2015 di San Michele Appiano arriva alla degustazione del 2026 con una freschezza sorprendente. Undici anni dopo la vendemmia, la cuvée bianca firmata da …",
+        "link": "https://www.winemag.it/appius-2015-san-michele-appiano-degustazione-2026/",
+        "pubDate": "2026-12-08T23:10:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Appius-2015-di-San-Michele-Appiano-undici-anni-dopo-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Anelli di totano al forno: la panatura croccante che arriva in tavola senza friggere",
+        "description": "Scopri come preparare gli anelli di totano al forno con una panatura croccante e dorata, senza friggere. Ricetta facile e veloce, pronta in 30-35 minuti.…",
+        "link": "https://www.gustoblog.it/2026/12/08/anelli-totano-forno-panatura-croccante/",
+        "pubDate": "2026-12-08T22:20:26+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Dopo 25 anni di lavoro ha aperto a Roma una pizzeria dove la teglia è bassa e croccante",
+        "title": "Tre secondi piatti pronti in meno di 30 minuti: dal pollo al limone in friggitrice ad aria allo spezzatino di funghi",
+        "description": "Tre secondi piatti veloci con friggitrice ad aria pronti in meno di 30 minuti: pollo al limone, scaloppine con cipolle e spezzatino di funghi vegetariano.…",
+        "link": "https://www.gustoblog.it/2026/12/08/secondi-piatti-veloci-friggitrice-aria/",
+        "pubDate": "2026-12-08T22:09:32+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Sfogliatelle di Canosa, la ricetta originale del dolce natalizio pugliese che si prepara oggi in casa",
+        "description": "La ricetta autentica delle sfogliatelle di Canosa, dolce tradizionale pugliese con pasta al vino e ripieno di mandorle, uvetta e spezie.…",
+        "link": "https://www.gustoblog.it/2026/12/08/sfogliatelle-canosa-ricetta/",
+        "pubDate": "2026-12-08T22:07:02+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Cinque ricette con verdure che trasformano la tavola: da contorni a piatti unici, dalla verza ai broccoli",
+        "description": "Scopri ricette con verdure che trasformano broccoli, verza e patate in piatti protagonisti. Patate alla pizzaiola, broccoli alla siciliana e altre idee facili.…",
+        "link": "https://www.gustoblog.it/2026/12/08/ricette-verdure-piatti-semplici/",
+        "pubDate": "2026-12-08T22:02:13+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Legumi secchi: acqua fredda o bollente? La guida pratica per cucinarli perfetti",
+        "description": "Scopri il metodo corretto per cuocere i legumi secchi: perché l'acqua fredda è meglio di quella bollente, tempi di cottura e trucchi per evitare gonfiore.…",
+        "link": "https://www.gustoblog.it/2026/12/08/cottura-legumi-secchi-acqua-fredda-bollente/",
+        "pubDate": "2026-12-08T21:59:25+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Piatti caldi per l’autunno e l’inverno: ricette facili da preparare oggi a casa con ingredienti di stagione",
+        "description": "Scopri ricette autunno inverno facili da preparare con ingredienti di stagione: lasagne ai funghi, risotti, spezzatino e piatti caldi per portare sapore in tavo…",
+        "link": "https://www.gustoblog.it/2026/12/08/ricette-autunno-inverno-piatti-caldi/",
+        "pubDate": "2026-12-08T21:57:03+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Perché l’8 dicembre a Napoli si fa la fila per mangiare la pizza fritta e quella di scarole",
+        "description": "Dalla pizza di scarole alla fritta con ricotta e cicoli: le tradizioni gastronomiche dell'Immacolata a Napoli e otto pizzerie dove assaporarle…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/immacolata-napoli-pizza-scarole-pizza-fritta-dove-mangiare/",
+        "pubDate": "2026-12-08T17:18:59+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Dopo 25 anni di lavoro ha aperto a Roma una pizzeria dove la pizza è bassa e croccante",
         "description": "Dopo le esperienze a Londra e in Giamaica, Ezechiele Onis ha aperto L'Oca Grassa al Portuense: pizza in teglia sottile, 48 ore di lievitazione e condimenti orig…",
         "link": "https://www.gamberorosso.it/rubriche/nuove-aperture/dopo-25-anni-di-lavoro-ha-aperto-a-roma-una-pizzeria-dove-la-teglia-e-bassa-e-croccante/",
         "pubDate": "2026-12-08T12:45:57+00:00",
@@ -428,15 +491,6 @@
         "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=200&q=70",
         "cat": "Cucina",
         "source": "Dissapore"
-      },
-      {
-        "title": "Fritto misto di pesce: come friggere in casa senza unto, con la giusta temperatura e i segreti dei professionisti",
-        "description": "Scopri come preparare il fritto misto di pesce a casa con la giusta temperatura dell'olio, asciugatura e panatura per ottenere una frittura croccante e leggera.…",
-        "link": "https://www.gustoblog.it/2026/12/08/fritto-misto-pesce-ricetta/",
-        "pubDate": "2026-12-08T11:59:36+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
       },
       {
         "title": "La valle trentina dove servono 900 ore di lavoro all’anno per coltivare un ettaro di vigna",
@@ -475,15 +529,6 @@
         "source": "Gambero Rosso"
       },
       {
-        "title": "Anacardi senza guscio: l’olio che brucia e trasforma il lavoro di migliaia di persone",
-        "description": "Gli anacardi arrivano sempre sgusciati perché contengono un olio tossico nel guscio che causa ustioni chimiche. Scopri la chimica e le condizioni di lavoro dei …",
-        "link": "https://www.gustoblog.it/2026/12/08/perche-anacardi-senza-guscio/",
-        "pubDate": "2026-12-08T09:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
         "title": "Perché in Argentina vanno matti per un amaro italiano mescolato alla Coca-Cola",
         "description": "Nato a Milano nel 1845 e arrivato in Argentina con gli emigranti italiani, il Fernet-Branca ha conquistato il Paese grazie a un cocktail a base di Coca-Cola…",
         "link": "https://www.gamberorosso.it/notizie/rubriche/storie/fernet-branca-coca-cola-argentina-storia-fernandito/",
@@ -500,51 +545,6 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "La pasticceria di Pavia che custodisce dal 1878 la ricetta originale della Torta Paradiso",
-        "description": "La famiglia Vigoni prepara da cinque generazioni la Torta Paradiso, il dolce simbolo di Pavia la cui origine sarebbe legata alla richiesta di un marchese…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/torta-paradiso-pavia-pasticceria-vigoni-storia/",
-        "pubDate": "2026-12-08T07:02:02+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Faceva il pane in una cucina di 7 metri quadrati. Oggi ha aperto a Roma un forno dove si compra solo su prenotazione",
-        "description": "Martina Zennaro e Luca Bizzarri hanno aperto Cón a Centocelle: pane agricolo, farine biologiche e un calendario produttivo pensato per ridurre gli sprechi e lav…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/con-forno-centocelle-roma-martina-zennaro-pane/",
-        "pubDate": "2026-12-08T06:35:50+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dolci per l’Immacolata: dalle sfincette ai roccocò, 10 ricette tradizionali dell’8 dicembre",
-        "description": "Scopri le 10 ricette tradizionali dei dolci per l'Immacolata: sfincette, roccocò, occhi di Santa Lucia e altri dolci regionali dell'8 dicembre.…",
-        "link": "https://www.gustoblog.it/2026/12/08/dolci-immacolata-ricette-tradizionali/",
-        "pubDate": "2026-12-08T06:26:30+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Rotolo di tacchino ripieno di scamorza e spinaci: il secondo di festa che arriva in tavola in un’ora",
-        "description": "Scopri come preparare il rotolo di tacchino ripieno con scamorza, spinaci e prosciutto cotto: un secondo piatto natalizio elegante pronto in un'ora e mezza.…",
-        "link": "https://www.gustoblog.it/2026/12/08/rotolo-tacchino-ripieno-scamorza-spinaci/",
-        "pubDate": "2026-12-08T01:50:32+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Il vino siciliano “Piccolo è Bello” convince a Catania: i migliori assaggi",
-        "description": "L'ottava edizione dell'evento ideato da Agata Arancio si è svolta il 5 e 6 dicembre 2026 all’Istituto Incremento Ippico per la Sicilia, con oltre 40 cantine sic…",
-        "link": "https://www.winemag.it/vino-siciliano-piccolo-e-bello-2026-migliori-assaggi/",
-        "pubDate": "2026-12-07T23:10:00+00:00",
-        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Il-vino-siciliano-Piccolo-e-Bello-convince-a-Catania-i-migliori-assaggi-2.jpg",
-        "cat": "Vino",
-        "source": "Wine Mag"
       }
     ]
   }
