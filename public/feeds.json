@@ -1,190 +1,244 @@
 {
-  "generated": "2026-12-13T20:58:44.392825+00:00",
+  "generated": "2026-12-15T00:45:11.320100+00:00",
   "feeds": {
     "offerte": [
       {
-        "title": "Jaffle, il toast australiano che non sbrodola: come prepararlo con la piastra che sigilla i bordi",
-        "description": "Scopri il jaffle toast australiano, il sandwich tostato con bordi sigillati. Guida completa alla piastra speciale, ricette e varianti di ripieno.…",
-        "link": "https://www.gustoblog.it/2026/12/13/jaffle-toast-australiano-piastra/",
-        "pubDate": "2026-12-13T19:04:42+00:00",
+        "title": "Il vignaiolo moldavo che dà lavoro a metà villaggio senza scuole né negozi",
+        "description": "Crama Mircești, in Moldova Arcadie Foșnea crea lavoro nel suo villaggio tra 14 varietà, vini del Codru e un progetto di enoturismo\nL'articolo Il vignaiolo molda…",
+        "link": "https://www.winemag.it/crama-mircesti-arcadie-fosnea-vignaiolo-moldavo/",
+        "pubDate": "2026-12-14T23:10:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Crama-Mircesti-in-Moldova-Arcadie-Fosnea-crea-lavoro-nel-suo-villaggio-tra-14-varieta-vini-del-Codru-e-un-progetto-di-enoturismo-3.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Tewa e la salvaguardia delle vecchie vigne in Moldova",
+        "description": "Tewa porta in bottiglia le uve di vigneti ultracentenari della Moldova: Fetească Albă, Rară Neagră e Saperavi, provenienti da piccole proprietà familiari nell’a…",
+        "link": "https://www.winemag.it/tewa-vadim-mihailov-salvaguardia-vecchie-vigne-moldova/",
+        "pubDate": "2026-12-14T23:05:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Tewa-vecchie-vigne-della-Moldova-Vadim-Mihailov-lavora-con-piccoli-viticoltori-parcelle-storiche-e-vini-artigianali.-Anche-al-Via-Wine-Bar-6.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Besciamella perfetta in 5 minuti: la ricetta infallibile per eliminarsi i grumi",
+        "description": "La besciamella ricetta perfetta in 5 minuti: dosi precise, tecnica anti-grumi e i segreti della salsa bianca classica italiana.…",
+        "link": "https://www.gustoblog.it/2026/12/14/besciamella-ricetta-senza-grumi/",
+        "pubDate": "2026-12-14T22:21:11+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Gli errori che rovinano il piatto: perché il pane appena sfornato non si taglia e come salvare l’arrosto dalla secchezza",
-        "description": "Scopri gli errori comuni in cucina che rovinano i piatti: perché non tagliare il pane appena sfornato e come evitare l'arrosto duro e asciutto con tecniche coll…",
-        "link": "https://www.gustoblog.it/2026/12/13/errori-comuni-cucina-pane-arrosto/",
-        "pubDate": "2026-12-13T18:59:35+00:00",
+        "title": "Sei indirizzi per mangiare bene a Ovindoli: la vera cucina abruzzese di montagna arriva in tavola",
+        "description": "Scopri i migliori ristoranti di Ovindoli nel cuore dell'Altopiano delle Rocche. Cucina abruzzese autentica con tartufo, funghi e carni di qualità in locali cara…",
+        "link": "https://www.gustoblog.it/2026/12/14/ristoranti-ovindoli-cucina-abruzzese/",
+        "pubDate": "2026-12-14T22:17:30+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Olio extravergine di oliva, la crisi dei frantoiani pugliesi: prezzi crollati e burocrazia che soffoca",
-        "description": "I prezzi dell'olio evo in Puglia sono crollati a 3,80-4,20 euro al kg. Frantoiani in protesta per prezzi insufficienti e burocrazia insostenibile con il Daop.…",
-        "link": "https://www.gustoblog.it/2026/12/13/olio-evo-puglia-prezzi-crisi-frantoi/",
-        "pubDate": "2026-12-13T18:57:11+00:00",
+        "title": "Legumi sempre duri? Gli errori che bloccano la cottura e come risolverli",
+        "description": "Scopri perché i legumi restano duri dopo la cottura: acqua calcarea, sale aggiunto presto, legumi vecchi. Soluzioni pratiche e metodi alternativi.…",
+        "link": "https://www.gustoblog.it/2026/12/14/perche-legumi-restano-duri-soluzioni/",
+        "pubDate": "2026-12-14T22:14:51+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Nuvola di Ghigo, il pandoro torinese a cupola: dalla latteria del 1870 alla ricetta per prepararlo oggi in casa",
-        "description": "Scopri la Nuvola di Ghigo, il pandoro torinese a cupola dalla latteria del 1870. Storia, lavorazione artigianale e come farlo a casa.…",
-        "link": "https://www.gustoblog.it/2026/12/13/nuvola-ghigo-pandoro-torinese-storia-ricetta/",
-        "pubDate": "2026-12-13T18:54:42+00:00",
+        "title": "Zuppa del Canavese e focaccia alla zucca: i piatti di montagna che scaldano l’inverno in tavola",
+        "description": "Scopri due ricette piemontesi invernali autentiche: la Zuppa del Canavese con pane e cavolo, e la focaccia alla zucca lievitata. Piatti di montagna che scaldano…",
+        "link": "https://www.gustoblog.it/2026/12/14/ricette-piemontesi-invernali-zuppa-focaccia/",
+        "pubDate": "2026-12-14T22:09:48+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Mostaccioli napoletani, la ricetta originale dei biscotti speziati che arrivano in tavola a dicembre",
-        "description": "Scopri la ricetta autentica dei mostaccioli napoletani, biscotti speziati senza uova né burro. Ingredienti, dosi e tecniche per prepararli in casa a dicembre.…",
-        "link": "https://www.gustoblog.it/2026/12/13/mostaccioli-napoletani-ricetta-originale/",
-        "pubDate": "2026-12-13T17:44:58+00:00",
+        "title": "Risotto alla barbabietola con fonduta di parmigiano: il primo cremoso che arriva in tavola in 30 minuti",
+        "description": "Scopri come preparare il risotto alla barbabietola cremoso con fonduta di parmigiano: ricetta completa con proporzioni, tecnica di mantecatura e consigli pratic…",
+        "link": "https://www.gustoblog.it/2026/12/14/risotto-barbabietola-fonduta-parmigiano/",
+        "pubDate": "2026-12-14T22:07:20+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Boudin blanc, la salsiccia bianca francese che arriva in tavola con latte e uova: come prepararla oggi in casa",
-        "description": "Scopri come preparare il boudin blanc, la salsiccia bianca francese con latte e uova. Ricetta tradizionale di festa con carne bianca e spezie delicate.…",
-        "link": "https://www.gustoblog.it/2026/12/13/boudin-blanc-ricetta-salsiccia-francese/",
-        "pubDate": "2026-12-13T16:16:52+00:00",
+        "title": "Caviale a pochi euro per le feste: come riconoscere il vero dal falso leggendo l’etichetta",
+        "description": "Scopri come leggere l'etichetta per distinguere il vero caviale dai surrogati. Guida pratica ai segnali da cercare: denominazione, tipo di pesce, conservanti e …",
+        "link": "https://www.gustoblog.it/2026/12/14/caviale-falso-etichetta-riconoscere/",
+        "pubDate": "2026-12-14T22:04:37+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Zuppa del Canavese, la ricetta piemontese che arriva in tavola in un’ora: ingredienti locali e tradizione in un piatto",
-        "description": "La ricetta autentica della zuppa del Canavese, piatto tradizionale piemontese con pane, cavolo e formaggio. Preparazione semplice in circa un'ora con ingredient…",
-        "link": "https://www.gustoblog.it/2026/12/13/zuppa-canavese-ricetta-piemontese/",
-        "pubDate": "2026-12-13T16:11:49+00:00",
+        "title": "Temperare il cioccolato: perché è essenziale, le temperature giuste e il metodo semplice da fare a casa",
+        "description": "Scopri come temperare il cioccolato a casa senza attrezzature professionali. Leggi le temperature precise, il metodo semplificato e come evitare macchie bianche…",
+        "link": "https://www.gustoblog.it/2026/12/14/temperare-cioccolato-temperature-metodo/",
+        "pubDate": "2026-12-14T19:19:43+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Focaccia alla zucca con lievitino: come ottenere una miga incredibilmente soffice",
-        "description": "Scopri come fare la focaccia alla zucca ricetta con lievitino per ottenere una miga incredibilmente soffice. Ingredienti, tempi di lievitazione e tecniche passo…",
-        "link": "https://www.gustoblog.it/2026/12/13/focaccia-zucca-ricetta-lievitino/",
-        "pubDate": "2026-12-13T16:09:37+00:00",
+        "title": "Secondi piatti natalizi pronti in 30 minuti: fagottini di pasta sfoglia, salmone e rotolo di pollo per le feste senza stress",
+        "description": "Scopri i secondi piatti natalizi veloci pronti in mezz'ora: fagottini di pasta sfoglia, salmone al forno e rotolo di pollo. Ricette scenografiche senza stress.…",
+        "link": "https://www.gustoblog.it/2026/12/14/secondi-piatti-natalizi-veloci-ricette/",
+        "pubDate": "2026-12-14T19:14:39+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Acquistare mobili online? 6 consigli utili per scegliere senza sorprese, il punto 4 è decisivo!",
-        "description": "Comprare mobili online può sembrare semplice, ma gli errori sono dietro l’angolo. Scopri i consigli fondamentali per fare scelte sicure e intelligenti: il punto…",
-        "link": "https://www.stylosophy.it/articolo/acquistare-mobili-online-consigli-utili-il-punto-4-e-decisivo/232755/",
-        "pubDate": "2026-12-13T15:00:00+00:00",
+        "title": "Panettone e pandoro a confronto: il Lievitatissimo di Fratelli Sicilia e la Nuvola di Ghigo, due classici natalizi che arrivano in tavola",
+        "description": "Scopri le differenze tra panettone e pandoro con due eccellenze: il Lievitatissimo di Fratelli Sicilia con 72 ore di lievitazione e la Nuvola di Ghigo torinese …",
+        "link": "https://www.gustoblog.it/2026/12/14/panettone-pandoro-confronto-lievitatissimo-nuvola/",
+        "pubDate": "2026-12-14T17:44:51+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Con quali scarpe abbinare i pantaloni larghi? Ecco i modelli da avere nell’armadio quest’inverno",
+        "description": "Hanno da sempre un posto in prima fila nella nostra cabina armadio e si rivelano la scelta ideale per coniugare alla perfezione praticità e stile: i pantaloni l…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/con-quali-scarpe-abbinare-i-pantaloni-larghi-come-indossare-over-40-scarpe-basse-alte-eleganti-tacco-sneakers-mocassini-stivaletti-quater-1004287",
+        "pubDate": "2026-12-14T17:02:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/10/COVER_Scarpe_per_pantaloni_larghi.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Nelle Langhe c’è un enologo partito da zero, senza vigne né cantina, che oggi firma un Barolo da Tre Bicchieri",
+        "description": "«Per me il Barolo quando esce sul mercato deve sapere ancora di uva, dev'essere vivo, poi invecchierà e cambierà». Parola di Gian Luca Colombo, che ha conquista…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/barolo-segni-di-langa-tre-bicchieri-2027/",
+        "pubDate": "2026-12-14T16:53:29+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Cucinare per dieci persone: la guida completa dall’antipasto al dolce, con dosi, tempi e strategie senza stress",
+        "description": "Organizza una cena per dieci commensali senza stress: tabelle di dosi, quantità per antipasti e dolci, cronoprogramma e piatti da preparare in anticipo.…",
+        "link": "https://www.gustoblog.it/2026/12/14/cucinare-dieci-persone-guida-dosi/",
+        "pubDate": "2026-12-14T16:19:40+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Strasburgo: guida completa alla “Capitale del Natale” tra mercatini storici, luci e sapori d’Alsazia",
+        "description": "Date, mercatini, itinerari imperdibili, indirizzi dove assaggiare le specialità locali e consigli utili per organizzare il viaggio perfetto nel cuore del metà n…",
+        "link": "https://www.stylosophy.it/articolo/strasburgo-guida-completa-alla-capitale-del-natale-tra-mercatini-storici-luci-e-sapori-dalsazia/254693/",
+        "pubDate": "2026-12-14T16:12:48+00:00",
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
       },
       {
-        "title": "Per Hailey Bieber il look per le Feste 2026 è in Valentino vintage",
-        "description": "Per questo Natale 2026, Hailey Bieber ha deciso di puntare su un'eleganza sofisticata e raffinata optando per un grazioso pezzo d'archivio firmato Valentino vin…",
-        "link": "https://www.stylosophy.it/articolo/per-hailey-bieber-il-look-per-le-feste-2026-e-in-valentino-vintage/254684/",
-        "pubDate": "2026-12-13T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Vanillekipferl, i biscottini austriaci a forma di cornetto: la ricetta autentica con vaniglia vera",
-        "description": "Scopri come preparare i Vanillekipferl, i tradizionali biscottini austriaci a forma di cornetto con vaniglia vera. Dosi precise, tecniche e consigli.…",
-        "link": "https://www.gustoblog.it/2026/12/13/ricetta-vanillekipferl-biscottini-austriaci/",
-        "pubDate": "2026-12-13T13:19:26+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Cicci di Santa Lucia, la ricetta campana del 13 dicembre che arriva in tavola in un’ora",
-        "description": "I cicci di Santa Lucia sono una minestra tradizionale irpina di cereali e legumi preparata il 13 dicembre. Scopri la ricetta completa con ingredienti e metodo d…",
-        "link": "https://www.gustoblog.it/2026/12/13/cicci-santa-lucia-ricetta-campana/",
-        "pubDate": "2026-12-13T12:00:18+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Quanto soffrono i pesci quando vengono tolti dall’acqua? Cosa dice la scienza",
-        "description": "Fino a oltre venti minuti di sofferenza prima di perdere conoscenza: uno studio sulle trote iridee ha stimato l'intensità e la durata del dolore provocato dall'…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pesci-dolore-asfissia-abbattimento-benessere-animale/",
-        "pubDate": "2026-12-13T11:52:07+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Due fratelli tornano in un paese della Basilicata per fare alta cucina con meno di 40 euro",
-        "description": "Francesco e Raffaele Leone sono tornati a Montescaglioso per aprire Res Lab, ristorante con microbirrificio dove si fa cucina d'autore a prezzi accessibili…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/res-lab-montescaglioso-fratelli-leone-ristorante-basilicata/",
-        "pubDate": "2026-12-13T09:45:48+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Tre regali sotto i 20 euro che chi ama cucinare non pensa mai di comprarsi",
-        "description": "Dallo spremiaglio alla pinzetta da cucina, tre piccoli regali da una ventina di euro che possono rivelarsi sorprendentemente utili…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/regali-natale-economici-accessori-cucina-sotto-20-euro/",
-        "pubDate": "2026-12-13T08:49:15+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dieci ottimi vini rossi italiani da regalare a Natale spendendo meno di 30 euro",
-        "description": "Dal Barbera al Cannonau, dieci vini rossi italiani da vitigni del territorio, selezionati per qualità e prezzo, da regalare o stappare durante le feste…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-vini-rossi-natale-2026-regali-sotto-30-euro/",
-        "pubDate": "2026-12-13T08:12:38+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il torrone triangolare che da 60 anni racconta la storia di una famiglia calabrese",
-        "description": "A Oppido Mamertina la famiglia Caratozzolo custodisce la ricetta di un particolare torrone triangolare, tra miele di zagara, mandorle e cioccolato…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/mamertino-torrone-triangolare-oppido-mamertina-caratozzolo/",
-        "pubDate": "2026-12-13T07:38:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "In Sardegna Santa Lucia non porta regali, ma si preparano biscotti a forma di occhio",
-        "description": "Dai biscocros ai pani benedetti, le antiche tradizioni gastronomiche con cui i paesi della Sardegna celebrano Santa Lucia il 13 dicembre…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/santa-lucia-sardegna-biscocros-biscotti-pane-tradizioni/",
-        "pubDate": "2026-12-13T06:43:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "“Vendo il pane da 10 a 20 euro al chilo, è il giusto prezzo”. Roberta Pezzella spiega perché",
-        "description": "Materie prime, stipendi, filiera e durata del prodotto: la panificatrice Roberta Pezzella spiega come si determina il prezzo del pane artigianale…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/roberta-pezzella-prezzo-pane-artigianale-chilo/",
-        "pubDate": "2026-12-13T06:08:46+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché la carne di manzo eccellente viene sempre dall’estero?",
-        "description": "Nasce il tavolo della filiera bovina da carne, e potrebbe essere l'occasione per avere finalmente una filiera di qualità in Italia.\nL'articolo Perché la carne d…",
-        "link": "https://www.dissapore.com/notizie/perche-la-carne-di-manzo-eccellente-viene-sempre-dallestero/",
-        "pubDate": "2026-12-12T15:58:09+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2022/08/shutterstock_481605145-scaled.jpeg?width=300&height=150&quality=75",
+        "title": "Gli allevamenti intensivi cominciano a fare i conti con la politica",
+        "description": "Dalla Toscana agli Stati Uniti, passando per Milano, Genova e l'Unione Europea: in poche settimane si sono moltiplicate le iniziative politiche per arginare gli…",
+        "link": "https://www.dissapore.com/alimentazione/gli-allevamenti-intensivi-cominciano-a-fare-i-conti-con-la-politica/",
+        "pubDate": "2026-12-14T15:51:05+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/allevamento-di-polli-scaled.jpg?width=660&amp;height=0&amp;quality=75",
         "cat": "Food",
         "source": "Dissapore"
+      },
+      {
+        "title": "Il Natale al ristorante racconta meglio di qualsiasi statistica la crisi del ceto medio",
+        "description": "I ristoranti di lusso hanno già il tutto esaurito per le feste, mentre i locali di fascia media aspettano telefonate che non arrivano. Più che una questione di …",
+        "link": "https://www.dissapore.com/notizie/il-natale-al-ristorante-racconta-meglio-di-qualsiasi-statistica-la-crisi-del-ceto-medio/",
+        "pubDate": "2026-12-14T14:20:34+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/natale-tavola-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Food",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Vinul Moldovei 2026: Epicrama e Fautor al vertice, tutti i Grand Gold",
+        "description": "Epicrama Winery e Fautor raggiungono il punteggio più alto di Vinul Moldovei 2026: 94 centesimi, rispettivamente con il Reserve Edition Barrique 2023 e l’Illust…",
+        "link": "https://www.winemag.it/vinul-moldovei-2026-risultati-vini-premiati/",
+        "pubDate": "2026-12-14T14:07:17+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Questo è il mocassino per l’ufficio più comodo e chic dell’inverno! Non lo diciamo noi… ma Lily James!",
+        "description": "In queste fredde giornate di dicembre siamo tutti prese dalla frenesia: le task del lavoro da chiudere tassativamente entro il 23, quell&#8217;amica che vuole p…",
+        "link": "https://www.grazia.it/moda/celebrity-style/mocassini-vivaia-comodi-eleganti-inverno-lily-james-1021542",
+        "pubDate": "2026-12-14T14:03:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/Lily-Collins-in-VIVAIA-Siena-ok.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Just Cavalli x Yamamay insieme per una capsule collection audace e wild",
+        "description": "Just Cavalli x Yamamay insieme per una capsule collection: qui per i dettagli.…",
+        "link": "https://www.stylosophy.it/articolo/just-cavalli-x-yamamay-insieme-per-una-capsule-collection-audace-e-wild/254689/",
+        "pubDate": "2026-12-14T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
       }
     ],
     "moda": [
       {
+        "title": "Con quali scarpe abbinare i pantaloni larghi? Ecco i modelli da avere nell’armadio quest’inverno",
+        "description": "Hanno da sempre un posto in prima fila nella nostra cabina armadio e si rivelano la scelta ideale per coniugare alla perfezione praticità e stile: i pantaloni l…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/con-quali-scarpe-abbinare-i-pantaloni-larghi-come-indossare-over-40-scarpe-basse-alte-eleganti-tacco-sneakers-mocassini-stivaletti-quater-1004287",
+        "pubDate": "2026-12-14T17:02:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/10/COVER_Scarpe_per_pantaloni_larghi.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Strasburgo: guida completa alla “Capitale del Natale” tra mercatini storici, luci e sapori d’Alsazia",
+        "description": "Date, mercatini, itinerari imperdibili, indirizzi dove assaggiare le specialità locali e consigli utili per organizzare il viaggio perfetto nel cuore del metà n…",
+        "link": "https://www.stylosophy.it/articolo/strasburgo-guida-completa-alla-capitale-del-natale-tra-mercatini-storici-luci-e-sapori-dalsazia/254693/",
+        "pubDate": "2026-12-14T16:12:48+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Questo è il mocassino per l’ufficio più comodo e chic dell’inverno! Non lo diciamo noi… ma Lily James!",
+        "description": "In queste fredde giornate di dicembre siamo tutti prese dalla frenesia: le task del lavoro da chiudere tassativamente entro il 23, quell&#8217;amica che vuole p…",
+        "link": "https://www.grazia.it/moda/celebrity-style/mocassini-vivaia-comodi-eleganti-inverno-lily-james-1021542",
+        "pubDate": "2026-12-14T14:03:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/Lily-Collins-in-VIVAIA-Siena-ok.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Just Cavalli x Yamamay insieme per una capsule collection audace e wild",
+        "description": "Just Cavalli x Yamamay insieme per una capsule collection: qui per i dettagli.…",
+        "link": "https://www.stylosophy.it/articolo/just-cavalli-x-yamamay-insieme-per-una-capsule-collection-audace-e-wild/254689/",
+        "pubDate": "2026-12-14T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Amal Clooney ce lo conferma: il cappotto bianco è il capospalla più chic della stagione fredda",
+        "description": "È arrivata a Roma insieme al marito per ritirare un premio e partecipare a una serie di appuntamenti importanti e, come al solito, ci ha impartito una grande le…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/amal-clooney-cappotto-bianco-look-roma-campidoglio-george-premio-max-mara-zara-donna-lungo-corto-2026-1021436",
+        "pubDate": "2026-12-14T11:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Amal_Clooney_Cappotto_bianco.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Maglioni check a rombi: i modelli più belli per dare un tocco preppy al guardaroba",
+        "description": "Ammettiamolo: alcuni capi hanno il potere di farci venire voglia di indossare subito una gonna a pieghe, un paio di mocassini e magari anche una bella giacca da…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/maglioni-a-rombi-donna-check-inverno-pullover-1021364",
+        "pubDate": "2026-12-14T09:39:27+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/maglioni-check-desk.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
         "title": "Acquistare mobili online? 6 consigli utili per scegliere senza sorprese, il punto 4 è decisivo!",
         "description": "Comprare mobili online può sembrare semplice, ma gli errori sono dietro l’angolo. Scopri i consigli fondamentali per fare scelte sicure e intelligenti: il punto…",
         "link": "https://www.stylosophy.it/articolo/acquistare-mobili-online-consigli-utili-il-punto-4-e-decisivo/232755/",
@@ -201,6 +255,15 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Xmas Lingerie: l’intimo da indossare durante le feste (e oltre)",
+        "description": "C&#8217;è chi ha già scelto il look per la cena di Natale, chi sta ancora cercando quello perfetto per Capodanno e chi, invece, non ha ancora pensato a cosa ind…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/lingerie-completi-intimi-delle-feste-2026-1020023",
+        "pubDate": "2026-12-13T06:31:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/00_desktop_lingerie-feste.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Profumi invernali, 5 fragranze che sanno di neve, boschi e camini accesi",
@@ -293,15 +356,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "La storia di Calvin Klein diventa una docuserie su Disney + (prodotta da Ryan Murphy)",
-        "description": "Dalle campagne pubblicitarie che hanno fatto scandalo ai jeans diventati icone di stile, passando per l’ascesa di uno dei marchi più influenti della moda americ…",
-        "link": "https://www.grazia.it/moda/news-moda/calvin-klein-storia-docuserie-disney-ryan-murphy-1020784",
-        "pubDate": "2026-12-10T14:22:31+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/calvin-keline-su-disney-plus-ape.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Tra misticismo e alta sartorialità, il look di Anya Taylor-Joy a Londra è un vero capolavoro d’arte Haute Couture",
         "description": "Per la première a Londra, l'attrice sfoggia un look che fonde misticismo, arte e altissima sartorialità firmato da Jean-Louis Scherrer.…",
         "link": "https://www.stylosophy.it/articolo/tra-misticismo-e-alta-sartorialita-il-look-di-anya-taylor-joy-a-londra-e-un-vero-capolavoro-darte-haute-couture/254639/",
@@ -309,242 +363,188 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "It’s Christmas Time! Non solo shopping: le iniziative dei brand moda per celebrare le feste",
-        "description": "Il Natale 2026 si accende di nuove atmosfere e invita a vivere le feste anche fuori dalle boutique. Se i regali restano protagonisti della stagione, sono sempre…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/iniziative-natale-2026-eventi-installazioni-moda-1020358",
-        "pubDate": "2026-12-10T13:08:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/ok-desk-.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Zendaya e quel look sfoggiato alla première londinese di “Dune: Part Three” che è un pezzo di storia della moda…",
-        "description": "La scorsa settimana aveva fatto parlare di sé con un abito d’archivio della collezione Haute Couture Spring 1999 di Jeans Paul Gaultier che aveva sfoggiato alla…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/zendaya-premiere-londra-look-alexander-mcqueen-armadillo-shoes-lady-gaga-1020684",
-        "pubDate": "2026-12-10T11:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Zendaya.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Come vestirsi per un colloquio di lavoro: 5 idee look “dress to impress” (e i consigli dell’esperta)",
-        "description": "Curriculum aggiornato, qualche ricerca sull’azienda, un ripasso delle possibili domande. E poi, l’annosa questione: cosa indossare? Capire come vestirsi per un …",
-        "link": "https://www.grazia.it/moda/tendenze-moda/come-vestirsi-per-colloquio-lavoro-look-idee-consigli-esperta-1020129",
-        "pubDate": "2026-12-10T06:33:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/00_desktop_mix_match_look_lavoro_colloquio.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "5 regali profumati per Natale: idee originali per sorprendere le donne che ami",
-        "description": "Da gioielli che custodiscono una fragranza a cofanetti da collezione, ecco cinque proposte beauty per chi desidera regalare qualcosa di speciale a Natale, all'i…",
-        "link": "https://www.stylosophy.it/articolo/regali-profumati-per-natale-idee-originali-per-sorprendere-le-donne-che-ami/254627/",
-        "pubDate": "2026-12-09T16:10:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "I look per le feste non saranno più gli stessi con questi 5 abbinamenti cromatici che vi stupiranno",
-        "description": "Difficile battere la tradizione quando si tratta di feste natalizie. Non parliamo di quando fare l&#8217;albero, di panettone vs pandoro o di menù per la Vigili…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/look-per-le-feste-abbinamenti-cromatici-originali-1017799",
-        "pubDate": "2026-12-09T13:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/DESK-abbinamenti-cromatici-feste-.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Natale eco-friendly: idee creative e decorazioni green per le Feste 2026",
-        "description": "A Natale la casa torna al centro della scena, illuminata da luci calde e decorazioni che raccontano emozioni. Eppure, accanto alla magia, il Natale porta anche …",
-        "link": "https://www.stylosophy.it/articolo/natale-eco-friendly-idee-creative-e-decorazioni-green-per-le-feste-2026/243441/",
-        "pubDate": "2026-12-08T15:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
       }
     ],
     "lifestyle": [
       {
-        "title": "Jaffle, il toast australiano che non sbrodola: come prepararlo con la piastra che sigilla i bordi",
-        "description": "Scopri il jaffle toast australiano, il sandwich tostato con bordi sigillati. Guida completa alla piastra speciale, ricette e varianti di ripieno.…",
-        "link": "https://www.gustoblog.it/2026/12/13/jaffle-toast-australiano-piastra/",
-        "pubDate": "2026-12-13T19:04:42+00:00",
+        "title": "Il vignaiolo moldavo che dà lavoro a metà villaggio senza scuole né negozi",
+        "description": "Crama Mircești, in Moldova Arcadie Foșnea crea lavoro nel suo villaggio tra 14 varietà, vini del Codru e un progetto di enoturismo\nL'articolo Il vignaiolo molda…",
+        "link": "https://www.winemag.it/crama-mircesti-arcadie-fosnea-vignaiolo-moldavo/",
+        "pubDate": "2026-12-14T23:10:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Crama-Mircesti-in-Moldova-Arcadie-Fosnea-crea-lavoro-nel-suo-villaggio-tra-14-varieta-vini-del-Codru-e-un-progetto-di-enoturismo-3.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Tewa e la salvaguardia delle vecchie vigne in Moldova",
+        "description": "Tewa porta in bottiglia le uve di vigneti ultracentenari della Moldova: Fetească Albă, Rară Neagră e Saperavi, provenienti da piccole proprietà familiari nell’a…",
+        "link": "https://www.winemag.it/tewa-vadim-mihailov-salvaguardia-vecchie-vigne-moldova/",
+        "pubDate": "2026-12-14T23:05:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Tewa-vecchie-vigne-della-Moldova-Vadim-Mihailov-lavora-con-piccoli-viticoltori-parcelle-storiche-e-vini-artigianali.-Anche-al-Via-Wine-Bar-6.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Besciamella perfetta in 5 minuti: la ricetta infallibile per eliminarsi i grumi",
+        "description": "La besciamella ricetta perfetta in 5 minuti: dosi precise, tecnica anti-grumi e i segreti della salsa bianca classica italiana.…",
+        "link": "https://www.gustoblog.it/2026/12/14/besciamella-ricetta-senza-grumi/",
+        "pubDate": "2026-12-14T22:21:11+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Gli errori che rovinano il piatto: perché il pane appena sfornato non si taglia e come salvare l’arrosto dalla secchezza",
-        "description": "Scopri gli errori comuni in cucina che rovinano i piatti: perché non tagliare il pane appena sfornato e come evitare l'arrosto duro e asciutto con tecniche coll…",
-        "link": "https://www.gustoblog.it/2026/12/13/errori-comuni-cucina-pane-arrosto/",
-        "pubDate": "2026-12-13T18:59:35+00:00",
+        "title": "Sei indirizzi per mangiare bene a Ovindoli: la vera cucina abruzzese di montagna arriva in tavola",
+        "description": "Scopri i migliori ristoranti di Ovindoli nel cuore dell'Altopiano delle Rocche. Cucina abruzzese autentica con tartufo, funghi e carni di qualità in locali cara…",
+        "link": "https://www.gustoblog.it/2026/12/14/ristoranti-ovindoli-cucina-abruzzese/",
+        "pubDate": "2026-12-14T22:17:30+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Olio extravergine di oliva, la crisi dei frantoiani pugliesi: prezzi crollati e burocrazia che soffoca",
-        "description": "I prezzi dell'olio evo in Puglia sono crollati a 3,80-4,20 euro al kg. Frantoiani in protesta per prezzi insufficienti e burocrazia insostenibile con il Daop.…",
-        "link": "https://www.gustoblog.it/2026/12/13/olio-evo-puglia-prezzi-crisi-frantoi/",
-        "pubDate": "2026-12-13T18:57:11+00:00",
+        "title": "Legumi sempre duri? Gli errori che bloccano la cottura e come risolverli",
+        "description": "Scopri perché i legumi restano duri dopo la cottura: acqua calcarea, sale aggiunto presto, legumi vecchi. Soluzioni pratiche e metodi alternativi.…",
+        "link": "https://www.gustoblog.it/2026/12/14/perche-legumi-restano-duri-soluzioni/",
+        "pubDate": "2026-12-14T22:14:51+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Nuvola di Ghigo, il pandoro torinese a cupola: dalla latteria del 1870 alla ricetta per prepararlo oggi in casa",
-        "description": "Scopri la Nuvola di Ghigo, il pandoro torinese a cupola dalla latteria del 1870. Storia, lavorazione artigianale e come farlo a casa.…",
-        "link": "https://www.gustoblog.it/2026/12/13/nuvola-ghigo-pandoro-torinese-storia-ricetta/",
-        "pubDate": "2026-12-13T18:54:42+00:00",
+        "title": "Zuppa del Canavese e focaccia alla zucca: i piatti di montagna che scaldano l’inverno in tavola",
+        "description": "Scopri due ricette piemontesi invernali autentiche: la Zuppa del Canavese con pane e cavolo, e la focaccia alla zucca lievitata. Piatti di montagna che scaldano…",
+        "link": "https://www.gustoblog.it/2026/12/14/ricette-piemontesi-invernali-zuppa-focaccia/",
+        "pubDate": "2026-12-14T22:09:48+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Mostaccioli napoletani, la ricetta originale dei biscotti speziati che arrivano in tavola a dicembre",
-        "description": "Scopri la ricetta autentica dei mostaccioli napoletani, biscotti speziati senza uova né burro. Ingredienti, dosi e tecniche per prepararli in casa a dicembre.…",
-        "link": "https://www.gustoblog.it/2026/12/13/mostaccioli-napoletani-ricetta-originale/",
-        "pubDate": "2026-12-13T17:44:58+00:00",
+        "title": "Risotto alla barbabietola con fonduta di parmigiano: il primo cremoso che arriva in tavola in 30 minuti",
+        "description": "Scopri come preparare il risotto alla barbabietola cremoso con fonduta di parmigiano: ricetta completa con proporzioni, tecnica di mantecatura e consigli pratic…",
+        "link": "https://www.gustoblog.it/2026/12/14/risotto-barbabietola-fonduta-parmigiano/",
+        "pubDate": "2026-12-14T22:07:20+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Boudin blanc, la salsiccia bianca francese che arriva in tavola con latte e uova: come prepararla oggi in casa",
-        "description": "Scopri come preparare il boudin blanc, la salsiccia bianca francese con latte e uova. Ricetta tradizionale di festa con carne bianca e spezie delicate.…",
-        "link": "https://www.gustoblog.it/2026/12/13/boudin-blanc-ricetta-salsiccia-francese/",
-        "pubDate": "2026-12-13T16:16:52+00:00",
+        "title": "Caviale a pochi euro per le feste: come riconoscere il vero dal falso leggendo l’etichetta",
+        "description": "Scopri come leggere l'etichetta per distinguere il vero caviale dai surrogati. Guida pratica ai segnali da cercare: denominazione, tipo di pesce, conservanti e …",
+        "link": "https://www.gustoblog.it/2026/12/14/caviale-falso-etichetta-riconoscere/",
+        "pubDate": "2026-12-14T22:04:37+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Zuppa del Canavese, la ricetta piemontese che arriva in tavola in un’ora: ingredienti locali e tradizione in un piatto",
-        "description": "La ricetta autentica della zuppa del Canavese, piatto tradizionale piemontese con pane, cavolo e formaggio. Preparazione semplice in circa un'ora con ingredient…",
-        "link": "https://www.gustoblog.it/2026/12/13/zuppa-canavese-ricetta-piemontese/",
-        "pubDate": "2026-12-13T16:11:49+00:00",
+        "title": "Temperare il cioccolato: perché è essenziale, le temperature giuste e il metodo semplice da fare a casa",
+        "description": "Scopri come temperare il cioccolato a casa senza attrezzature professionali. Leggi le temperature precise, il metodo semplificato e come evitare macchie bianche…",
+        "link": "https://www.gustoblog.it/2026/12/14/temperare-cioccolato-temperature-metodo/",
+        "pubDate": "2026-12-14T19:19:43+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Focaccia alla zucca con lievitino: come ottenere una miga incredibilmente soffice",
-        "description": "Scopri come fare la focaccia alla zucca ricetta con lievitino per ottenere una miga incredibilmente soffice. Ingredienti, tempi di lievitazione e tecniche passo…",
-        "link": "https://www.gustoblog.it/2026/12/13/focaccia-zucca-ricetta-lievitino/",
-        "pubDate": "2026-12-13T16:09:37+00:00",
+        "title": "Secondi piatti natalizi pronti in 30 minuti: fagottini di pasta sfoglia, salmone e rotolo di pollo per le feste senza stress",
+        "description": "Scopri i secondi piatti natalizi veloci pronti in mezz'ora: fagottini di pasta sfoglia, salmone al forno e rotolo di pollo. Ricette scenografiche senza stress.…",
+        "link": "https://www.gustoblog.it/2026/12/14/secondi-piatti-natalizi-veloci-ricette/",
+        "pubDate": "2026-12-14T19:14:39+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Vanillekipferl, i biscottini austriaci a forma di cornetto: la ricetta autentica con vaniglia vera",
-        "description": "Scopri come preparare i Vanillekipferl, i tradizionali biscottini austriaci a forma di cornetto con vaniglia vera. Dosi precise, tecniche e consigli.…",
-        "link": "https://www.gustoblog.it/2026/12/13/ricetta-vanillekipferl-biscottini-austriaci/",
-        "pubDate": "2026-12-13T13:19:26+00:00",
+        "title": "Panettone e pandoro a confronto: il Lievitatissimo di Fratelli Sicilia e la Nuvola di Ghigo, due classici natalizi che arrivano in tavola",
+        "description": "Scopri le differenze tra panettone e pandoro con due eccellenze: il Lievitatissimo di Fratelli Sicilia con 72 ore di lievitazione e la Nuvola di Ghigo torinese …",
+        "link": "https://www.gustoblog.it/2026/12/14/panettone-pandoro-confronto-lievitatissimo-nuvola/",
+        "pubDate": "2026-12-14T17:44:51+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Cicci di Santa Lucia, la ricetta campana del 13 dicembre che arriva in tavola in un’ora",
-        "description": "I cicci di Santa Lucia sono una minestra tradizionale irpina di cereali e legumi preparata il 13 dicembre. Scopri la ricetta completa con ingredienti e metodo d…",
-        "link": "https://www.gustoblog.it/2026/12/13/cicci-santa-lucia-ricetta-campana/",
-        "pubDate": "2026-12-13T12:00:18+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Quanto soffrono i pesci quando vengono tolti dall’acqua? Cosa dice la scienza",
-        "description": "Fino a oltre venti minuti di sofferenza prima di perdere conoscenza: uno studio sulle trote iridee ha stimato l'intensità e la durata del dolore provocato dall'…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pesci-dolore-asfissia-abbattimento-benessere-animale/",
-        "pubDate": "2026-12-13T11:52:07+00:00",
+        "title": "Nelle Langhe c’è un enologo partito da zero, senza vigne né cantina, che oggi firma un Barolo da Tre Bicchieri",
+        "description": "«Per me il Barolo quando esce sul mercato deve sapere ancora di uva, dev'essere vivo, poi invecchierà e cambierà». Parola di Gian Luca Colombo, che ha conquista…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/barolo-segni-di-langa-tre-bicchieri-2027/",
+        "pubDate": "2026-12-14T16:53:29+00:00",
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
       },
       {
-        "title": "Due fratelli tornano in un paese della Basilicata per fare alta cucina con meno di 40 euro",
-        "description": "Francesco e Raffaele Leone sono tornati a Montescaglioso per aprire Res Lab, ristorante con microbirrificio dove si fa cucina d'autore a prezzi accessibili…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/res-lab-montescaglioso-fratelli-leone-ristorante-basilicata/",
-        "pubDate": "2026-12-13T09:45:48+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "title": "Cucinare per dieci persone: la guida completa dall’antipasto al dolce, con dosi, tempi e strategie senza stress",
+        "description": "Organizza una cena per dieci commensali senza stress: tabelle di dosi, quantità per antipasti e dolci, cronoprogramma e piatti da preparare in anticipo.…",
+        "link": "https://www.gustoblog.it/2026/12/14/cucinare-dieci-persone-guida-dosi/",
+        "pubDate": "2026-12-14T16:19:40+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
-        "source": "Gambero Rosso"
+        "source": "Gustoblog"
       },
       {
-        "title": "Tre regali sotto i 20 euro che chi ama cucinare non pensa mai di comprarsi",
-        "description": "Dallo spremiaglio alla pinzetta da cucina, tre piccoli regali da una ventina di euro che possono rivelarsi sorprendentemente utili…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/regali-natale-economici-accessori-cucina-sotto-20-euro/",
-        "pubDate": "2026-12-13T08:49:15+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Dieci ottimi vini rossi italiani da regalare a Natale spendendo meno di 30 euro",
-        "description": "Dal Barbera al Cannonau, dieci vini rossi italiani da vitigni del territorio, selezionati per qualità e prezzo, da regalare o stappare durante le feste…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-vini-rossi-natale-2026-regali-sotto-30-euro/",
-        "pubDate": "2026-12-13T08:12:38+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il torrone triangolare che da 60 anni racconta la storia di una famiglia calabrese",
-        "description": "A Oppido Mamertina la famiglia Caratozzolo custodisce la ricetta di un particolare torrone triangolare, tra miele di zagara, mandorle e cioccolato…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/mamertino-torrone-triangolare-oppido-mamertina-caratozzolo/",
-        "pubDate": "2026-12-13T07:38:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "In Sardegna Santa Lucia non porta regali, ma si preparano biscotti a forma di occhio",
-        "description": "Dai biscocros ai pani benedetti, le antiche tradizioni gastronomiche con cui i paesi della Sardegna celebrano Santa Lucia il 13 dicembre…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/santa-lucia-sardegna-biscocros-biscotti-pane-tradizioni/",
-        "pubDate": "2026-12-13T06:43:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "“Vendo il pane da 10 a 20 euro al chilo, è il giusto prezzo”. Roberta Pezzella spiega perché",
-        "description": "Materie prime, stipendi, filiera e durata del prodotto: la panificatrice Roberta Pezzella spiega come si determina il prezzo del pane artigianale…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/roberta-pezzella-prezzo-pane-artigianale-chilo/",
-        "pubDate": "2026-12-13T06:08:46+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché la carne di manzo eccellente viene sempre dall’estero?",
-        "description": "Nasce il tavolo della filiera bovina da carne, e potrebbe essere l'occasione per avere finalmente una filiera di qualità in Italia.\nL'articolo Perché la carne d…",
-        "link": "https://www.dissapore.com/notizie/perche-la-carne-di-manzo-eccellente-viene-sempre-dallestero/",
-        "pubDate": "2026-12-12T15:58:09+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2022/08/shutterstock_481605145-scaled.jpeg?width=300&height=150&quality=75",
+        "title": "Gli allevamenti intensivi cominciano a fare i conti con la politica",
+        "description": "Dalla Toscana agli Stati Uniti, passando per Milano, Genova e l'Unione Europea: in poche settimane si sono moltiplicate le iniziative politiche per arginare gli…",
+        "link": "https://www.dissapore.com/alimentazione/gli-allevamenti-intensivi-cominciano-a-fare-i-conti-con-la-politica/",
+        "pubDate": "2026-12-14T15:51:05+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/allevamento-di-polli-scaled.jpg?width=660&amp;height=0&amp;quality=75",
         "cat": "Cucina",
         "source": "Dissapore"
       },
       {
-        "title": "Il futuro della pizza è nella singola fetta. La previsione di Confine a Milano",
-        "description": "Mario Ventura, socio e sommelier di Confine a Milano, racconta perché la pizza a fette potrebbe cambiare il modo di mangiare in pizzeria…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/pizza-fetta-tendenze-futuro-pizzeria-confine-milano/",
-        "pubDate": "2026-12-12T13:58:11+00:00",
+        "title": "Il Natale al ristorante racconta meglio di qualsiasi statistica la crisi del ceto medio",
+        "description": "I ristoranti di lusso hanno già il tutto esaurito per le feste, mentre i locali di fascia media aspettano telefonate che non arrivano. Più che una questione di …",
+        "link": "https://www.dissapore.com/notizie/il-natale-al-ristorante-racconta-meglio-di-qualsiasi-statistica-la-crisi-del-ceto-medio/",
+        "pubDate": "2026-12-14T14:20:34+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/natale-tavola-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Vinul Moldovei 2026: Epicrama e Fautor al vertice, tutti i Grand Gold",
+        "description": "Epicrama Winery e Fautor raggiungono il punteggio più alto di Vinul Moldovei 2026: 94 centesimi, rispettivamente con il Reserve Edition Barrique 2023 e l’Illust…",
+        "link": "https://www.winemag.it/vinul-moldovei-2026-risultati-vini-premiati/",
+        "pubDate": "2026-12-14T14:07:17+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Una dispensa di Stato contro guerre e carestie: cosa metteremo in dispensa e chi ci guadagnerà?",
+        "description": "Con 175 milioni di euro il governo vuole istituire la Riserva Alimentare Nazionale, una società di Stato incaricata di acquistare e conservare derrate essenzial…",
+        "link": "https://www.dissapore.com/notizie/una-dispensa-di-stato-contro-guerre-e-carestie-cosa-metteremo-in-dispensa-e-chi-ci-guadagnera/",
+        "pubDate": "2026-12-14T12:17:52+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/silos-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Colleziona bustine di zucchero da quando aveva 15 anni. Ne ha tremila senza averne mai comprata una",
+        "description": "C'è chi ne raccoglie migliaia senza averne mai acquistata una e chi commissiona intere serie personalizzate. Il mondo dei collezionisti di bustine di zucchero r…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/collezionismo-bustine-zucchero-glicofilia/",
+        "pubDate": "2026-12-14T11:25:32+00:00",
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
       },
       {
-        "title": "Il panettone del supermercato è rincarato molto più di quello “artigianale”",
-        "description": "Il panettone del supermercato è rincarato molto più di quello di pasticceria, negli ultimi cinque anni. La nostra analisi. \nL'articolo Il panettone del supermer…",
-        "link": "https://www.dissapore.com/spesa/il-panettone-del-supermercato-e-rincarato-molto-piu-di-quello-artigianale/",
-        "pubDate": "2026-12-12T12:46:30+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/11/panettone-produzione-mani-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
+        "title": "Collis Veneto Wine Group: +7% sul fatturato nel 2025/2026",
+        "description": "Collis Veneto Wine Group chiude l’esercizio 2025/2026 con un fatturato consolidato di 215,9 milioni di euro, in crescita del 7% rispetto ai 202,7 milioni dell’a…",
+        "link": "https://www.winemag.it/collis-veneto-wine-group-7-sul-fatturato-nel-2025-2026/",
+        "pubDate": "2026-12-14T11:03:11+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Senza più pensioni su cui contare, dieci suore calabresi hanno aperto un caseificio",
+        "description": "Alle porte di Reggio Calabria le monache Visitandine hanno avviato un'azienda agricola per sostenere economicamente il monastero…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/suore-visitandine-monastero-orti-reggio-calabria-caseificio-formaggi/",
+        "pubDate": "2026-12-14T10:02:29+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       }
     ]
   }
