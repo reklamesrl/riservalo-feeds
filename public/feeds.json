@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-16T16:46:00.967436+00:00",
+  "generated": "2026-12-16T23:47:52.921159+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Substack, il nuovo sfogatoio della comunicazione del vino italiano",
+        "description": "Ci mancava Substack. C&#8217;è una nuova destinazione per gli articoli sul vino italiano che nessuna testata sembra più disposta a comprare. Giornalisti, wine w…",
+        "link": "https://www.winemag.it/substack-crisi-comunicazione-vino-italiano/",
+        "pubDate": "2026-12-16T23:30:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Piemonte, vendemmia 2026 da nove stelle. Le giacenze crescono",
+        "description": "Più vino venduto all’estero, meno valore per ogni litro esportato. Il Piemonte torna a far crescere le esportazioni dei rossi Dop, mentre nelle cantine le giace…",
+        "link": "https://www.winemag.it/vendemmia-2026-piemonte-nove-stelle-giacenze/",
+        "pubDate": "2026-12-16T23:20:16+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Primo World Barolo & Barbaresco Day il 25 febbraio 2027",
+        "description": "​Il 25 febbraio 2027 debutta la prima edizione del World Barolo &#38; Barbaresco Day, un progetto globale promosso da Enoteca Regionale del Barolo, Enoteca Regi…",
+        "link": "https://www.winemag.it/world-barolo-barbaresco-day-25-febbraio-2027/",
+        "pubDate": "2026-12-16T21:36:41+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Verdure amare: come cucinarle in fretta senza sacrificare il sapore",
+        "description": "Scopri come cucinare le verdure amare con vapore, saltate e grigliate. Tecniche veloci per ottenere risultati professionali senza perdere il gusto caratteristic…",
+        "link": "https://www.gustoblog.it/2026/12/16/come-cucinare-verdure-amare-tecniche/",
+        "pubDate": "2026-12-16T20:08:44+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Vino, firmato accordo UE-India: dazi da 150 a 20%, ma non per tutti",
+        "description": "L’India socchiude le porte al vino europeo. L’accordo di libero scambio firmato oggi, 16 dicembre 2026, a Bruxelles dall’Unione europea e dal Paese asiatico pre…",
+        "link": "https://www.winemag.it/accordo-ue-india-dazi-vino-export/",
+        "pubDate": "2026-12-16T16:58:24+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Vino-firmato-accordo-UE-India-dazi-da-150-a-20-ma-non-per-tutti-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Siete team oro o team argento? Ecco gli abiti più scintillanti della feste che riaccendono la gara fashion tra gold e silver",
+        "description": "Va bene, va bene: i colori natalizi per eccellenza sono rosso, verde e bianco, con eventualmente qualche accenno di blu all&#8217;interno di un tartan. Ma quand…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/abiti-oro-argento-vestiti-per-le-feste-natale-capodanno-look-gold-silver-1021515",
+        "pubDate": "2026-12-16T16:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/DESKTOP_oro_argento.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
       {
         "title": "Buatta, la trattoria siciliana di Virga&Milano, a Torino si affida a un nuovo chef",
         "description": "La trattoria siciliana esportata a Torino pare avere bisogno di un tocco di sabaudità: ecco che a sorpresa arriva Beppe Rambaldi.\nL'articolo Buatta, la trattori…",
@@ -28,6 +82,15 @@
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
+      },
+      {
+        "title": "Il Natale si indossa al polso con Swatch",
+        "description": "Dicembre è quel momento dell&#8217;anno in cui anche il guardaroba cambia ritmo. Il velluto torna protagonista, le paillettes escono allo scoperto, il rosso con…",
+        "link": "https://www.grazia.it/moda/news-moda/il-natale-si-indossa-al-polso-con-swatch-1020693",
+        "pubDate": "2026-12-16T14:27:56+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/swatch_editoriale_1600x567.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Etna, Marco De Grazia riparte da Bella-Colonna: accordo con Vino & Design",
@@ -118,72 +181,18 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il regalo di Natale per chi ha dimenticato il piacere di fare colazione con calma",
-        "description": "Una french press e un cappuccinatore per trasformare la preparazione del caffè del mattino in un piccolo rituale quotidiano senza fretta…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/regalo-natale-colazione-lenta-french-press-cappuccinatore/",
-        "pubDate": "2026-12-16T11:17:31+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il terremoto dell’Aquila gli portò via 20mila bottiglie. Oggi la sua enoteca è rinata",
-        "description": "Produttore discografico e oste, Maurizio De Luca gestisce La Fenice all'Aquila, un'enoteca dove convivono grandi vini, dischi jazz e cucina casalinga…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/la-fenice-laquila-enoteca-maurizio-de-luca-vino-jazz/",
-        "pubDate": "2026-12-16T10:56:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché ci scandalizza il pane a 10 euro al chilo e non le caramelle a 39?",
-        "description": "La polemica sul pane artigianale da 10 euro al chilo riapre il dibattito sul valore delle materie prime, la remunerazione del lavoro e l'accessibilità del cibo…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/prezzo-pane-artigianale-costo-lavoro/",
-        "pubDate": "2026-12-16T10:47:35+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Un farmacista campano apre a Milano una taperia napoletana con birre a 2 euro",
-        "description": "Alessandro Tipaldi e Francesco Curti aprono Gordito a Porta Romana: una taperia tra Spagna e Campania con birre a 2 euro e tapas da 3,50…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/gordito-milano-taperia-spagnola-napoletana-alessandro-tipaldi/",
-        "pubDate": "2026-12-16T10:42:23+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Cuciniamo di più e mangiamo tanta pasta, e non sono necessariamente buone notizie",
-        "description": "Uno studio ansa fotografa un Paese che esce meno fuori a cena, cucina in casa e sceglie la pasta perché è economica, veloce e facile da preparare.\nL'articolo Cu…",
-        "link": "https://www.dissapore.com/notizie/cuciniamo-di-piu-e-mangiamo-tanta-pasta-e-non-sono-necessariamente-buone-notizie/",
-        "pubDate": "2026-12-16T10:31:30+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/spesa-natale-scaled-e1797250994209.jpg?width=300&height=150&quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Capriano del Colle Riserva Rosso Doc 2022 Montebruciato, Tenuta La Vigna",
-        "description": "Dalla Guida Winemag 2027 &#124; Selezione migliori vini italiani 2026\nL'articolo Capriano del Colle Riserva Rosso Doc 2022 Montebruciato, Tenuta La Vigna provie…",
-        "link": "https://www.winemag.it/capriano-del-colle-riserva-rosso-doc-2022-montebruciato-tenuta-la-vigna/",
-        "pubDate": "2026-12-16T09:40:42+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Lacryma Christi del Vesuvio Doc Riserva 2021 Don Vincenzo, Casa Setaro",
-        "description": "Dalla Guida Winemag 2027 &#124; Selezione migliori vini italiani 2026\nL'articolo Lacryma Christi del Vesuvio Doc Riserva 2021 Don Vincenzo, Casa Setaro proviene…",
-        "link": "https://www.winemag.it/lacryma-christi-del-vesuvio-doc-riserva-2021-don-vincenzo-casa-setaro/",
-        "pubDate": "2026-12-16T09:40:41+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
       }
     ],
     "moda": [
+      {
+        "title": "Siete team oro o team argento? Ecco gli abiti più scintillanti della feste che riaccendono la gara fashion tra gold e silver",
+        "description": "Va bene, va bene: i colori natalizi per eccellenza sono rosso, verde e bianco, con eventualmente qualche accenno di blu all&#8217;interno di un tartan. Ma quand…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/abiti-oro-argento-vestiti-per-le-feste-natale-capodanno-look-gold-silver-1021515",
+        "pubDate": "2026-12-16T16:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/DESKTOP_oro_argento.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
       {
         "title": "Design industriale e super praticità: ecco il Buffet IKEA che trasforma il tuo living",
         "description": "Un mobile contenitore che sembra uscito da una rivista di design, ma ha tutta la praticità che ti aspetti da IKEA. Scopri il buffet che rivoluziona lo stile del…",
@@ -194,6 +203,15 @@
         "source": "Stylosophy"
       },
       {
+        "title": "Il Natale si indossa al polso con Swatch",
+        "description": "Dicembre è quel momento dell&#8217;anno in cui anche il guardaroba cambia ritmo. Il velluto torna protagonista, le paillettes escono allo scoperto, il rosso con…",
+        "link": "https://www.grazia.it/moda/news-moda/il-natale-si-indossa-al-polso-con-swatch-1020693",
+        "pubDate": "2026-12-16T14:27:56+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/swatch_editoriale_1600x567.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
         "title": "Il completo lingerie in pizzo rosso di Giulia De Lellis è il must have del Natale 2026",
         "description": "Giulia De Lellis sfoggia il completino lingerie in pizzo rosso perfetto per Natale.…",
         "link": "https://www.stylosophy.it/articolo/il-completo-lingerie-in-pizzo-rosso-di-giulia-de-lellis-e-il-must-have-del-natale-2026/254716/",
@@ -201,6 +219,33 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "4 look favolosi (e per tutti i budget) da sfoggiare durante le feste",
+        "description": "Il countdown è ufficialmente partito. La stagione delle feste è dietro l’angolo, gli inviti iniziano a fioccare e questo significa solo una cosa: è arrivato il …",
+        "link": "https://www.grazia.it/moda/tendenze-moda/come-vestirsi-a-natale-capodanno-outfit-sotto-100-euro-abbinamenti-look-in-base-al-budget-fascia-prezzo-1021784",
+        "pubDate": "2026-12-16T11:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/00_desktop_4_look_feste.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Che scarpe mettere con la gonna lunga? Queste 5 combinazioni sono perfette per la stagione invernale",
+        "description": "D’estate basta portarle con un qualsiasi paio di sandali per ottenere al volo un look femminile e ricercato, la vera difficoltà arriva in questo periodo dell’an…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/che-scarpe-mettere-con-la-gonna-lunga-idee-look-abbinamenti-ballerine-stivali-stivaletti-inverno-donna-1022110",
+        "pubDate": "2026-12-16T10:58:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Scarpe_x_gonna_lunga.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Che scarpe mettere con i pantaloni marroni: 5 look da provare questo inverno!",
+        "description": "Sono uno dei grandi must-have di questa stagione, già all’inizio dell’autunno hanno iniziato a fare capolino in tutte le collezioni FW26 e ora, in pieno inverno…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/che-scarpe-mettere-con-pantaloni-marroni-look-idee-outfit-donna-eleganti-palazzo-stivaletti-che-colori-1012742",
+        "pubDate": "2026-12-16T06:37:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/11/Che_scarpe_indossare_con_pantaloni_marroni_COVER.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Pantone 2027 Aqua Splash, 5 prodotti beauty di nicchia ispirati al nuovo colore",
@@ -275,15 +320,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Questo è il mocassino per l’ufficio più comodo e chic dell’inverno! Non lo diciamo noi… ma Lily Collins!",
-        "description": "In queste fredde giornate di dicembre siamo tutti prese dalla frenesia: le task del lavoro da chiudere tassativamente entro il 23, quell&#8217;amica che vuole p…",
-        "link": "https://www.grazia.it/moda/celebrity-style/mocassini-vivaia-comodi-eleganti-inverno-lily-james-1021542",
-        "pubDate": "2026-12-14T14:03:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/Lily-Collins-in-VIVAIA-Siena-ok.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Just Cavalli x Yamamay insieme per una capsule collection audace e wild",
         "description": "Just Cavalli x Yamamay insieme per una capsule collection: qui per i dettagli.…",
         "link": "https://www.stylosophy.it/articolo/just-cavalli-x-yamamay-insieme-per-una-capsule-collection-audace-e-wild/254689/",
@@ -291,24 +327,6 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "Amal Clooney ce lo conferma: il cappotto bianco è il capospalla più chic della stagione fredda",
-        "description": "È arrivata a Roma insieme al marito per ritirare un premio e partecipare a una serie di appuntamenti importanti e, come al solito, ci ha impartito una grande le…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/amal-clooney-cappotto-bianco-look-roma-campidoglio-george-premio-max-mara-zara-donna-lungo-corto-2026-1021436",
-        "pubDate": "2026-12-14T11:00:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Amal_Clooney_Cappotto_bianco.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Maglioni check a rombi: i modelli più belli per dare un tocco preppy al guardaroba",
-        "description": "Ammettiamolo: alcuni capi hanno il potere di farci venire voglia di indossare subito una gonna a pieghe, un paio di mocassini e magari anche una bella giacca da…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/maglioni-a-rombi-donna-check-inverno-pullover-1021364",
-        "pubDate": "2026-12-14T09:39:27+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/maglioni-check-desk.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
       },
       {
         "title": "Acquistare mobili online? 6 consigli utili per scegliere senza sorprese, il punto 4 è decisivo!",
@@ -329,15 +347,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "Xmas Lingerie: l’intimo da indossare durante le feste (e oltre)",
-        "description": "C&#8217;è chi ha già scelto il look per la cena di Natale, chi sta ancora cercando quello perfetto per Capodanno e chi, invece, non ha ancora pensato a cosa ind…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/lingerie-completi-intimi-delle-feste-2026-1020023",
-        "pubDate": "2026-12-13T06:31:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/00_desktop_lingerie-feste.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Profumi invernali, 5 fragranze che sanno di neve, boschi e camini accesi",
         "description": "Dalle note fresche e muschiate che ricordano la neve ai bouquet più caldi e avvolgenti, ecco cinque profumi capaci di interpretare le atmosfere della stagione f…",
         "link": "https://www.stylosophy.it/articolo/profumi-invernali-fragranze-che-sanno-di-neve-boschi-e-camini-accesi/254673/",
@@ -354,18 +363,54 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "A.a.a Look Natalizi cercasi? 8 ispirazioni direttamente da Instagram per le feste",
-        "description": "La prima domanda che le vere fashioniste come noi si pongono non appena inizia a sentirsi nell&#8217;aria odore di Natale non è «quali regali posso fare ad amic…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/come-vestirsi-natale-feste-look-idee-abbinamenti-instagram-1020317",
-        "pubDate": "2026-12-12T06:36:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/00_DESKTOP_look_christmas_IG.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
       }
     ],
     "lifestyle": [
+      {
+        "title": "Substack, il nuovo sfogatoio della comunicazione del vino italiano",
+        "description": "Ci mancava Substack. C&#8217;è una nuova destinazione per gli articoli sul vino italiano che nessuna testata sembra più disposta a comprare. Giornalisti, wine w…",
+        "link": "https://www.winemag.it/substack-crisi-comunicazione-vino-italiano/",
+        "pubDate": "2026-12-16T23:30:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Piemonte, vendemmia 2026 da nove stelle. Le giacenze crescono",
+        "description": "Più vino venduto all’estero, meno valore per ogni litro esportato. Il Piemonte torna a far crescere le esportazioni dei rossi Dop, mentre nelle cantine le giace…",
+        "link": "https://www.winemag.it/vendemmia-2026-piemonte-nove-stelle-giacenze/",
+        "pubDate": "2026-12-16T23:20:16+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Primo World Barolo & Barbaresco Day il 25 febbraio 2027",
+        "description": "​Il 25 febbraio 2027 debutta la prima edizione del World Barolo &#38; Barbaresco Day, un progetto globale promosso da Enoteca Regionale del Barolo, Enoteca Regi…",
+        "link": "https://www.winemag.it/world-barolo-barbaresco-day-25-febbraio-2027/",
+        "pubDate": "2026-12-16T21:36:41+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Verdure amare: come cucinarle in fretta senza sacrificare il sapore",
+        "description": "Scopri come cucinare le verdure amare con vapore, saltate e grigliate. Tecniche veloci per ottenere risultati professionali senza perdere il gusto caratteristic…",
+        "link": "https://www.gustoblog.it/2026/12/16/come-cucinare-verdure-amare-tecniche/",
+        "pubDate": "2026-12-16T20:08:44+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Vino, firmato accordo UE-India: dazi da 150 a 20%, ma non per tutti",
+        "description": "L’India socchiude le porte al vino europeo. L’accordo di libero scambio firmato oggi, 16 dicembre 2026, a Bruxelles dall’Unione europea e dal Paese asiatico pre…",
+        "link": "https://www.winemag.it/accordo-ue-india-dazi-vino-export/",
+        "pubDate": "2026-12-16T16:58:24+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Vino-firmato-accordo-UE-India-dazi-da-150-a-20-ma-non-per-tutti-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
       {
         "title": "Buatta, la trattoria siciliana di Virga&Milano, a Torino si affida a un nuovo chef",
         "description": "La trattoria siciliana esportata a Torino pare avere bisogno di un tocco di sabaudità: ecco che a sorpresa arriva Beppe Rambaldi.\nL'articolo Buatta, la trattori…",
@@ -500,51 +545,6 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "Cuciniamo di più e mangiamo tanta pasta, e non sono necessariamente buone notizie",
-        "description": "Uno studio ansa fotografa un Paese che esce meno fuori a cena, cucina in casa e sceglie la pasta perché è economica, veloce e facile da preparare.\nL'articolo Cu…",
-        "link": "https://www.dissapore.com/notizie/cuciniamo-di-piu-e-mangiamo-tanta-pasta-e-non-sono-necessariamente-buone-notizie/",
-        "pubDate": "2026-12-16T10:31:30+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/spesa-natale-scaled-e1797250994209.jpg?width=300&height=150&quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Capriano del Colle Riserva Rosso Doc 2022 Montebruciato, Tenuta La Vigna",
-        "description": "Dalla Guida Winemag 2027 &#124; Selezione migliori vini italiani 2026\nL'articolo Capriano del Colle Riserva Rosso Doc 2022 Montebruciato, Tenuta La Vigna provie…",
-        "link": "https://www.winemag.it/capriano-del-colle-riserva-rosso-doc-2022-montebruciato-tenuta-la-vigna/",
-        "pubDate": "2026-12-16T09:40:42+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Lacryma Christi del Vesuvio Doc Riserva 2021 Don Vincenzo, Casa Setaro",
-        "description": "Dalla Guida Winemag 2027 &#124; Selezione migliori vini italiani 2026\nL'articolo Lacryma Christi del Vesuvio Doc Riserva 2021 Don Vincenzo, Casa Setaro proviene…",
-        "link": "https://www.winemag.it/lacryma-christi-del-vesuvio-doc-riserva-2021-don-vincenzo-casa-setaro/",
-        "pubDate": "2026-12-16T09:40:41+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Montefalco Doc Rosso Riserva 2019 Rubium, Terre de la Custodia",
-        "description": "Dalla Guida Winemag 2027 &#124; Selezione migliori vini italiani 2026\nL'articolo Montefalco Doc Rosso Riserva 2019 Rubium, Terre de la Custodia proviene da Wine…",
-        "link": "https://www.winemag.it/montefalco-doc-rosso-riserva-2019-rubium-terre-de-la-custodia/",
-        "pubDate": "2026-12-16T09:40:40+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Brunello di Montalcino Docg 2021 Boscoselvo, Sensi",
-        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Brunello di Montalcino Docg 2021 Boscoselvo, Sensi proviene da Winemag.it - Davide Borton…",
-        "link": "https://www.winemag.it/brunello-di-montalcino-docg-2021-boscoselvo-sensi/",
-        "pubDate": "2026-12-16T09:40:39+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
       }
     ]
   }
