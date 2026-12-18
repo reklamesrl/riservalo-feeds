@@ -1,7 +1,160 @@
 {
-  "generated": "2026-12-17T21:50:18.311581+00:00",
+  "generated": "2026-12-18T12:04:42.270627+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Dalle vecchie viti di una storica tenuta di Bolzano nasce uno dei Lagrein più rari (e buoni) d’Italia",
+        "description": "Da vecchie pergole a Bolzano nasce l’A. A. Lagrein Gries Trigon Riserva 2023 di Hans Rottensteiner, per la seconda volta inserito tra i Vini Rari di Vini d’Ital…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/lagrein-gries-trigon-riserva-2023/",
+        "pubDate": "2026-12-18T12:03:34+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Besciamella, tempera del cioccolato e patate perfette: le tre tecniche che trasformano la cucina natalizia",
+        "description": "Scopri le tre tecniche fondamentali della cucina natalizia: besciamella senza grumi, tempera del cioccolato e cottura perfetta delle patate. Metodi e soluzioni …",
+        "link": "https://www.gustoblog.it/2026/12/18/tecniche-cucina-natalizia-besciamella-cioccolato-patate/",
+        "pubDate": "2026-12-18T12:00:25+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Perché l’aglio brucia nel soffritto: i tempi di cottura che nessuno rispetta e come fare il soffritto perfetto",
+        "description": "L'aglio brucia nel soffritto perché aggiunto al momento sbagliato. Scopri i tempi corretti di cottura e il metodo per un soffritto perfetto.…",
+        "link": "https://www.gustoblog.it/2026/12/18/aglio-brucia-soffritto-come-evitare/",
+        "pubDate": "2026-12-18T09:47:16+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "La migliore carta dei vini d’Italia si trova in un ristorante affacciato su un laghetto dell’Appennino",
+        "description": "Andrea e Simone Bravaccini guidano il Ristorante del Lago, a Bagno di Romagna, premiato per la Miglior carta dei vini dalla guida Ristoranti d'Italia 2027…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/ristorante-del-lago-acquapartita-migliore-carta-vini-italia-bravaccini/",
+        "pubDate": "2026-12-18T08:55:36+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Il pane di Natale islandese così sottile da poterci leggere attraverso la Bibbia",
+        "description": "Il laufabrauð è il pane fritto del Natale islandese, sottile come una sfoglia e decorato a mano con motivi che ricordano i merletti.…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/laufabraud-pane-natale-islandese-storia-tradizione/",
+        "pubDate": "2026-12-18T08:52:38+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Lo chef argentino che ha conquistato un quartiere di Milano con i suoi piattini da condividere",
+        "description": "La cucina \"franca\" di Facundo Castellani è un giro del mondo tra memoria e sperimentazioni. E i prezzi invogliano a tornare…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/cucina-franca-milano-bistrot-argentino-piattini-qualita-prezzo/",
+        "pubDate": "2026-12-18T08:44:54+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La torta moldava che sembra al cioccolato ma diventa nera grazie a una reazione chimica",
+        "description": "Si chiama baba neagra ed è un dolce tradizionale moldavo che assume il suo caratteristico colore scuro durante una cottura di diverse ore…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/baba-neagra-torta-nera-moldava-senza-cioccolato-storia/",
+        "pubDate": "2026-12-18T08:42:45+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Perché la cialda del gelato è importante quanto il gelato stesso. La parola al gelatiere",
+        "description": "Il gelato è un dolce ormai destagionalizzato, ma ancora viaggia a doppia velocità: gelato e cialda, complementari ma spesso non allo stesso livello qualitativo.…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/cialda-gelato-cono-croccante-abbinamenti-don-peppinu/",
+        "pubDate": "2026-12-18T08:37:07+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La “pizza” messicana di 40 centimetri che si mangia anche con le cavallette",
+        "description": "Si chiama tlayuda ed è una grande tortilla di mais tipica di Oaxaca, farcita con fagioli, formaggio filante, carne e, in alcune versioni, cavallette tostate…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/tlayuda-pizza-messicana-oaxaca-tortilla-mais-storia/",
+        "pubDate": "2026-12-18T08:28:22+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Natale senza glutine: il menu completo dal primo al dolce, ricette facili e gustose",
+        "description": "Scopri come preparare un menu natale senza glutine completo e sicuro, con ricette facili, ingredienti certificati e accortezze contro la contaminazione crociata…",
+        "link": "https://www.gustoblog.it/2026/12/18/menu-natale-senza-glutine-ricette/",
+        "pubDate": "2026-12-18T07:32:14+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "A Roma un fornaio produce un pane ispirato alle pagnotte di Pompei di 2mila anni fa",
+        "description": "Si chiama Pa’Latino ed è un pane di grano duro, farro e orzo ispirato alle pagnotte rinvenute negli scavi di Pompei. A produrlo è il forno Agostini di Roma…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/palatino-pane-roma-antichi-romani-pompei-forno-agostini/",
+        "pubDate": "2026-12-18T07:21:31+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Ciambella salata al pesto: il rustico soffice e profumato che si prepara oggi in casa",
+        "description": "La ciambella salata al pesto è un rustico soffice e profumato, perfetto per buffet e aperitivi. Scopri l'impasto base, le varianti di pesto e come conservarla.…",
+        "link": "https://www.gustoblog.it/2026/12/18/ciambella-salata-pesto-ricetta/",
+        "pubDate": "2026-12-18T06:26:06+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Taste of Venice Cocktail Box: Venezia attraverso quattro cocktail",
+        "description": "Il carciofo di Sant’Erasmo, le botaniche della laguna e la cultura dell’aperitivo veneziano diventano gli ingredienti di un progetto dedicato alla miscelazione.…",
+        "link": "https://www.winemag.it/taste-of-venice-cocktail-box-venezia-attraverso-quattro-cocktail/",
+        "pubDate": "2026-12-18T05:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Calo consumi vino, Abatantuono: «Multe salate? La colpa è dei telefonini»",
+        "description": "Il vino perde bevitori e Diego Abatantuono se la prende con i telefonini. «Il telefonino ha rovinato un po&#8217; anche il vino», dice a Winemag da The Meatball…",
+        "link": "https://www.winemag.it/abatantuono-consumi-vino-cellulari-milan/",
+        "pubDate": "2026-12-17T23:38:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Calo-consumi-vino-Diego-Abatantuono-a-Winemag-telefonini-convivialita-multe.-Intervista-allattore-sul-rapporto-con-il-vino-e.-Il-Milan-invito-a-Jerry-Cardinale-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Nuovi vigneti 2027, scontro tra Regioni. Rinviata l’intesa sullo stop",
+        "description": "Salta l’intesa sui nuovi vigneti 2027. Il 17 dicembre la Conferenza Stato–Regioni ha rinviato l’esame dello schema di decreto sulla quota nazionale. Intanto, se…",
+        "link": "https://www.winemag.it/nuovi-vigneti-2027-rinvio-conferenza-stato-regioni/",
+        "pubDate": "2026-12-17T23:23:36+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Masterchef Italia: i Top e i Flop della prima puntata (galeotta fu la pasta)",
+        "description": "I giudici sono convinti che il livello sia altissimo, ma noi nella prima prova della nuova Masterclass di Masterchef Italia abbiamo visto gente preparare uno sp…",
+        "link": "https://www.dissapore.com/notizie/masterchef-italia-i-top-e-i-flop-della-prima-puntata-galeotta-fu-la-pasta/",
+        "pubDate": "2026-12-17T23:05:40+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Sfida-culinaria-tra-isole-numerate.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Food",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Acqua fredda o bollente? Il metodo giusto per cuocere le verdure senza perdere nutrienti e sapore",
+        "description": "Scopri se cuocere verdure in acqua fredda o bollente: la guida pratica basata sulla struttura dell'ortaggio, con consigli per preservare colore e nutrienti.…",
+        "link": "https://www.gustoblog.it/2026/12/17/cuocere-verdure-acqua-fredda-bollente/",
+        "pubDate": "2026-12-17T22:22:56+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
       {
         "title": "Prosecco, accordo UE–Australia al Consiglio: cosa cambia per etichette ed export",
         "description": "La Commissione europea ha trasmesso al Consiglio oggi, 17 dicembre, le proposte per firmare e concludere l’accordo commerciale con l’Australia e l’intesa bilate…",
@@ -28,159 +181,6 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "Non chiamateli più vini delle feste: le bollicine italiane ora si bevono tutto l’anno e valgono 3,1 miliardi di euro",
-        "description": "Nel periodo natalizio salteranno 500 tappi di spumante italiano al secondo, ma le feste rappresentano solo un terzo delle vendite, ormai distribuite in tutte le…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/bilancio-bollicine-italiane-vendite-natale-2026/",
-        "pubDate": "2026-12-17T17:18:36+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "C’è ancora chi dice che i giovani devono andare a zappare invece che usare i videogiochi",
-        "description": "Il direttore di Confagricoltura Giansanti ha detto che i giovani passano il tempo su Farmville e che invece dovrebbero praticare l'agricoltura vera.\nL'articolo …",
-        "link": "https://www.dissapore.com/notizie/ce-ancora-chi-dice-che-i-giovani-devono-andare-a-zappare-invece-che-usare-i-videogiochi/",
-        "pubDate": "2026-12-17T17:08:47+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Solein-shake-e1796829454217.jpg?width=300&height=150&quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Il Prosecco Doc è pronto a lanciare Unica, la sua versione low alcol. E chiude il 2026 con un nuovo record produttivo",
-        "description": "Il presidente Guidolin traccia il bilancio 2026: si va verso 687 milioni di bottiglie (+3%): \"Non è la crescita del passato, ma il contesto è tutt'altro che sem…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/prosecco-doc-bassa-gradazione-unica/",
-        "pubDate": "2026-12-17T16:30:31+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Cena di Natale al forno: i piatti che si preparano oggi per arrivare in tavola domani",
-        "description": "Scopri quali piatti di Natale da preparare in anticipo guadagnano sapore riposando. Lasagne, brasati, timballi e contorni: timeline e consigli di riscaldamento.…",
-        "link": "https://www.gustoblog.it/2026/12/17/piatti-natale-preparare-anticipo/",
-        "pubDate": "2026-12-17T15:53:39+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Il formaggio molisano inventato per nascondere un salame ai doganieri canadesi",
-        "description": "Negli anni Sessanta un casaro di Agnone nascose una soppressata dentro un caciocavallo per farla arrivare in Canada. Una lettera del 1968 racconta la storia…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/caciosalame-molise-formaggio-salame-dogana-canada/",
-        "pubDate": "2026-12-17T15:20:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Primitivo di Manduria, volumi stabili ma il nodo resta il prezzo delle uve",
-        "description": "Il Primitivo di Manduria si appresta a chiudere il 2026 con una produzione equivalente a 28 milioni di bottiglie e una vendemmia più scarsa del 20%. Ma il probl…",
-        "link": "https://www.winemag.it/primitivo-di-manduria-prezzo-uve-stoccaggio-2027-rosato/",
-        "pubDate": "2026-12-17T15:16:57+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Tutti pazzi per la barra: perché il futuro della ristorazione passa da qui",
-        "description": "Abbiamo voglia di contatto e movimento insieme a un rapporto più diretto con chi cucina e con chi ci siede accanto. Ecco come sta cambiando il nostro modo di vi…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/barra-futuro-ristorazione/",
-        "pubDate": "2026-12-17T15:13:46+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "A Roma, al posto di Retrobottega, ha aperto un bistrot di cucina romana e quinto quarto",
-        "description": "Negli ex spazi di Retrobottega apre la seconda insegna di Leopoldo Scarnicchia: classici romani, quinto quarto e una cantina quasi interamente laziale…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/poldo-gianna-bistrot-roma-retrobottega/",
-        "pubDate": "2026-12-17T15:11:09+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "“L’Oltrepò Pavese deve ripartire dal Cruasé”. Il progetto di Paolo Ziliani per dare un’identità rosa al territorio",
-        "description": "Il titolare di Berlucchi ha investito in Oltrepò per rilanciare le bollicine rosate da Pinot Nero. Ora vuole coinvolgere gli altri produttori per farne un proge…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/paolo-ziliani-progetto-cruase-oltrepo-pavese/",
-        "pubDate": "2026-12-17T14:54:04+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Égalité porta la Galette des Rois a Milano: nel 2027 dieci Golden Ticket in palio",
-        "description": "La Galette des Rois torna da Égalité, la boulangerie francese di Milano, in occasione dell’Epifania 2027. Il dolce tradizionale francese, preparato con pasta sf…",
-        "link": "https://www.winemag.it/egalite-porta-la-galette-des-rois-a-milano-nel-2027-dieci-golden-ticket-in-palio/",
-        "pubDate": "2026-12-17T14:00:47+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Lapponia e Norvegia artica in inverno: 5 esperienze da vivere nel Grande Nord",
-        "description": "Dalla casa di Babbo Natale a Rovaniemi alle escursioni tra i fiordi di Tromsø, Alpitour World propone viaggi ed esperienze per scoprire la Lapponia finlandese e…",
-        "link": "https://www.stylosophy.it/articolo/lapponia-e-norvegia-artica-in-inverno-esperienze-da-vivere-nel-grande-nord/254723/",
-        "pubDate": "2026-12-17T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Il caso delle uova marce di Report è diventato un’inchiesta giudiziaria",
-        "description": "L'annuncio di Giulia Innocenzi, la conferma dei magistrati: si indaga per frode e adulterazione, e si cerca un presunto doppio archivio delle analisi.\nL'articol…",
-        "link": "https://www.dissapore.com/notizie/il-caso-delle-uova-marce-di-report-e-diventato-uninchiesta-giudiziaria/",
-        "pubDate": "2026-12-17T12:58:04+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2025/08/uova-battute-per-frittata-scaled-e1779970451606.jpg?width=300&height=150&quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Per l’Alta Langa il 2026 si chiude con vendite a +10%. Minetti: “Auspicabile un anno di pausa sui nuovi impianti”",
-        "description": "Il distretto spumantistico guarda avanti e punta a una crescita controllata. Tra vigneti in produzione, in allevamento e autorizzazioni in portafoglio, entro il…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/bollicine-alta-langa-docg-bilancio-2026/",
-        "pubDate": "2026-12-17T12:15:46+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Gli allevamenti industriali di suini sono sempre più crudeli",
-        "description": "In questi giorni in Europa si sta discutendo della nuova legge sul benessere animale, un dibattito che sta portando alla luce molte pratiche disumane adottate n…",
-        "link": "https://www.dissapore.com/notizie/gli-allevamenti-industriali-di-suini-sono-sempre-piu-crudeli/",
-        "pubDate": "2026-12-17T10:19:40+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2025/03/allevamenti-intensivi-maiali-1.jpg?width=300&height=150&quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Metodo classico o Charmat? La differenza non è solo nella fermentazione",
-        "description": "Le espressioni che richiamano i due procedimenti produttivi sono oggetto di una disciplina puntuale a livello europeo. Ecco le condizioni per utilizzare l'una o…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/metodo-classico-charmat-differenze/",
-        "pubDate": "2026-12-17T10:15:29+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La cantina più antica al mondo si trova in Armenia. Ora la sua tecnica di vinificazione è patrimonio Unesco",
-        "description": "La tradizione della vinificazione in recipienti di argilla nel paese di Areni ha oltre 6mila anni di storia. Lo scorso 2 dicembre è stata inserita nella lista d…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/areni-cantina-armenia-patrimonio-unesco/",
-        "pubDate": "2026-12-17T09:59:41+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La cantina valdostana che lascia decidere al clima quale vino produrre ogni anno",
-        "description": "La Cave des Onze Communes sceglie il vitigno della selezione Les Chevaliers in base all'andamento dell'annata. Nel 2024 è uno Chardonnay di montagna da 42 euro…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/cave-onze-communes-chardonnay-les-chevaliers-valle-aosta-vini-rari/",
-        "pubDate": "2026-12-17T08:10:05+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
       }
     ],
     "moda": [
@@ -201,6 +201,33 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Bambi print: la tendenza animalier che racconta una nuova favola fashion",
+        "description": "C&#8217;era una volta, proprio come nelle favole&#8230;e c&#8217;è ancora! La moda autunno inverno 2026-27 affida alla stampa Bambi la sua tendenza “del cuore”.…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/stampa-cerbiatto-bambi-fawn-print-deer-fantasia-animalier-abbigliamento-accessori-autunno-inverno-2026-1022150",
+        "pubDate": "2026-12-17T13:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/00_DESKTOP_stampa_bambi.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Party bags: queste borse eleganti per le feste vi conquisteranno al primo sguardo",
+        "description": "Ancora una volta, come da tradizione, le feste natalizie mettono in primo piano loro, le borse. Sarà che la voglia di impreziosire e decorare è tipica del perio…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/borse-eleganti-party-bags-pochette-borsa-a-mano-paillettes-piume-strass-1021071",
+        "pubDate": "2026-12-17T11:01:39+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/DESK-party-bags-.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
+      },
+      {
+        "title": "Le giacche eleganti sono uno dei pezzi chiave dei look delle feste (Julianne Moore docet)",
+        "description": "Mai come in questo periodo dell’anno le giacche eleganti si rivelano le nostre più grandi alleate per affrontare con stile tutti gli appuntamenti che abbiamo in…",
+        "link": "https://www.grazia.it/moda/tendenze-moda/giacche-eleganti-per-le-feste-donna-velluto-blazer-smoking-paillettes-gioiello-zara-donna-1022536",
+        "pubDate": "2026-12-17T11:00:00+00:00",
+        "image": "https://www.grazia.it/content/uploads/2026/12/COVER_Giacche_eleganti.jpg",
+        "cat": "Moda",
+        "source": "Grazia"
       },
       {
         "title": "Siete team oro o team argento? Ecco gli abiti più scintillanti della feste che riaccendono la gara fashion tra gold e silver",
@@ -302,33 +329,6 @@
         "source": "Grazia"
       },
       {
-        "title": "10 capi e accessori di Zara da comprare a Dicembre (sì, ci sono anche i must have delle Feste!)",
-        "description": "Dicembre è in assoluto uno dei mesi più ricchi di inviti, brindisi e serate speciali a cui partecipare. Il momento perfetto, insomma, per dare una bella rinfres…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/cosa-comprare-da-zara-a-dicembre-capi-accessori-vestiti-must-have-feste-natale-capodanno-look-1018025",
-        "pubDate": "2026-12-15T10:30:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/11/00_desktop_ZARA_dicembre.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Party shoes: le scarpe più chic da indossare durante le feste",
-        "description": "Un look speciale nasce spesso da un dettaglio, da un elemento che cattura lo sguardo. Il caso delle party shoes si allinea perfettamente a questa teoria: scarpe…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/scarpe-eleganti-con-tacco-basse-chic-party-shoes-strass-paillettes-feste-1020937",
-        "pubDate": "2026-12-15T06:30:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/12/DESK-party-shoes.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
-        "title": "Con quali scarpe abbinare i pantaloni larghi? Ecco i modelli da avere nell’armadio quest’inverno",
-        "description": "Hanno da sempre un posto in prima fila nella nostra cabina armadio e si rivelano la scelta ideale per coniugare alla perfezione praticità e stile: i pantaloni l…",
-        "link": "https://www.grazia.it/moda/tendenze-moda/con-quali-scarpe-abbinare-i-pantaloni-larghi-come-indossare-over-40-scarpe-basse-alte-eleganti-tacco-sneakers-mocassini-stivaletti-quater-1004287",
-        "pubDate": "2026-12-14T17:02:00+00:00",
-        "image": "https://www.grazia.it/content/uploads/2026/10/COVER_Scarpe_per_pantaloni_larghi.jpg",
-        "cat": "Moda",
-        "source": "Grazia"
-      },
-      {
         "title": "Strasburgo: guida completa alla “Capitale del Natale” tra mercatini storici, luci e sapori d’Alsazia",
         "description": "Date, mercatini, itinerari imperdibili, indirizzi dove assaggiare le specialità locali e consigli utili per organizzare il viaggio perfetto nel cuore del metà n…",
         "link": "https://www.stylosophy.it/articolo/strasburgo-guida-completa-alla-capitale-del-natale-tra-mercatini-storici-luci-e-sapori-dalsazia/254693/",
@@ -367,6 +367,159 @@
     ],
     "lifestyle": [
       {
+        "title": "Dalle vecchie viti di una storica tenuta di Bolzano nasce uno dei Lagrein più rari (e buoni) d’Italia",
+        "description": "Da vecchie pergole a Bolzano nasce l’A. A. Lagrein Gries Trigon Riserva 2023 di Hans Rottensteiner, per la seconda volta inserito tra i Vini Rari di Vini d’Ital…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/lagrein-gries-trigon-riserva-2023/",
+        "pubDate": "2026-12-18T12:03:34+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Besciamella, tempera del cioccolato e patate perfette: le tre tecniche che trasformano la cucina natalizia",
+        "description": "Scopri le tre tecniche fondamentali della cucina natalizia: besciamella senza grumi, tempera del cioccolato e cottura perfetta delle patate. Metodi e soluzioni …",
+        "link": "https://www.gustoblog.it/2026/12/18/tecniche-cucina-natalizia-besciamella-cioccolato-patate/",
+        "pubDate": "2026-12-18T12:00:25+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Perché l’aglio brucia nel soffritto: i tempi di cottura che nessuno rispetta e come fare il soffritto perfetto",
+        "description": "L'aglio brucia nel soffritto perché aggiunto al momento sbagliato. Scopri i tempi corretti di cottura e il metodo per un soffritto perfetto.…",
+        "link": "https://www.gustoblog.it/2026/12/18/aglio-brucia-soffritto-come-evitare/",
+        "pubDate": "2026-12-18T09:47:16+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "La migliore carta dei vini d’Italia si trova in un ristorante affacciato su un laghetto dell’Appennino",
+        "description": "Andrea e Simone Bravaccini guidano il Ristorante del Lago, a Bagno di Romagna, premiato per la Miglior carta dei vini dalla guida Ristoranti d'Italia 2027…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/ristorante-del-lago-acquapartita-migliore-carta-vini-italia-bravaccini/",
+        "pubDate": "2026-12-18T08:55:36+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Il pane di Natale islandese così sottile da poterci leggere attraverso la Bibbia",
+        "description": "Il laufabrauð è il pane fritto del Natale islandese, sottile come una sfoglia e decorato a mano con motivi che ricordano i merletti.…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/laufabraud-pane-natale-islandese-storia-tradizione/",
+        "pubDate": "2026-12-18T08:52:38+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Lo chef argentino che ha conquistato un quartiere di Milano con i suoi piattini da condividere",
+        "description": "La cucina \"franca\" di Facundo Castellani è un giro del mondo tra memoria e sperimentazioni. E i prezzi invogliano a tornare…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/cucina-franca-milano-bistrot-argentino-piattini-qualita-prezzo/",
+        "pubDate": "2026-12-18T08:44:54+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La torta moldava che sembra al cioccolato ma diventa nera grazie a una reazione chimica",
+        "description": "Si chiama baba neagra ed è un dolce tradizionale moldavo che assume il suo caratteristico colore scuro durante una cottura di diverse ore…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/baba-neagra-torta-nera-moldava-senza-cioccolato-storia/",
+        "pubDate": "2026-12-18T08:42:45+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Perché la cialda del gelato è importante quanto il gelato stesso. La parola al gelatiere",
+        "description": "Il gelato è un dolce ormai destagionalizzato, ma ancora viaggia a doppia velocità: gelato e cialda, complementari ma spesso non allo stesso livello qualitativo.…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/cialda-gelato-cono-croccante-abbinamenti-don-peppinu/",
+        "pubDate": "2026-12-18T08:37:07+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La “pizza” messicana di 40 centimetri che si mangia anche con le cavallette",
+        "description": "Si chiama tlayuda ed è una grande tortilla di mais tipica di Oaxaca, farcita con fagioli, formaggio filante, carne e, in alcune versioni, cavallette tostate…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/tlayuda-pizza-messicana-oaxaca-tortilla-mais-storia/",
+        "pubDate": "2026-12-18T08:28:22+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Natale senza glutine: il menu completo dal primo al dolce, ricette facili e gustose",
+        "description": "Scopri come preparare un menu natale senza glutine completo e sicuro, con ricette facili, ingredienti certificati e accortezze contro la contaminazione crociata…",
+        "link": "https://www.gustoblog.it/2026/12/18/menu-natale-senza-glutine-ricette/",
+        "pubDate": "2026-12-18T07:32:14+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "A Roma un fornaio produce un pane ispirato alle pagnotte di Pompei di 2mila anni fa",
+        "description": "Si chiama Pa’Latino ed è un pane di grano duro, farro e orzo ispirato alle pagnotte rinvenute negli scavi di Pompei. A produrlo è il forno Agostini di Roma…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/palatino-pane-roma-antichi-romani-pompei-forno-agostini/",
+        "pubDate": "2026-12-18T07:21:31+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Ciambella salata al pesto: il rustico soffice e profumato che si prepara oggi in casa",
+        "description": "La ciambella salata al pesto è un rustico soffice e profumato, perfetto per buffet e aperitivi. Scopri l'impasto base, le varianti di pesto e come conservarla.…",
+        "link": "https://www.gustoblog.it/2026/12/18/ciambella-salata-pesto-ricetta/",
+        "pubDate": "2026-12-18T06:26:06+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Taste of Venice Cocktail Box: Venezia attraverso quattro cocktail",
+        "description": "Il carciofo di Sant’Erasmo, le botaniche della laguna e la cultura dell’aperitivo veneziano diventano gli ingredienti di un progetto dedicato alla miscelazione.…",
+        "link": "https://www.winemag.it/taste-of-venice-cocktail-box-venezia-attraverso-quattro-cocktail/",
+        "pubDate": "2026-12-18T05:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Calo consumi vino, Abatantuono: «Multe salate? La colpa è dei telefonini»",
+        "description": "Il vino perde bevitori e Diego Abatantuono se la prende con i telefonini. «Il telefonino ha rovinato un po&#8217; anche il vino», dice a Winemag da The Meatball…",
+        "link": "https://www.winemag.it/abatantuono-consumi-vino-cellulari-milan/",
+        "pubDate": "2026-12-17T23:38:00+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Calo-consumi-vino-Diego-Abatantuono-a-Winemag-telefonini-convivialita-multe.-Intervista-allattore-sul-rapporto-con-il-vino-e.-Il-Milan-invito-a-Jerry-Cardinale-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Nuovi vigneti 2027, scontro tra Regioni. Rinviata l’intesa sullo stop",
+        "description": "Salta l’intesa sui nuovi vigneti 2027. Il 17 dicembre la Conferenza Stato–Regioni ha rinviato l’esame dello schema di decreto sulla quota nazionale. Intanto, se…",
+        "link": "https://www.winemag.it/nuovi-vigneti-2027-rinvio-conferenza-stato-regioni/",
+        "pubDate": "2026-12-17T23:23:36+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Masterchef Italia: i Top e i Flop della prima puntata (galeotta fu la pasta)",
+        "description": "I giudici sono convinti che il livello sia altissimo, ma noi nella prima prova della nuova Masterclass di Masterchef Italia abbiamo visto gente preparare uno sp…",
+        "link": "https://www.dissapore.com/notizie/masterchef-italia-i-top-e-i-flop-della-prima-puntata-galeotta-fu-la-pasta/",
+        "pubDate": "2026-12-17T23:05:40+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Sfida-culinaria-tra-isole-numerate.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Acqua fredda o bollente? Il metodo giusto per cuocere le verdure senza perdere nutrienti e sapore",
+        "description": "Scopri se cuocere verdure in acqua fredda o bollente: la guida pratica basata sulla struttura dell'ortaggio, con consigli per preservare colore e nutrienti.…",
+        "link": "https://www.gustoblog.it/2026/12/17/cuocere-verdure-acqua-fredda-bollente/",
+        "pubDate": "2026-12-17T22:22:56+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
         "title": "Prosecco, accordo UE–Australia al Consiglio: cosa cambia per etichette ed export",
         "description": "La Commissione europea ha trasmesso al Consiglio oggi, 17 dicembre, le proposte per firmare e concludere l’accordo commerciale con l’Australia e l’intesa bilate…",
         "link": "https://www.winemag.it/prosecco-accordo-ue-australia-etichette-export/",
@@ -392,159 +545,6 @@
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
-      },
-      {
-        "title": "C’è ancora chi dice che i giovani devono andare a zappare invece che usare i videogiochi",
-        "description": "Il direttore di Confagricoltura Giansanti ha detto che i giovani passano il tempo su Farmville e che invece dovrebbero praticare l'agricoltura vera.\nL'articolo …",
-        "link": "https://www.dissapore.com/notizie/ce-ancora-chi-dice-che-i-giovani-devono-andare-a-zappare-invece-che-usare-i-videogiochi/",
-        "pubDate": "2026-12-17T17:08:47+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Solein-shake-e1796829454217.jpg?width=300&height=150&quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Il Prosecco Doc è pronto a lanciare Unica, la sua versione low alcol. E chiude il 2026 con un nuovo record produttivo",
-        "description": "Il presidente Guidolin traccia il bilancio 2026: si va verso 687 milioni di bottiglie (+3%): \"Non è la crescita del passato, ma il contesto è tutt'altro che sem…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/prosecco-doc-bassa-gradazione-unica/",
-        "pubDate": "2026-12-17T16:30:31+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Cena di Natale al forno: i piatti che si preparano oggi per arrivare in tavola domani",
-        "description": "Scopri quali piatti di Natale da preparare in anticipo guadagnano sapore riposando. Lasagne, brasati, timballi e contorni: timeline e consigli di riscaldamento.…",
-        "link": "https://www.gustoblog.it/2026/12/17/piatti-natale-preparare-anticipo/",
-        "pubDate": "2026-12-17T15:53:39+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Il formaggio molisano inventato per nascondere un salame ai doganieri canadesi",
-        "description": "Negli anni Sessanta un casaro di Agnone nascose una soppressata dentro un caciocavallo per farla arrivare in Canada. Una lettera del 1968 racconta la storia…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/caciosalame-molise-formaggio-salame-dogana-canada/",
-        "pubDate": "2026-12-17T15:20:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Primitivo di Manduria, volumi stabili ma il nodo resta il prezzo delle uve",
-        "description": "Il Primitivo di Manduria si appresta a chiudere il 2026 con una produzione equivalente a 28 milioni di bottiglie e una vendemmia più scarsa del 20%. Ma il probl…",
-        "link": "https://www.winemag.it/primitivo-di-manduria-prezzo-uve-stoccaggio-2027-rosato/",
-        "pubDate": "2026-12-17T15:16:57+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Tutti pazzi per la barra: perché il futuro della ristorazione passa da qui",
-        "description": "Abbiamo voglia di contatto e movimento insieme a un rapporto più diretto con chi cucina e con chi ci siede accanto. Ecco come sta cambiando il nostro modo di vi…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/barra-futuro-ristorazione/",
-        "pubDate": "2026-12-17T15:13:46+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "A Roma, al posto di Retrobottega, ha aperto un bistrot di cucina romana e quinto quarto",
-        "description": "Negli ex spazi di Retrobottega apre la seconda insegna di Leopoldo Scarnicchia: classici romani, quinto quarto e una cantina quasi interamente laziale…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/poldo-gianna-bistrot-roma-retrobottega/",
-        "pubDate": "2026-12-17T15:11:09+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "“L’Oltrepò Pavese deve ripartire dal Cruasé”. Il progetto di Paolo Ziliani per dare un’identità rosa al territorio",
-        "description": "Il titolare di Berlucchi ha investito in Oltrepò per rilanciare le bollicine rosate da Pinot Nero. Ora vuole coinvolgere gli altri produttori per farne un proge…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/paolo-ziliani-progetto-cruase-oltrepo-pavese/",
-        "pubDate": "2026-12-17T14:54:04+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Égalité porta la Galette des Rois a Milano: nel 2027 dieci Golden Ticket in palio",
-        "description": "La Galette des Rois torna da Égalité, la boulangerie francese di Milano, in occasione dell’Epifania 2027. Il dolce tradizionale francese, preparato con pasta sf…",
-        "link": "https://www.winemag.it/egalite-porta-la-galette-des-rois-a-milano-nel-2027-dieci-golden-ticket-in-palio/",
-        "pubDate": "2026-12-17T14:00:47+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Il caso delle uova marce di Report è diventato un’inchiesta giudiziaria",
-        "description": "L'annuncio di Giulia Innocenzi, la conferma dei magistrati: si indaga per frode e adulterazione, e si cerca un presunto doppio archivio delle analisi.\nL'articol…",
-        "link": "https://www.dissapore.com/notizie/il-caso-delle-uova-marce-di-report-e-diventato-uninchiesta-giudiziaria/",
-        "pubDate": "2026-12-17T12:58:04+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2025/08/uova-battute-per-frittata-scaled-e1779970451606.jpg?width=300&height=150&quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Per l’Alta Langa il 2026 si chiude con vendite a +10%. Minetti: “Auspicabile un anno di pausa sui nuovi impianti”",
-        "description": "Il distretto spumantistico guarda avanti e punta a una crescita controllata. Tra vigneti in produzione, in allevamento e autorizzazioni in portafoglio, entro il…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/bollicine-alta-langa-docg-bilancio-2026/",
-        "pubDate": "2026-12-17T12:15:46+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Gli allevamenti industriali di suini sono sempre più crudeli",
-        "description": "In questi giorni in Europa si sta discutendo della nuova legge sul benessere animale, un dibattito che sta portando alla luce molte pratiche disumane adottate n…",
-        "link": "https://www.dissapore.com/notizie/gli-allevamenti-industriali-di-suini-sono-sempre-piu-crudeli/",
-        "pubDate": "2026-12-17T10:19:40+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2025/03/allevamenti-intensivi-maiali-1.jpg?width=300&height=150&quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Metodo classico o Charmat? La differenza non è solo nella fermentazione",
-        "description": "Le espressioni che richiamano i due procedimenti produttivi sono oggetto di una disciplina puntuale a livello europeo. Ecco le condizioni per utilizzare l'una o…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/metodo-classico-charmat-differenze/",
-        "pubDate": "2026-12-17T10:15:29+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La cantina più antica al mondo si trova in Armenia. Ora la sua tecnica di vinificazione è patrimonio Unesco",
-        "description": "La tradizione della vinificazione in recipienti di argilla nel paese di Areni ha oltre 6mila anni di storia. Lo scorso 2 dicembre è stata inserita nella lista d…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/areni-cantina-armenia-patrimonio-unesco/",
-        "pubDate": "2026-12-17T09:59:41+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La cantina valdostana che lascia decidere al clima quale vino produrre ogni anno",
-        "description": "La Cave des Onze Communes sceglie il vitigno della selezione Les Chevaliers in base all'andamento dell'annata. Nel 2024 è uno Chardonnay di montagna da 42 euro…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/cave-onze-communes-chardonnay-les-chevaliers-valle-aosta-vini-rari/",
-        "pubDate": "2026-12-17T08:10:05+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Panettone artigianale, 939 imprese tra Milano e Monza",
-        "description": "Sono 1.520 le imprese attive tra Milano e Monza nel settore del panettone e dei dolci delle feste, con un totale di 12.534 addetti. Di queste, 939 sono imprese …",
-        "link": "https://www.winemag.it/panettone-artigianale-939-imprese-tra-milano-e-monza/",
-        "pubDate": "2026-12-17T05:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Substack, il nuovo sfogatoio della comunicazione del vino italiano",
-        "description": "Ci mancava Substack. C&#8217;è una nuova destinazione per gli articoli sul vino italiano che nessuna testata sembra più disposta a comprare. Giornalisti, wine w…",
-        "link": "https://www.winemag.it/substack-crisi-comunicazione-vino-italiano/",
-        "pubDate": "2026-12-16T23:30:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
       }
     ]
   }
