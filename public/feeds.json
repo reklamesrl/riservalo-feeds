@@ -1,189 +1,207 @@
 {
-  "generated": "2026-12-18T12:04:42.270627+00:00",
+  "generated": "2026-12-18T21:39:12.570921+00:00",
   "feeds": {
     "offerte": [
       {
-        "title": "Dalle vecchie viti di una storica tenuta di Bolzano nasce uno dei Lagrein più rari (e buoni) d’Italia",
-        "description": "Da vecchie pergole a Bolzano nasce l’A. A. Lagrein Gries Trigon Riserva 2023 di Hans Rottensteiner, per la seconda volta inserito tra i Vini Rari di Vini d’Ital…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/lagrein-gries-trigon-riserva-2023/",
-        "pubDate": "2026-12-18T12:03:34+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Besciamella, tempera del cioccolato e patate perfette: le tre tecniche che trasformano la cucina natalizia",
-        "description": "Scopri le tre tecniche fondamentali della cucina natalizia: besciamella senza grumi, tempera del cioccolato e cottura perfetta delle patate. Metodi e soluzioni …",
-        "link": "https://www.gustoblog.it/2026/12/18/tecniche-cucina-natalizia-besciamella-cioccolato-patate/",
-        "pubDate": "2026-12-18T12:00:25+00:00",
+        "title": "Natale vegetariano da capo a fondo: il menu completo che arriva in tavola senza carne, dall’antipasto al dolce",
+        "description": "Scopri un menu natale vegetariano completo con ricette stagionali: antipasti festivi, risotto allo zafferano, secondi sostanziosi e dolci tradizionali senza car…",
+        "link": "https://www.gustoblog.it/2026/12/18/menu-natale-vegetariano-completo/",
+        "pubDate": "2026-12-18T21:14:07+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Perché l’aglio brucia nel soffritto: i tempi di cottura che nessuno rispetta e come fare il soffritto perfetto",
-        "description": "L'aglio brucia nel soffritto perché aggiunto al momento sbagliato. Scopri i tempi corretti di cottura e il metodo per un soffritto perfetto.…",
-        "link": "https://www.gustoblog.it/2026/12/18/aglio-brucia-soffritto-come-evitare/",
-        "pubDate": "2026-12-18T09:47:16+00:00",
+        "title": "Gâteau di patate napoletano: la ricetta per la crosticina dorata e il ripieno filante che arriva in tavola in un’ora",
+        "description": "Scopri come preparare il gattò di patate napoletano con la crosticina croccante e il ripieno cremoso. Ricetta tradizionale, tecniche di cottura e varianti moder…",
+        "link": "https://www.gustoblog.it/2026/12/18/gatto-patate-ricetta-napoletana/",
+        "pubDate": "2026-12-18T20:08:17+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "La migliore carta dei vini d’Italia si trova in un ristorante affacciato su un laghetto dell’Appennino",
-        "description": "Andrea e Simone Bravaccini guidano il Ristorante del Lago, a Bagno di Romagna, premiato per la Miglior carta dei vini dalla guida Ristoranti d'Italia 2027…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/ristorante-del-lago-acquapartita-migliore-carta-vini-italia-bravaccini/",
-        "pubDate": "2026-12-18T08:55:36+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il pane di Natale islandese così sottile da poterci leggere attraverso la Bibbia",
-        "description": "Il laufabrauð è il pane fritto del Natale islandese, sottile come una sfoglia e decorato a mano con motivi che ricordano i merletti.…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/laufabraud-pane-natale-islandese-storia-tradizione/",
-        "pubDate": "2026-12-18T08:52:38+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Lo chef argentino che ha conquistato un quartiere di Milano con i suoi piattini da condividere",
-        "description": "La cucina \"franca\" di Facundo Castellani è un giro del mondo tra memoria e sperimentazioni. E i prezzi invogliano a tornare…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/cucina-franca-milano-bistrot-argentino-piattini-qualita-prezzo/",
-        "pubDate": "2026-12-18T08:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La torta moldava che sembra al cioccolato ma diventa nera grazie a una reazione chimica",
-        "description": "Si chiama baba neagra ed è un dolce tradizionale moldavo che assume il suo caratteristico colore scuro durante una cottura di diverse ore…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/baba-neagra-torta-nera-moldava-senza-cioccolato-storia/",
-        "pubDate": "2026-12-18T08:42:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché la cialda del gelato è importante quanto il gelato stesso. La parola al gelatiere",
-        "description": "Il gelato è un dolce ormai destagionalizzato, ma ancora viaggia a doppia velocità: gelato e cialda, complementari ma spesso non allo stesso livello qualitativo.…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/cialda-gelato-cono-croccante-abbinamenti-don-peppinu/",
-        "pubDate": "2026-12-18T08:37:07+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La “pizza” messicana di 40 centimetri che si mangia anche con le cavallette",
-        "description": "Si chiama tlayuda ed è una grande tortilla di mais tipica di Oaxaca, farcita con fagioli, formaggio filante, carne e, in alcune versioni, cavallette tostate…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/tlayuda-pizza-messicana-oaxaca-tortilla-mais-storia/",
-        "pubDate": "2026-12-18T08:28:22+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Natale senza glutine: il menu completo dal primo al dolce, ricette facili e gustose",
-        "description": "Scopri come preparare un menu natale senza glutine completo e sicuro, con ricette facili, ingredienti certificati e accortezze contro la contaminazione crociata…",
-        "link": "https://www.gustoblog.it/2026/12/18/menu-natale-senza-glutine-ricette/",
-        "pubDate": "2026-12-18T07:32:14+00:00",
+        "title": "Pandorini furbi: la ricetta veloce con lievito istantaneo per portarli in tavola senza stress",
+        "description": "Scopri come preparare pandorini soffici e golosi in soli 20 minuti con il lievito istantaneo: la ricetta veloce perfetta per le feste senza stress.…",
+        "link": "https://www.gustoblog.it/2026/12/18/pandorini-ricetta-veloce-lievito/",
+        "pubDate": "2026-12-18T19:59:05+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "A Roma un fornaio produce un pane ispirato alle pagnotte di Pompei di 2mila anni fa",
-        "description": "Si chiama Pa’Latino ed è un pane di grano duro, farro e orzo ispirato alle pagnotte rinvenute negli scavi di Pompei. A produrlo è il forno Agostini di Roma…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/palatino-pane-roma-antichi-romani-pompei-forno-agostini/",
-        "pubDate": "2026-12-18T07:21:31+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Ciambella salata al pesto: il rustico soffice e profumato che si prepara oggi in casa",
-        "description": "La ciambella salata al pesto è un rustico soffice e profumato, perfetto per buffet e aperitivi. Scopri l'impasto base, le varianti di pesto e come conservarla.…",
-        "link": "https://www.gustoblog.it/2026/12/18/ciambella-salata-pesto-ricetta/",
-        "pubDate": "2026-12-18T06:26:06+00:00",
+        "title": "Vigilia di Natale: 5 piatti di pesce al forno pronti in mezz’ora, senza frittura",
+        "description": "Scopri come preparare il pesce al forno per la vigilia di Natale: 5 secondi piatti tradizionali senza frittura, pronti in mezz'ora con il forno.…",
+        "link": "https://www.gustoblog.it/2026/12/18/pesce-forno-vigilia-natale-ricette/",
+        "pubDate": "2026-12-18T17:44:06+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Taste of Venice Cocktail Box: Venezia attraverso quattro cocktail",
-        "description": "Il carciofo di Sant’Erasmo, le botaniche della laguna e la cultura dell’aperitivo veneziano diventano gli ingredienti di un progetto dedicato alla miscelazione.…",
-        "link": "https://www.winemag.it/taste-of-venice-cocktail-box-venezia-attraverso-quattro-cocktail/",
-        "pubDate": "2026-12-18T05:00:00+00:00",
+        "title": "Paestum Dop Fiano Biologico 2022 Pian di Stio Evoluzione, San Salvatore",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezione Migliori vini italiani 2026\nL'articolo Paestum Dop Fiano Biologico 2022 Pian di Stio Evoluzione, San Salvatore provien…",
+        "link": "https://www.winemag.it/paestum-dop-fiano-biologico-2022-pian-di-stio-evoluzione-san-salvatore/",
+        "pubDate": "2026-12-18T17:09:38+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Calo consumi vino, Abatantuono: «Multe salate? La colpa è dei telefonini»",
-        "description": "Il vino perde bevitori e Diego Abatantuono se la prende con i telefonini. «Il telefonino ha rovinato un po&#8217; anche il vino», dice a Winemag da The Meatball…",
-        "link": "https://www.winemag.it/abatantuono-consumi-vino-cellulari-milan/",
-        "pubDate": "2026-12-17T23:38:00+00:00",
-        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Calo-consumi-vino-Diego-Abatantuono-a-Winemag-telefonini-convivialita-multe.-Intervista-allattore-sul-rapporto-con-il-vino-e.-Il-Milan-invito-a-Jerry-Cardinale-2.jpg",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Nuovi vigneti 2027, scontro tra Regioni. Rinviata l’intesa sullo stop",
-        "description": "Salta l’intesa sui nuovi vigneti 2027. Il 17 dicembre la Conferenza Stato–Regioni ha rinviato l’esame dello schema di decreto sulla quota nazionale. Intanto, se…",
-        "link": "https://www.winemag.it/nuovi-vigneti-2027-rinvio-conferenza-stato-regioni/",
-        "pubDate": "2026-12-17T23:23:36+00:00",
+        "title": "Amarone della Valpolicella Docg 2021 Casa Giona, Salvaterra",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezione Migliori vini italiani 2026\nL'articolo Amarone della Valpolicella Docg 2021 Casa Giona, Salvaterra proviene da Winemag…",
+        "link": "https://www.winemag.it/amarone-della-valpolicella-docg-2021-casa-giona-salvaterra/",
+        "pubDate": "2026-12-18T17:09:37+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Masterchef Italia: i Top e i Flop della prima puntata (galeotta fu la pasta)",
-        "description": "I giudici sono convinti che il livello sia altissimo, ma noi nella prima prova della nuova Masterclass di Masterchef Italia abbiamo visto gente preparare uno sp…",
-        "link": "https://www.dissapore.com/notizie/masterchef-italia-i-top-e-i-flop-della-prima-puntata-galeotta-fu-la-pasta/",
-        "pubDate": "2026-12-17T23:05:40+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Sfida-culinaria-tra-isole-numerate.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Acqua fredda o bollente? Il metodo giusto per cuocere le verdure senza perdere nutrienti e sapore",
-        "description": "Scopri se cuocere verdure in acqua fredda o bollente: la guida pratica basata sulla struttura dell'ortaggio, con consigli per preservare colore e nutrienti.…",
-        "link": "https://www.gustoblog.it/2026/12/17/cuocere-verdure-acqua-fredda-bollente/",
-        "pubDate": "2026-12-17T22:22:56+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Prosecco, accordo UE–Australia al Consiglio: cosa cambia per etichette ed export",
-        "description": "La Commissione europea ha trasmesso al Consiglio oggi, 17 dicembre, le proposte per firmare e concludere l’accordo commerciale con l’Australia e l’intesa bilate…",
-        "link": "https://www.winemag.it/prosecco-accordo-ue-australia-etichette-export/",
-        "pubDate": "2026-12-17T20:47:31+00:00",
+        "title": "Valpolicella Doc Classico Biologico Iperico, Valentina Cubi",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezione Migliori vini italiani 2026\nL'articolo Valpolicella Doc Classico Biologico Iperico, Valentina Cubi proviene da Winemag…",
+        "link": "https://www.winemag.it/valpolicella-doc-classico-biologico-iperico-valentina-cubi/",
+        "pubDate": "2026-12-18T17:09:35+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Arrosti da festa che sembrano difficili ma si preparano oggi in casa: le tecniche per impressionare gli ospiti",
-        "description": "Scopri come preparare arrosti da festa facili in casa con tecniche di cottura lunga e glassature. Ricette testate e tempi reali per impressionare gli ospiti.…",
-        "link": "https://www.gustoblog.it/2026/12/17/arrosti-festa-facili-ricette/",
-        "pubDate": "2026-12-17T19:05:28+00:00",
+        "title": "Chianti Classico Docg Riserva 2021 Biologico, Fattoria La Ripa",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Chianti Classico Docg Riserva 2021 Biologico, Fattoria La Ripa proviene da Winemag.it - D…",
+        "link": "https://www.winemag.it/chianti-classico-docg-riserva-2021-biologico-fattoria-la-ripa/",
+        "pubDate": "2026-12-18T17:09:34+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Chianti Classico Docg Gran Selezione San Donato in Poggio 2020, Fattoria La Ripa",
+        "description": "PUNTEGGIO WINEMAG 96 / 100\nL'articolo Chianti Classico Docg Gran Selezione San Donato in Poggio 2020, Fattoria La Ripa proviene da Winemag.it - Davide Bortone: …",
+        "link": "https://www.winemag.it/chianti-classico-docg-gran-selezione-san-donato-in-poggio-2020-fattoria-la-ripa/",
+        "pubDate": "2026-12-18T17:09:33+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Amarone della Valpolicella Docg 2022 Villa Fura, Salvaterra",
+        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Amarone della Valpolicella Docg 2022 Villa Fura, Salvaterra proviene da Winemag.it - Davi…",
+        "link": "https://www.winemag.it/amarone-della-valpolicella-docg-2022-villa-fura-salvaterra/",
+        "pubDate": "2026-12-18T17:09:32+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Valpolicella Ripasso Superiore Doc 2022 Villa Fura, Salvaterra",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Valpolicella Ripasso Superiore Doc 2022 Villa Fura, Salvaterra proviene da Winemag.it - D…",
+        "link": "https://www.winemag.it/valpolicella-ripasso-superiore-doc-2022-villa-fura-salvaterra/",
+        "pubDate": "2026-12-18T17:09:31+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Valpolicella Ripasso Doc Superiore 2021 Antica Vigna Vigantini, Salvaterra",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Valpolicella Ripasso Doc Superiore 2021 Antica Vigna Vigantini, Salvaterra proviene da Wi…",
+        "link": "https://www.winemag.it/valpolicella-ripasso-doc-superiore-2021-antica-vigna-vigantini-salvaterra/",
+        "pubDate": "2026-12-18T17:09:30+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Classese, Quaquarini",
+        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Classese, Quaquarini proviene da…",
+        "link": "https://www.winemag.it/oltrepo-pavese-docg-metodo-classico-pinot-nero-brut-2018-classese-quaquarini/",
+        "pubDate": "2026-12-18T17:09:29+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Chianti Classico Docg Biologico 2023, Fattoria La Ripa",
+        "description": "PUNTEGGIO WINEMAG 92 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Chianti Classico Docg Biologico 2023, Fattoria La Ripa proviene da Winemag.it - Davide Bo…",
+        "link": "https://www.winemag.it/chianti-classico-docg-biologico-2023-fattoria-la-ripa/",
+        "pubDate": "2026-12-18T17:09:28+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Chiara Pavan e Francesco Brutto lasciano Venissa. L’annuncio con dieci mesi di anticipo",
+        "description": "Dopo dieci anni di cucina ambientale nella Laguna di Venezia, i due chef annunciano l'addio a Venissa. Un'ultima stagione con un menu celebrativo e tre giorni d…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/chiara-pavan-francesco-brutto-addio-venissa-2027/",
+        "pubDate": "2026-12-18T16:46:03+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Patate dolci: 6 benefici per la salute, come cucinarle e portarle in tavola ogni giorno",
+        "description": "Scopri i benefici reali delle patate dolci: da beta-carotene e fibre a ricette pratiche per integrarle nella dieta quotidiana.…",
+        "link": "https://www.gustoblog.it/2026/12/18/patate-dolci-benefici-salute/",
+        "pubDate": "2026-12-18T16:38:31+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Awake NY x Levi’s di nuovo insieme per una nuova capsule all’insegna del denim e dell’artigianalità",
-        "description": "Awake NY x Levi’s presentano la loro nuova capsule collection all'insegna del denim e dell'artigianalità.…",
-        "link": "https://www.stylosophy.it/articolo/awake-ny-x-levis-di-nuovo-insieme-per-una-nuova-capsule-allinsegna-del-denim-e-dellartigianalita/254732/",
-        "pubDate": "2026-12-17T17:30:00+00:00",
+        "title": "Vino dell’Etna, i costi agricoli salgono del 20%: come i produttori affrontano la sfida",
+        "description": "I costi di produzione del vino sull'Etna sono aumentati del 20%. Fabio Costantino di Terra Costantino racconta come i produttori affrontano questa sfida.…",
+        "link": "https://www.gustoblog.it/2026/12/18/costi-produzione-vino-etna-aumento/",
+        "pubDate": "2026-12-18T15:31:48+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Il libro di Paul Bocuse che insegna a cucinare come uno chef con 1.800 fotografie",
+        "description": "Dai tagli alle salse, dalla panificazione alla pasticceria, il manuale dell'Institut Paul Bocuse porta nelle cucine domestiche le tecniche dei professionisti…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/libro-cucina-paul-bocuse-manuale-tecniche-chef/",
+        "pubDate": "2026-12-18T15:04:37+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Caldi, avvolgenti e irresistibili: 5 profumi speziati che sanno di inverno e conquistano durante le feste",
+        "description": "Dalla cannella allo zafferano, passando per pepe, cardamomo e zenzero: le fragranze speziate diventano protagoniste della stagione fredda, con accordi intensi e…",
+        "link": "https://www.stylosophy.it/articolo/profumi-speziati-che-sanno-di-inverno-e-conquistano-durante-le-feste/254742/",
+        "pubDate": "2026-12-18T15:00:00+00:00",
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
+      },
+      {
+        "title": "Alcamo stappa la Sicilia: il 19 e 20 dicembre torna il Wine Fest",
+        "description": "Il 19 e 20 dicembre torna l'Alcamo Wine Fest. Al Castello dei Conti di Modica ci sono tre masterclass, tra bianchi e rossi premiati con i Tre Bicchieri e un per…",
+        "link": "https://www.gamberorosso.it/notizie/vino/alcamo-wine-fest-2027-programma/",
+        "pubDate": "2026-12-18T14:50:12+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
       }
     ],
     "moda": [
+      {
+        "title": "Caldi, avvolgenti e irresistibili: 5 profumi speziati che sanno di inverno e conquistano durante le feste",
+        "description": "Dalla cannella allo zafferano, passando per pepe, cardamomo e zenzero: le fragranze speziate diventano protagoniste della stagione fredda, con accordi intensi e…",
+        "link": "https://www.stylosophy.it/articolo/profumi-speziati-che-sanno-di-inverno-e-conquistano-durante-le-feste/254742/",
+        "pubDate": "2026-12-18T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Kylie Jenner, per questo inverno sfoggia un raro pezzo d’archivio firmato Giorgio Armani",
+        "description": "Kylie Jenner affronta l'inverno con un raro pezzo d'archivio firmato Giorgio Armani.…",
+        "link": "https://www.stylosophy.it/articolo/kylie-jenner-per-questo-inverno-sfoggia-un-raro-pezzo-darchivio-firmato-giorgio-armani/254738/",
+        "pubDate": "2026-12-18T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Awake NY x Levi’s di nuovo insieme per una nuova capsule all’insegna del denim e dell’artigianalità",
         "description": "Awake NY x Levi’s presentano la loro nuova capsule collection all'insegna del denim e dell'artigianalità.…",
@@ -345,206 +363,188 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
-      {
-        "title": "Acquistare mobili online? 6 consigli utili per scegliere senza sorprese, il punto 4 è decisivo!",
-        "description": "Comprare mobili online può sembrare semplice, ma gli errori sono dietro l’angolo. Scopri i consigli fondamentali per fare scelte sicure e intelligenti: il punto…",
-        "link": "https://www.stylosophy.it/articolo/acquistare-mobili-online-consigli-utili-il-punto-4-e-decisivo/232755/",
-        "pubDate": "2026-12-13T15:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Per Hailey Bieber il look per le Feste 2026 è in Valentino vintage",
-        "description": "Per questo Natale 2026, Hailey Bieber ha deciso di puntare su un'eleganza sofisticata e raffinata optando per un grazioso pezzo d'archivio firmato Valentino vin…",
-        "link": "https://www.stylosophy.it/articolo/per-hailey-bieber-il-look-per-le-feste-2026-e-in-valentino-vintage/254684/",
-        "pubDate": "2026-12-13T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
       }
     ],
     "lifestyle": [
       {
-        "title": "Dalle vecchie viti di una storica tenuta di Bolzano nasce uno dei Lagrein più rari (e buoni) d’Italia",
-        "description": "Da vecchie pergole a Bolzano nasce l’A. A. Lagrein Gries Trigon Riserva 2023 di Hans Rottensteiner, per la seconda volta inserito tra i Vini Rari di Vini d’Ital…",
-        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/lagrein-gries-trigon-riserva-2023/",
-        "pubDate": "2026-12-18T12:03:34+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Besciamella, tempera del cioccolato e patate perfette: le tre tecniche che trasformano la cucina natalizia",
-        "description": "Scopri le tre tecniche fondamentali della cucina natalizia: besciamella senza grumi, tempera del cioccolato e cottura perfetta delle patate. Metodi e soluzioni …",
-        "link": "https://www.gustoblog.it/2026/12/18/tecniche-cucina-natalizia-besciamella-cioccolato-patate/",
-        "pubDate": "2026-12-18T12:00:25+00:00",
+        "title": "Natale vegetariano da capo a fondo: il menu completo che arriva in tavola senza carne, dall’antipasto al dolce",
+        "description": "Scopri un menu natale vegetariano completo con ricette stagionali: antipasti festivi, risotto allo zafferano, secondi sostanziosi e dolci tradizionali senza car…",
+        "link": "https://www.gustoblog.it/2026/12/18/menu-natale-vegetariano-completo/",
+        "pubDate": "2026-12-18T21:14:07+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Perché l’aglio brucia nel soffritto: i tempi di cottura che nessuno rispetta e come fare il soffritto perfetto",
-        "description": "L'aglio brucia nel soffritto perché aggiunto al momento sbagliato. Scopri i tempi corretti di cottura e il metodo per un soffritto perfetto.…",
-        "link": "https://www.gustoblog.it/2026/12/18/aglio-brucia-soffritto-come-evitare/",
-        "pubDate": "2026-12-18T09:47:16+00:00",
+        "title": "Gâteau di patate napoletano: la ricetta per la crosticina dorata e il ripieno filante che arriva in tavola in un’ora",
+        "description": "Scopri come preparare il gattò di patate napoletano con la crosticina croccante e il ripieno cremoso. Ricetta tradizionale, tecniche di cottura e varianti moder…",
+        "link": "https://www.gustoblog.it/2026/12/18/gatto-patate-ricetta-napoletana/",
+        "pubDate": "2026-12-18T20:08:17+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "La migliore carta dei vini d’Italia si trova in un ristorante affacciato su un laghetto dell’Appennino",
-        "description": "Andrea e Simone Bravaccini guidano il Ristorante del Lago, a Bagno di Romagna, premiato per la Miglior carta dei vini dalla guida Ristoranti d'Italia 2027…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/ristorante-del-lago-acquapartita-migliore-carta-vini-italia-bravaccini/",
-        "pubDate": "2026-12-18T08:55:36+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il pane di Natale islandese così sottile da poterci leggere attraverso la Bibbia",
-        "description": "Il laufabrauð è il pane fritto del Natale islandese, sottile come una sfoglia e decorato a mano con motivi che ricordano i merletti.…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/laufabraud-pane-natale-islandese-storia-tradizione/",
-        "pubDate": "2026-12-18T08:52:38+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Lo chef argentino che ha conquistato un quartiere di Milano con i suoi piattini da condividere",
-        "description": "La cucina \"franca\" di Facundo Castellani è un giro del mondo tra memoria e sperimentazioni. E i prezzi invogliano a tornare…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/cucina-franca-milano-bistrot-argentino-piattini-qualita-prezzo/",
-        "pubDate": "2026-12-18T08:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La torta moldava che sembra al cioccolato ma diventa nera grazie a una reazione chimica",
-        "description": "Si chiama baba neagra ed è un dolce tradizionale moldavo che assume il suo caratteristico colore scuro durante una cottura di diverse ore…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/baba-neagra-torta-nera-moldava-senza-cioccolato-storia/",
-        "pubDate": "2026-12-18T08:42:45+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Perché la cialda del gelato è importante quanto il gelato stesso. La parola al gelatiere",
-        "description": "Il gelato è un dolce ormai destagionalizzato, ma ancora viaggia a doppia velocità: gelato e cialda, complementari ma spesso non allo stesso livello qualitativo.…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/cialda-gelato-cono-croccante-abbinamenti-don-peppinu/",
-        "pubDate": "2026-12-18T08:37:07+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "La “pizza” messicana di 40 centimetri che si mangia anche con le cavallette",
-        "description": "Si chiama tlayuda ed è una grande tortilla di mais tipica di Oaxaca, farcita con fagioli, formaggio filante, carne e, in alcune versioni, cavallette tostate…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/tlayuda-pizza-messicana-oaxaca-tortilla-mais-storia/",
-        "pubDate": "2026-12-18T08:28:22+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Natale senza glutine: il menu completo dal primo al dolce, ricette facili e gustose",
-        "description": "Scopri come preparare un menu natale senza glutine completo e sicuro, con ricette facili, ingredienti certificati e accortezze contro la contaminazione crociata…",
-        "link": "https://www.gustoblog.it/2026/12/18/menu-natale-senza-glutine-ricette/",
-        "pubDate": "2026-12-18T07:32:14+00:00",
+        "title": "Pandorini furbi: la ricetta veloce con lievito istantaneo per portarli in tavola senza stress",
+        "description": "Scopri come preparare pandorini soffici e golosi in soli 20 minuti con il lievito istantaneo: la ricetta veloce perfetta per le feste senza stress.…",
+        "link": "https://www.gustoblog.it/2026/12/18/pandorini-ricetta-veloce-lievito/",
+        "pubDate": "2026-12-18T19:59:05+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "A Roma un fornaio produce un pane ispirato alle pagnotte di Pompei di 2mila anni fa",
-        "description": "Si chiama Pa’Latino ed è un pane di grano duro, farro e orzo ispirato alle pagnotte rinvenute negli scavi di Pompei. A produrlo è il forno Agostini di Roma…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/palatino-pane-roma-antichi-romani-pompei-forno-agostini/",
-        "pubDate": "2026-12-18T07:21:31+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Ciambella salata al pesto: il rustico soffice e profumato che si prepara oggi in casa",
-        "description": "La ciambella salata al pesto è un rustico soffice e profumato, perfetto per buffet e aperitivi. Scopri l'impasto base, le varianti di pesto e come conservarla.…",
-        "link": "https://www.gustoblog.it/2026/12/18/ciambella-salata-pesto-ricetta/",
-        "pubDate": "2026-12-18T06:26:06+00:00",
+        "title": "Vigilia di Natale: 5 piatti di pesce al forno pronti in mezz’ora, senza frittura",
+        "description": "Scopri come preparare il pesce al forno per la vigilia di Natale: 5 secondi piatti tradizionali senza frittura, pronti in mezz'ora con il forno.…",
+        "link": "https://www.gustoblog.it/2026/12/18/pesce-forno-vigilia-natale-ricette/",
+        "pubDate": "2026-12-18T17:44:06+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
       },
       {
-        "title": "Taste of Venice Cocktail Box: Venezia attraverso quattro cocktail",
-        "description": "Il carciofo di Sant’Erasmo, le botaniche della laguna e la cultura dell’aperitivo veneziano diventano gli ingredienti di un progetto dedicato alla miscelazione.…",
-        "link": "https://www.winemag.it/taste-of-venice-cocktail-box-venezia-attraverso-quattro-cocktail/",
-        "pubDate": "2026-12-18T05:00:00+00:00",
+        "title": "Paestum Dop Fiano Biologico 2022 Pian di Stio Evoluzione, San Salvatore",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezione Migliori vini italiani 2026\nL'articolo Paestum Dop Fiano Biologico 2022 Pian di Stio Evoluzione, San Salvatore provien…",
+        "link": "https://www.winemag.it/paestum-dop-fiano-biologico-2022-pian-di-stio-evoluzione-san-salvatore/",
+        "pubDate": "2026-12-18T17:09:38+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Calo consumi vino, Abatantuono: «Multe salate? La colpa è dei telefonini»",
-        "description": "Il vino perde bevitori e Diego Abatantuono se la prende con i telefonini. «Il telefonino ha rovinato un po&#8217; anche il vino», dice a Winemag da The Meatball…",
-        "link": "https://www.winemag.it/abatantuono-consumi-vino-cellulari-milan/",
-        "pubDate": "2026-12-17T23:38:00+00:00",
-        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Calo-consumi-vino-Diego-Abatantuono-a-Winemag-telefonini-convivialita-multe.-Intervista-allattore-sul-rapporto-con-il-vino-e.-Il-Milan-invito-a-Jerry-Cardinale-2.jpg",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Nuovi vigneti 2027, scontro tra Regioni. Rinviata l’intesa sullo stop",
-        "description": "Salta l’intesa sui nuovi vigneti 2027. Il 17 dicembre la Conferenza Stato–Regioni ha rinviato l’esame dello schema di decreto sulla quota nazionale. Intanto, se…",
-        "link": "https://www.winemag.it/nuovi-vigneti-2027-rinvio-conferenza-stato-regioni/",
-        "pubDate": "2026-12-17T23:23:36+00:00",
+        "title": "Amarone della Valpolicella Docg 2021 Casa Giona, Salvaterra",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezione Migliori vini italiani 2026\nL'articolo Amarone della Valpolicella Docg 2021 Casa Giona, Salvaterra proviene da Winemag…",
+        "link": "https://www.winemag.it/amarone-della-valpolicella-docg-2021-casa-giona-salvaterra/",
+        "pubDate": "2026-12-18T17:09:37+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Masterchef Italia: i Top e i Flop della prima puntata (galeotta fu la pasta)",
-        "description": "I giudici sono convinti che il livello sia altissimo, ma noi nella prima prova della nuova Masterclass di Masterchef Italia abbiamo visto gente preparare uno sp…",
-        "link": "https://www.dissapore.com/notizie/masterchef-italia-i-top-e-i-flop-della-prima-puntata-galeotta-fu-la-pasta/",
-        "pubDate": "2026-12-17T23:05:40+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Sfida-culinaria-tra-isole-numerate.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Acqua fredda o bollente? Il metodo giusto per cuocere le verdure senza perdere nutrienti e sapore",
-        "description": "Scopri se cuocere verdure in acqua fredda o bollente: la guida pratica basata sulla struttura dell'ortaggio, con consigli per preservare colore e nutrienti.…",
-        "link": "https://www.gustoblog.it/2026/12/17/cuocere-verdure-acqua-fredda-bollente/",
-        "pubDate": "2026-12-17T22:22:56+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Prosecco, accordo UE–Australia al Consiglio: cosa cambia per etichette ed export",
-        "description": "La Commissione europea ha trasmesso al Consiglio oggi, 17 dicembre, le proposte per firmare e concludere l’accordo commerciale con l’Australia e l’intesa bilate…",
-        "link": "https://www.winemag.it/prosecco-accordo-ue-australia-etichette-export/",
-        "pubDate": "2026-12-17T20:47:31+00:00",
+        "title": "Valpolicella Doc Classico Biologico Iperico, Valentina Cubi",
+        "description": "Dalla Guida Winemag 2027 &#124; Selezione Migliori vini italiani 2026\nL'articolo Valpolicella Doc Classico Biologico Iperico, Valentina Cubi proviene da Winemag…",
+        "link": "https://www.winemag.it/valpolicella-doc-classico-biologico-iperico-valentina-cubi/",
+        "pubDate": "2026-12-18T17:09:35+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
       },
       {
-        "title": "Arrosti da festa che sembrano difficili ma si preparano oggi in casa: le tecniche per impressionare gli ospiti",
-        "description": "Scopri come preparare arrosti da festa facili in casa con tecniche di cottura lunga e glassature. Ricette testate e tempi reali per impressionare gli ospiti.…",
-        "link": "https://www.gustoblog.it/2026/12/17/arrosti-festa-facili-ricette/",
-        "pubDate": "2026-12-17T19:05:28+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
+        "title": "Chianti Classico Docg Riserva 2021 Biologico, Fattoria La Ripa",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Chianti Classico Docg Riserva 2021 Biologico, Fattoria La Ripa proviene da Winemag.it - D…",
+        "link": "https://www.winemag.it/chianti-classico-docg-riserva-2021-biologico-fattoria-la-ripa/",
+        "pubDate": "2026-12-18T17:09:34+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
       },
       {
-        "title": "Non chiamateli più vini delle feste: le bollicine italiane ora si bevono tutto l’anno e valgono 3,1 miliardi di euro",
-        "description": "Nel periodo natalizio salteranno 500 tappi di spumante italiano al secondo, ma le feste rappresentano solo un terzo delle vendite, ormai distribuite in tutte le…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/bilancio-bollicine-italiane-vendite-natale-2026/",
-        "pubDate": "2026-12-17T17:18:36+00:00",
+        "title": "Chianti Classico Docg Gran Selezione San Donato in Poggio 2020, Fattoria La Ripa",
+        "description": "PUNTEGGIO WINEMAG 96 / 100\nL'articolo Chianti Classico Docg Gran Selezione San Donato in Poggio 2020, Fattoria La Ripa proviene da Winemag.it - Davide Bortone: …",
+        "link": "https://www.winemag.it/chianti-classico-docg-gran-selezione-san-donato-in-poggio-2020-fattoria-la-ripa/",
+        "pubDate": "2026-12-18T17:09:33+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Amarone della Valpolicella Docg 2022 Villa Fura, Salvaterra",
+        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Amarone della Valpolicella Docg 2022 Villa Fura, Salvaterra proviene da Winemag.it - Davi…",
+        "link": "https://www.winemag.it/amarone-della-valpolicella-docg-2022-villa-fura-salvaterra/",
+        "pubDate": "2026-12-18T17:09:32+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Valpolicella Ripasso Superiore Doc 2022 Villa Fura, Salvaterra",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Valpolicella Ripasso Superiore Doc 2022 Villa Fura, Salvaterra proviene da Winemag.it - D…",
+        "link": "https://www.winemag.it/valpolicella-ripasso-superiore-doc-2022-villa-fura-salvaterra/",
+        "pubDate": "2026-12-18T17:09:31+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Valpolicella Ripasso Doc Superiore 2021 Antica Vigna Vigantini, Salvaterra",
+        "description": "PUNTEGGIO WINEMAG 93 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Valpolicella Ripasso Doc Superiore 2021 Antica Vigna Vigantini, Salvaterra proviene da Wi…",
+        "link": "https://www.winemag.it/valpolicella-ripasso-doc-superiore-2021-antica-vigna-vigantini-salvaterra/",
+        "pubDate": "2026-12-18T17:09:30+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Classese, Quaquarini",
+        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Classese, Quaquarini proviene da…",
+        "link": "https://www.winemag.it/oltrepo-pavese-docg-metodo-classico-pinot-nero-brut-2018-classese-quaquarini/",
+        "pubDate": "2026-12-18T17:09:29+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Chianti Classico Docg Biologico 2023, Fattoria La Ripa",
+        "description": "PUNTEGGIO WINEMAG 92 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Chianti Classico Docg Biologico 2023, Fattoria La Ripa proviene da Winemag.it - Davide Bo…",
+        "link": "https://www.winemag.it/chianti-classico-docg-biologico-2023-fattoria-la-ripa/",
+        "pubDate": "2026-12-18T17:09:28+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Chiara Pavan e Francesco Brutto lasciano Venissa. L’annuncio con dieci mesi di anticipo",
+        "description": "Dopo dieci anni di cucina ambientale nella Laguna di Venezia, i due chef annunciano l'addio a Venissa. Un'ultima stagione con un menu celebrativo e tre giorni d…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/chiara-pavan-francesco-brutto-addio-venissa-2027/",
+        "pubDate": "2026-12-18T16:46:03+00:00",
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
+      },
+      {
+        "title": "Patate dolci: 6 benefici per la salute, come cucinarle e portarle in tavola ogni giorno",
+        "description": "Scopri i benefici reali delle patate dolci: da beta-carotene e fibre a ricette pratiche per integrarle nella dieta quotidiana.…",
+        "link": "https://www.gustoblog.it/2026/12/18/patate-dolci-benefici-salute/",
+        "pubDate": "2026-12-18T16:38:31+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Vino dell’Etna, i costi agricoli salgono del 20%: come i produttori affrontano la sfida",
+        "description": "I costi di produzione del vino sull'Etna sono aumentati del 20%. Fabio Costantino di Terra Costantino racconta come i produttori affrontano questa sfida.…",
+        "link": "https://www.gustoblog.it/2026/12/18/costi-produzione-vino-etna-aumento/",
+        "pubDate": "2026-12-18T15:31:48+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Il libro di Paul Bocuse che insegna a cucinare come uno chef con 1.800 fotografie",
+        "description": "Dai tagli alle salse, dalla panificazione alla pasticceria, il manuale dell'Institut Paul Bocuse porta nelle cucine domestiche le tecniche dei professionisti…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/libro-cucina-paul-bocuse-manuale-tecniche-chef/",
+        "pubDate": "2026-12-18T15:04:37+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Alcamo stappa la Sicilia: il 19 e 20 dicembre torna il Wine Fest",
+        "description": "Il 19 e 20 dicembre torna l'Alcamo Wine Fest. Al Castello dei Conti di Modica ci sono tre masterclass, tra bianchi e rossi premiati con i Tre Bicchieri e un per…",
+        "link": "https://www.gamberorosso.it/notizie/vino/alcamo-wine-fest-2027-programma/",
+        "pubDate": "2026-12-18T14:50:12+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Casa Alfonso in Galizia, dove lo chef chiama i clienti per decidere insieme il menu: ecco perché il locale è sempre pieno",
+        "description": "Scopri come Casa Alfonso rivoluziona la ristorazione con un ristorante menu personalizzato: lo chef chiama i clienti per decidere insieme cosa mangiare.…",
+        "link": "https://www.gustoblog.it/2026/12/18/ristorante-menu-personalizzato-casa-alfonso/",
+        "pubDate": "2026-12-18T14:23:11+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
       }
     ]
   }
