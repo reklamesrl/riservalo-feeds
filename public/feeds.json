@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-19T16:37:00.561461+00:00",
+  "generated": "2026-12-19T20:55:49.251961+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Cene eleganti senza stress: ricette sofisticate da preparare in anticipo",
+        "description": "Scopri ricette per cene eleganti che si preparano in anticipo: brasati, terrine di pesce, gratin e vellutate. Eleganza senza stress in cucina.…",
+        "link": "https://www.gustoblog.it/2026/12/19/ricette-cena-elegante-anticipo/",
+        "pubDate": "2026-12-19T19:59:03+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "La dispensa perfetta per cene infrasettimanali: gli ingredienti essenziali secondo Bon Appétit",
+        "description": "Scopri gli ingredienti fondamentali per la dispensa che trasformano cene veloci in piatti appetitosi: oli, acidi, umami e condimenti testati per versatilità.…",
+        "link": "https://www.gustoblog.it/2026/12/19/ingredienti-dispensa-cene-infrasettimanali/",
+        "pubDate": "2026-12-19T18:53:12+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Stella Michelin a Rye Bunny: quando il bancone diventa fine dining",
+        "description": "Rye Bunny ha ricevuto una stella Michelin pur operando come counter service a Washington DC. Un riconoscimento raro che segnala come la qualità non dipende dal …",
+        "link": "https://www.gustoblog.it/2026/12/19/stella-michelin-counter-service-rye-bunny/",
+        "pubDate": "2026-12-19T17:44:08+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Primi piatti di Natale: ricette raffinate tra pasta, risotto e lasagna",
+        "description": "Scopri i migliori primi piatti di Natale: ricette eleganti e raffinate con risotto, pasta e lasagna, facili da preparare per il tuo menu festivo.…",
+        "link": "https://www.gustoblog.it/2026/12/19/primi-piatti-natale-ricette/",
+        "pubDate": "2026-12-19T16:54:00+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
       {
         "title": "Caffè da barista a casa: i segreti di Rohith Ram per una tazza perfetta ogni mattina",
         "description": "Scopri come preparare caffè a casa di qualità con i consigli di Rohith Ram: dalla scelta dei chicchi alla macinatura, fino alle tecniche di estrazione professio…",
@@ -142,42 +178,6 @@
         "description": "Al Mini Caseificio Costanzo di Lusciano cinque lavoratori indiani seguono una mandria di 800 bufale. Due hanno scelto di abitare accanto alla sala parto…",
         "link": "https://www.gamberorosso.it/notizie/rubriche/storie/lavoratori-indiani-allevamento-bufale-caseificio-costanzo/",
         "pubDate": "2026-12-19T08:40:37+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Castel Sallegg, 175 anni di storia e un vino per raccontarli",
-        "description": "Dalla cantina millenaria nascosta sotto il castello ai vigneti affacciati sul Lago di Caldaro, la famiglia dei conti von Kuenburg celebra un anniversario import…",
-        "link": "https://www.gamberorosso.it/notizie/vino/castel-sallegg-175-anni-vino-milian/",
-        "pubDate": "2026-12-19T08:01:10+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Italia conquista Amsterdam con 28 medaglie: il trionfo dei vini sfusi al mondiale",
-        "description": "L'Italia trionfa alla World Bulk Wine Exhibition di Amsterdam con 28 medaglie, confermando la qualità dei vini sfusi nel mercato internazionale.…",
-        "link": "https://www.gustoblog.it/2026/12/19/vini-sfusi-amsterdam-italia-medaglie/",
-        "pubDate": "2026-12-19T07:31:59+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Nei Campi Flegrei i contadini hanno salvato un pomodoro troppo delicato per l’agricoltura industriale",
-        "description": "Dalle coltivazioni di pochi contadini a quasi 60 ettari in otto anni. La rinascita del Pomodoro Cannellino Flegreo, che ora punta al riconoscimento della Dop…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pomodoro-cannellino-flegreo-cuma-campi-flegrei-recupero-dop/",
-        "pubDate": "2026-12-19T07:19:21+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Hanno ripreso il bar dei nonni e ne hanno fatto una delle trattorie più interessanti del Parmense",
-        "description": "Simone Carra e Carlotta Pioli hanno recuperato il locale di famiglia a Vianino, costruendo una cucina emiliana contemporanea legata ai piccoli produttori…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/antica-trattoria-carra-vianino-parma-simone-carlotta/",
-        "pubDate": "2026-12-19T06:44:54+00:00",
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
@@ -367,6 +367,42 @@
     ],
     "lifestyle": [
       {
+        "title": "Cene eleganti senza stress: ricette sofisticate da preparare in anticipo",
+        "description": "Scopri ricette per cene eleganti che si preparano in anticipo: brasati, terrine di pesce, gratin e vellutate. Eleganza senza stress in cucina.…",
+        "link": "https://www.gustoblog.it/2026/12/19/ricette-cena-elegante-anticipo/",
+        "pubDate": "2026-12-19T19:59:03+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "La dispensa perfetta per cene infrasettimanali: gli ingredienti essenziali secondo Bon Appétit",
+        "description": "Scopri gli ingredienti fondamentali per la dispensa che trasformano cene veloci in piatti appetitosi: oli, acidi, umami e condimenti testati per versatilità.…",
+        "link": "https://www.gustoblog.it/2026/12/19/ingredienti-dispensa-cene-infrasettimanali/",
+        "pubDate": "2026-12-19T18:53:12+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Stella Michelin a Rye Bunny: quando il bancone diventa fine dining",
+        "description": "Rye Bunny ha ricevuto una stella Michelin pur operando come counter service a Washington DC. Un riconoscimento raro che segnala come la qualità non dipende dal …",
+        "link": "https://www.gustoblog.it/2026/12/19/stella-michelin-counter-service-rye-bunny/",
+        "pubDate": "2026-12-19T17:44:08+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Primi piatti di Natale: ricette raffinate tra pasta, risotto e lasagna",
+        "description": "Scopri i migliori primi piatti di Natale: ricette eleganti e raffinate con risotto, pasta e lasagna, facili da preparare per il tuo menu festivo.…",
+        "link": "https://www.gustoblog.it/2026/12/19/primi-piatti-natale-ricette/",
+        "pubDate": "2026-12-19T16:54:00+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
         "title": "Caffè da barista a casa: i segreti di Rohith Ram per una tazza perfetta ogni mattina",
         "description": "Scopri come preparare caffè a casa di qualità con i consigli di Rohith Ram: dalla scelta dei chicchi alla macinatura, fino alle tecniche di estrazione professio…",
         "link": "https://www.gustoblog.it/2026/12/19/preparare-caffe-casa-segreti-barista/",
@@ -506,42 +542,6 @@
         "description": "L'Italia trionfa alla World Bulk Wine Exhibition di Amsterdam con 28 medaglie, confermando la qualità dei vini sfusi nel mercato internazionale.…",
         "link": "https://www.gustoblog.it/2026/12/19/vini-sfusi-amsterdam-italia-medaglie/",
         "pubDate": "2026-12-19T07:31:59+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Nei Campi Flegrei i contadini hanno salvato un pomodoro troppo delicato per l’agricoltura industriale",
-        "description": "Dalle coltivazioni di pochi contadini a quasi 60 ettari in otto anni. La rinascita del Pomodoro Cannellino Flegreo, che ora punta al riconoscimento della Dop…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pomodoro-cannellino-flegreo-cuma-campi-flegrei-recupero-dop/",
-        "pubDate": "2026-12-19T07:19:21+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Hanno ripreso il bar dei nonni e ne hanno fatto una delle trattorie più interessanti del Parmense",
-        "description": "Simone Carra e Carlotta Pioli hanno recuperato il locale di famiglia a Vianino, costruendo una cucina emiliana contemporanea legata ai piccoli produttori…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/antica-trattoria-carra-vianino-parma-simone-carlotta/",
-        "pubDate": "2026-12-19T06:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "In Sardegna si fa un torrone senza zucchero che ha almeno 400 anni di storia",
-        "description": "Dolcificato esclusivamente con miele, il torrone della tradizione sarda ha una storia documentata dal 1614 e trova nella Barbagia il suo principale centro produ…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/torrone-sardo-tonara-miele-senza-zucchero-aggiunto-storia/",
-        "pubDate": "2026-12-19T06:29:48+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Farina Wine, quattro generazioni di Valpolicella: dalla mezzadria all’Amarone che arriva in tavola",
-        "description": "La storia di Farina Wine in Valpolicella: dalle origini come mezzadri all'Amarone della Valpolicella DOCG prodotto oggi dalla quarta generazione.…",
-        "link": "https://www.gustoblog.it/2026/12/19/amarone-valpolicella-farina-wine-generazioni/",
-        "pubDate": "2026-12-19T06:25:57+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
