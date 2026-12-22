@@ -1,7 +1,124 @@
 {
-  "generated": "2026-12-22T00:06:44.250768+00:00",
+  "generated": "2026-12-22T13:35:36.261342+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "A Natale i vittoriani si divertivano a mangiare uvetta in fiamme. Persino la regina Vittoria",
+        "description": "Uvetta, brandy e una buona dose di incoscienza: storia del bizzarro passatempo natalizio che conquistò l'Inghilterra vittoriana, dalla letteratura alla corte re…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/snapdragon-gioco-natale-vittoriani-uvetta/",
+        "pubDate": "2026-12-22T13:01:24+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "C’è chi vuole imporre una quota di birra artigianale nei supermercati, e dovremmo pensarci anche noi",
+        "description": "In Australia i birrifici indipendenti chiedono una quota garantita sugli scaffali dei supermercati per contrastare lo strapotere delle multinazionali e il fenom…",
+        "link": "https://www.dissapore.com/notizie/ce-chi-vuole-imporre-una-quota-di-birra-artigianale-nei-supermercati-e-dovremmo-pensarci-anche-noi/",
+        "pubDate": "2026-12-22T12:53:12+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/birra-supermercato-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Food",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Vini contraffatti in Cina, condannati due imputati: Banfi parte civile nel processo",
+        "description": "Il Tribunale di Pistoia ha pronunciato in primo grado la sentenza sul caso dei vini con etichette imitative destinati al mercato cinese. Caso emerso nel 2019 da…",
+        "link": "https://www.winemag.it/vini-contraffatti-in-cina-condannati-due-imputati-banfi-parte-civile-nel-processo/",
+        "pubDate": "2026-12-22T10:38:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Il biscotto calabrese di Natale che un tempo si mangiava per digerire",
+        "description": "Si chiama stomatico ed è un biscotto tradizionale di Reggio Calabria, preparato con zucchero caramellato, cannella, chiodi di garofano e mandorle…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/stomatico-biscotto-reggino-natale-storia-ricetta/",
+        "pubDate": "2026-12-22T10:16:05+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La torta di semolino e cioccolato che i fiorentini amano e le 6 pasticcerie dove mangiarla",
+        "description": "Pasta frolla, crema di semolino e cioccolato fondente: sei indirizzi dove assaggiare uno dei dolci più rappresentativi della pasticceria fiorentina…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliore-torta-semolino-cioccolato-firenze-pasticcerie/",
+        "pubDate": "2026-12-22T10:12:26+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "In tempi di crisi, il miglior regalo di Natale è una box di pasta mista: ecco quali",
+        "description": "Un regalo di Natale apprezzabile, soprattutto in periodi di caro prezzi, è quello che ti riempie la dispensa di generi di consumo primari. \nL'articolo In tempi …",
+        "link": "https://www.dissapore.com/spesa/in-tempi-di-crisi-il-miglior-regalo-di-natale-e-una-box-di-pasta-mista-ecco-quali/",
+        "pubDate": "2026-12-22T09:40:27+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/PS_9219_2048x.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Food",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Georgia, nasce la 34ª denominazione vinicola: Guriis Chkhaveri",
+        "description": "La Georgia ha una nuova denominazione di origine. Si chiama Guriis Chkhaveri (გურიის ჩხავერი) e porta a 34 il numero dei vini georgiani a denominazione protetta…",
+        "link": "https://www.winemag.it/georgia-guriis-chkhaveri-nuova-denominazione-vino/",
+        "pubDate": "2026-12-22T09:08:44+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Il ristorante torinese dove si cena tutti alla stessa ora e lo chef resta dietro le quinte",
+        "description": "Con Akoya, Christian Mandura interpreta la formula giapponese dell'omakase attraverso una cucina italiana contemporanea, ruoli fluidi e il coinvolgimento dei co…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/akoya-torino-christian-mandura-omakase-ristorante/",
+        "pubDate": "2026-12-22T08:59:14+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Dopo un anno in viaggio, Chiara Pannozzo torna a Milano per cucinare in un’ex fabbrica",
+        "description": "Dal 12 gennaio la cuoca sarà alla guida della cucina di UFO, uno spazio milanese dove convivono gastronomia, musica, design ed editoria…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/chiara-pannozzo-ufo-milano-nuovo-ristorante/",
+        "pubDate": "2026-12-22T08:43:44+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La sfogliatella pugliese di Natale nella ricetta di una nonna di 74 anni",
+        "description": "Mandorle, mostarda d'uva, cioccolato e agrumi: Fonte Di Bitetto racconta la storia e svela la ricetta di famiglia delle sfogliatelle di Canosa di Puglia…",
+        "link": "https://www.gamberorosso.it/notizie/ricette/sfogliatella-canosina-ricetta-natale-puglia/",
+        "pubDate": "2026-12-22T07:26:35+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Bastoncini di pesce, cosa c’è veramente all’interno: solo il 50% è pesce",
+        "description": "I bastoncini di pesce, tra i surgelati più presenti nelle case italiane, sono tornati sotto la lente nel 2026 dopo test e approfondimenti europei su panatura, p…",
+        "link": "https://www.gustoblog.it/2026/12/22/bastoncini-di-pesce-cosa-ce-veramente-allinterno-solo-il-50-e-pesce/",
+        "pubDate": "2026-12-22T07:00:45+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "In Oltrepò c’è un Pinot Nero Metodo Classico prodotto in sole 3.000 bottiglie che costa meno di 30 euro",
+        "description": "L’OP Pinot Nero Metodo Classico Pas Dosé Casto 2021 di Bosco Longhino entra tra i 50 Vini Rari della guida Vini d’Italia 2027 del Gambero Rosso: una rara e gran…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/bosco-longhino-pas-dose-casto-2021/",
+        "pubDate": "2026-12-22T05:49:17+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Villa Quaranta, in Valpolicella apre VinAma SPA: 550 mq di benessere tra vino e relax",
+        "description": "Villa Quaranta Tommasi Wine Resort &#38; Thermal SPA amplia la propria offerta wellness con VinAma SPA, un nuovo spazio di circa 550 mq dedicato al benessere e …",
+        "link": "https://www.winemag.it/villa-quaranta-in-valpolicella-apre-vinama-spa-550-mq-di-benessere-tra-vino-e-relax/",
+        "pubDate": "2026-12-22T05:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
       {
         "title": "A Capodanno anche il tappo fa il botto: la golosa idea di Ernst Knam",
         "description": "Ernst Knam firma i tappi di Champagne al cioccolato con caramello effervescente, una golosa sorpresa per il brindisi di Capodanno 2027.\nL'articolo A Capodanno a…",
@@ -64,123 +181,6 @@
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
-      },
-      {
-        "title": "Piemonte Doc Rosato Spumante Extra Brut Perluna, Barbera dei Sei Castelli Cantina Sociale",
-        "description": "PUNTEGGIO WINEMAG 91 / 100 Medaglia Silver Guida Winemag 2027\nL'articolo Piemonte Doc Rosato Spumante Extra Brut Perluna, Barbera dei Sei Castelli Cantina Socia…",
-        "link": "https://www.winemag.it/piemonte-doc-rosato-spumante-extra-brut-perluna-barbera-dei-sei-castelli-cantina-sociale/",
-        "pubDate": "2026-12-21T20:17:26+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Cruasé, Quaquarini",
-        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Cruasé, Quaquarini proviene da W…",
-        "link": "https://www.winemag.it/oltrepo-pavese-docg-metodo-classico-pinot-nero-brut-2018-cruase-quaquarini/",
-        "pubDate": "2026-12-21T20:17:25+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Spumante Brut Rosé Metodo Classico Millesimato 2022 Gioì Extreme, San Salvatore 1988",
-        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Spumante Brut Rosé Metodo Classico Millesimato 2022 Gioì Extreme, San Salvatore 1988 prov…",
-        "link": "https://www.winemag.it/spumante-brut-rose-metodo-classico-millesimato-2022-gioi-extreme-san-salvatore-1988/",
-        "pubDate": "2026-12-21T20:17:24+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Secondi di pesce in mezz’ora: cinque ricette veloci per ogni dispensa e budget",
-        "description": "Scopri cinque secondi di pesce veloci pronti in mezz'ora: orata, pesce spada, tonno e altre ricette facili con ingredienti di dispensa.…",
-        "link": "https://www.gustoblog.it/2026/12/21/secondi-pesce-veloci-ricette/",
-        "pubDate": "2026-12-21T18:52:08+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Benefit Gloostick Brow Gel, per una tenuta estrema delle sopracciglia fino a 24 ore",
-        "description": "Si chiama Gloostick Brow Gel ed è la nuova proposta di Benefit per sollevare, modellare e fissare anche le sopracciglia più difficili. Insieme alla matita Preci…",
-        "link": "https://www.stylosophy.it/articolo/benefit-gloostick-brow-gel-per-una-tenuta-estrema-delle-sopracciglia-fino-a-24-ore/254766/",
-        "pubDate": "2026-12-21T16:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Una fattoria abbandonata di 50 ettari è diventata un luogo dove si mangia e si fa arte",
-        "description": "Sulle colline lucchesi Cecilia Bertoni ha recuperato un'antica fattoria, dando vita a una tenuta con ristorante, orto biologico, cantina e spazi dedicati all'ar…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/cucina-dello-scompiglio-vorno-lucca-ristorante-orto-arte/",
-        "pubDate": "2026-12-21T15:24:34+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Oakley e Palace Skateboards insieme per una capsule collection dedicata alle festività 2026",
-        "description": "Oakley e Palace Skateboards insieme per una capsule collection dedicata alle festività 2026.…",
-        "link": "https://www.stylosophy.it/articolo/oakley-e-palace-skateboards-insieme-per-una-capsule-collection-dedicata-alle-festivita-2026/254762/",
-        "pubDate": "2026-12-21T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Quest’anno il pranzo di Natale costerà di più: 85 euro a testa per mangiare al ristorante",
-        "description": "Saranno 5,7 milioni le presenze totali per una spesa complessiva intorno ai 484 milioni di euro. Lo scontrino medio sale di 3 euro rispetto allo scorso anno e a…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/pranzo-natale-menu-ristorante-fipe/",
-        "pubDate": "2026-12-21T13:42:19+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Da Grana e Parmigiano a Montepulciano e Aglianico: il piano Usa per usurpare le Dop italiane sui mercati esteri",
-        "description": "Il Congresso americano ha approvato il nuovo Farm Bill. A rischio la tutela internazionale delle denominazioni d'origine, non soltanto nel settore caseario. Nel…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/farm-bill-stati-uniti-rischio-dop-italiane-parmigiano-grana/",
-        "pubDate": "2026-12-21T11:43:14+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Nel borgo di Soave c’è una trattoria di giovani dove si mangia bene e si può dormire",
-        "description": "Il racconto dell'arrivo in paese, della cena e della possibilità di dormire nello stesso edificio restituisce bene il valore dell'esperienza…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/anima-trattoria-provincia-soave-locanda-damaranto/",
-        "pubDate": "2026-12-21T11:35:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il pane sardo con i ciccioli nato quando l’olio d’oliva era un lusso",
-        "description": "Dal Sulcis alla Gallura, il pane con i ciccioli cambia nome, forma e persino sapore. La sua storia racconta un'isola in cui per cucinare si usava soprattutto lo…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pane-sardo-ciccioli-pani-cun-gerda-tradizione/",
-        "pubDate": "2026-12-21T11:32:43+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il regalo di Natale che ci meritiamo è il dissing tra Bassetti e Burioni sul cappuccino",
-        "description": "Uno scontrino da 16 euro in un caffè storico di Firenze, una domanda sul caro prezzi di Matteo Bassetti e un commento al vetriolo di Roberto Burioni: ecco gli i…",
-        "link": "https://www.dissapore.com/notizie/il-regalo-di-natale-che-ci-meritiamo-e-il-dissing-tra-bassetti-e-burioni-sul-cappuccino/",
-        "pubDate": "2026-12-21T11:23:59+00:00",
-        "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=200&q=70",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "L’oliva ascolana potrebbe aiutare il Salento a rinascere dopo la Xylella",
-        "description": "Dopo dieci anni di sperimentazione, l'Ascolana Tenera ha mostrato di resistere alla Xylella. Già nella primavera del 2027 potrebbe essere autorizzata negli oliv…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/oliva-ascolana-tenera-resistenza-xylella-salento/",
-        "pubDate": "2026-12-21T11:22:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
       }
     ],
     "moda": [
@@ -367,6 +367,123 @@
     ],
     "lifestyle": [
       {
+        "title": "A Natale i vittoriani si divertivano a mangiare uvetta in fiamme. Persino la regina Vittoria",
+        "description": "Uvetta, brandy e una buona dose di incoscienza: storia del bizzarro passatempo natalizio che conquistò l'Inghilterra vittoriana, dalla letteratura alla corte re…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/snapdragon-gioco-natale-vittoriani-uvetta/",
+        "pubDate": "2026-12-22T13:01:24+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "C’è chi vuole imporre una quota di birra artigianale nei supermercati, e dovremmo pensarci anche noi",
+        "description": "In Australia i birrifici indipendenti chiedono una quota garantita sugli scaffali dei supermercati per contrastare lo strapotere delle multinazionali e il fenom…",
+        "link": "https://www.dissapore.com/notizie/ce-chi-vuole-imporre-una-quota-di-birra-artigianale-nei-supermercati-e-dovremmo-pensarci-anche-noi/",
+        "pubDate": "2026-12-22T12:53:12+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/birra-supermercato-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Vini contraffatti in Cina, condannati due imputati: Banfi parte civile nel processo",
+        "description": "Il Tribunale di Pistoia ha pronunciato in primo grado la sentenza sul caso dei vini con etichette imitative destinati al mercato cinese. Caso emerso nel 2019 da…",
+        "link": "https://www.winemag.it/vini-contraffatti-in-cina-condannati-due-imputati-banfi-parte-civile-nel-processo/",
+        "pubDate": "2026-12-22T10:38:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Il biscotto calabrese di Natale che un tempo si mangiava per digerire",
+        "description": "Si chiama stomatico ed è un biscotto tradizionale di Reggio Calabria, preparato con zucchero caramellato, cannella, chiodi di garofano e mandorle…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/stomatico-biscotto-reggino-natale-storia-ricetta/",
+        "pubDate": "2026-12-22T10:16:05+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La torta di semolino e cioccolato che i fiorentini amano e le 6 pasticcerie dove mangiarla",
+        "description": "Pasta frolla, crema di semolino e cioccolato fondente: sei indirizzi dove assaggiare uno dei dolci più rappresentativi della pasticceria fiorentina…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliore-torta-semolino-cioccolato-firenze-pasticcerie/",
+        "pubDate": "2026-12-22T10:12:26+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "In tempi di crisi, il miglior regalo di Natale è una box di pasta mista: ecco quali",
+        "description": "Un regalo di Natale apprezzabile, soprattutto in periodi di caro prezzi, è quello che ti riempie la dispensa di generi di consumo primari. \nL'articolo In tempi …",
+        "link": "https://www.dissapore.com/spesa/in-tempi-di-crisi-il-miglior-regalo-di-natale-e-una-box-di-pasta-mista-ecco-quali/",
+        "pubDate": "2026-12-22T09:40:27+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/PS_9219_2048x.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Georgia, nasce la 34ª denominazione vinicola: Guriis Chkhaveri",
+        "description": "La Georgia ha una nuova denominazione di origine. Si chiama Guriis Chkhaveri (გურიის ჩხავერი) e porta a 34 il numero dei vini georgiani a denominazione protetta…",
+        "link": "https://www.winemag.it/georgia-guriis-chkhaveri-nuova-denominazione-vino/",
+        "pubDate": "2026-12-22T09:08:44+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Il ristorante torinese dove si cena tutti alla stessa ora e lo chef resta dietro le quinte",
+        "description": "Con Akoya, Christian Mandura interpreta la formula giapponese dell'omakase attraverso una cucina italiana contemporanea, ruoli fluidi e il coinvolgimento dei co…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/akoya-torino-christian-mandura-omakase-ristorante/",
+        "pubDate": "2026-12-22T08:59:14+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Dopo un anno in viaggio, Chiara Pannozzo torna a Milano per cucinare in un’ex fabbrica",
+        "description": "Dal 12 gennaio la cuoca sarà alla guida della cucina di UFO, uno spazio milanese dove convivono gastronomia, musica, design ed editoria…",
+        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/chiara-pannozzo-ufo-milano-nuovo-ristorante/",
+        "pubDate": "2026-12-22T08:43:44+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "La sfogliatella pugliese di Natale nella ricetta di una nonna di 74 anni",
+        "description": "Mandorle, mostarda d'uva, cioccolato e agrumi: Fonte Di Bitetto racconta la storia e svela la ricetta di famiglia delle sfogliatelle di Canosa di Puglia…",
+        "link": "https://www.gamberorosso.it/notizie/ricette/sfogliatella-canosina-ricetta-natale-puglia/",
+        "pubDate": "2026-12-22T07:26:35+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Bastoncini di pesce, cosa c’è veramente all’interno: solo il 50% è pesce",
+        "description": "I bastoncini di pesce, tra i surgelati più presenti nelle case italiane, sono tornati sotto la lente nel 2026 dopo test e approfondimenti europei su panatura, p…",
+        "link": "https://www.gustoblog.it/2026/12/22/bastoncini-di-pesce-cosa-ce-veramente-allinterno-solo-il-50-e-pesce/",
+        "pubDate": "2026-12-22T07:00:45+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "In Oltrepò c’è un Pinot Nero Metodo Classico prodotto in sole 3.000 bottiglie che costa meno di 30 euro",
+        "description": "L’OP Pinot Nero Metodo Classico Pas Dosé Casto 2021 di Bosco Longhino entra tra i 50 Vini Rari della guida Vini d’Italia 2027 del Gambero Rosso: una rara e gran…",
+        "link": "https://www.gamberorosso.it/notizie/vino/degustazioni/bosco-longhino-pas-dose-casto-2021/",
+        "pubDate": "2026-12-22T05:49:17+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Villa Quaranta, in Valpolicella apre VinAma SPA: 550 mq di benessere tra vino e relax",
+        "description": "Villa Quaranta Tommasi Wine Resort &#38; Thermal SPA amplia la propria offerta wellness con VinAma SPA, un nuovo spazio di circa 550 mq dedicato al benessere e …",
+        "link": "https://www.winemag.it/villa-quaranta-in-valpolicella-apre-vinama-spa-550-mq-di-benessere-tra-vino-e-relax/",
+        "pubDate": "2026-12-22T05:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
         "title": "A Capodanno anche il tappo fa il botto: la golosa idea di Ernst Knam",
         "description": "Ernst Knam firma i tappi di Champagne al cioccolato con caramello effervescente, una golosa sorpresa per il brindisi di Capodanno 2027.\nL'articolo A Capodanno a…",
         "link": "https://www.winemag.it/tappi-champagne-cioccolato-ernst-knam-capodanno/",
@@ -428,123 +545,6 @@
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
-      },
-      {
-        "title": "Piemonte Doc Rosato Spumante Extra Brut Perluna, Barbera dei Sei Castelli Cantina Sociale",
-        "description": "PUNTEGGIO WINEMAG 91 / 100 Medaglia Silver Guida Winemag 2027\nL'articolo Piemonte Doc Rosato Spumante Extra Brut Perluna, Barbera dei Sei Castelli Cantina Socia…",
-        "link": "https://www.winemag.it/piemonte-doc-rosato-spumante-extra-brut-perluna-barbera-dei-sei-castelli-cantina-sociale/",
-        "pubDate": "2026-12-21T20:17:26+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Cruasé, Quaquarini",
-        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Oltrepò pavese Docg Metodo classico Pinot Nero Brut 2018 Cruasé, Quaquarini proviene da W…",
-        "link": "https://www.winemag.it/oltrepo-pavese-docg-metodo-classico-pinot-nero-brut-2018-cruase-quaquarini/",
-        "pubDate": "2026-12-21T20:17:25+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Spumante Brut Rosé Metodo Classico Millesimato 2022 Gioì Extreme, San Salvatore 1988",
-        "description": "PUNTEGGIO WINEMAG 94 / 100 Medaglia Gold Guida Winemag 2027\nL'articolo Spumante Brut Rosé Metodo Classico Millesimato 2022 Gioì Extreme, San Salvatore 1988 prov…",
-        "link": "https://www.winemag.it/spumante-brut-rose-metodo-classico-millesimato-2022-gioi-extreme-san-salvatore-1988/",
-        "pubDate": "2026-12-21T20:17:24+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Secondi di pesce in mezz’ora: cinque ricette veloci per ogni dispensa e budget",
-        "description": "Scopri cinque secondi di pesce veloci pronti in mezz'ora: orata, pesce spada, tonno e altre ricette facili con ingredienti di dispensa.…",
-        "link": "https://www.gustoblog.it/2026/12/21/secondi-pesce-veloci-ricette/",
-        "pubDate": "2026-12-21T18:52:08+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Una fattoria abbandonata di 50 ettari è diventata un luogo dove si mangia e si fa arte",
-        "description": "Sulle colline lucchesi Cecilia Bertoni ha recuperato un'antica fattoria, dando vita a una tenuta con ristorante, orto biologico, cantina e spazi dedicati all'ar…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/cucina-dello-scompiglio-vorno-lucca-ristorante-orto-arte/",
-        "pubDate": "2026-12-21T15:24:34+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Quest’anno il pranzo di Natale costerà di più: 85 euro a testa per mangiare al ristorante",
-        "description": "Saranno 5,7 milioni le presenze totali per una spesa complessiva intorno ai 484 milioni di euro. Lo scontrino medio sale di 3 euro rispetto allo scorso anno e a…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/pranzo-natale-menu-ristorante-fipe/",
-        "pubDate": "2026-12-21T13:42:19+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Da Grana e Parmigiano a Montepulciano e Aglianico: il piano Usa per usurpare le Dop italiane sui mercati esteri",
-        "description": "Il Congresso americano ha approvato il nuovo Farm Bill. A rischio la tutela internazionale delle denominazioni d'origine, non soltanto nel settore caseario. Nel…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/farm-bill-stati-uniti-rischio-dop-italiane-parmigiano-grana/",
-        "pubDate": "2026-12-21T11:43:14+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Nel borgo di Soave c’è una trattoria di giovani dove si mangia bene e si può dormire",
-        "description": "Il racconto dell'arrivo in paese, della cena e della possibilità di dormire nello stesso edificio restituisce bene il valore dell'esperienza…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/anima-trattoria-provincia-soave-locanda-damaranto/",
-        "pubDate": "2026-12-21T11:35:06+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il pane sardo con i ciccioli nato quando l’olio d’oliva era un lusso",
-        "description": "Dal Sulcis alla Gallura, il pane con i ciccioli cambia nome, forma e persino sapore. La sua storia racconta un'isola in cui per cucinare si usava soprattutto lo…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/pane-sardo-ciccioli-pani-cun-gerda-tradizione/",
-        "pubDate": "2026-12-21T11:32:43+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il regalo di Natale che ci meritiamo è il dissing tra Bassetti e Burioni sul cappuccino",
-        "description": "Uno scontrino da 16 euro in un caffè storico di Firenze, una domanda sul caro prezzi di Matteo Bassetti e un commento al vetriolo di Roberto Burioni: ecco gli i…",
-        "link": "https://www.dissapore.com/notizie/il-regalo-di-natale-che-ci-meritiamo-e-il-dissing-tra-bassetti-e-burioni-sul-cappuccino/",
-        "pubDate": "2026-12-21T11:23:59+00:00",
-        "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=200&q=70",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "L’oliva ascolana potrebbe aiutare il Salento a rinascere dopo la Xylella",
-        "description": "Dopo dieci anni di sperimentazione, l'Ascolana Tenera ha mostrato di resistere alla Xylella. Già nella primavera del 2027 potrebbe essere autorizzata negli oliv…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/oliva-ascolana-tenera-resistenza-xylella-salento/",
-        "pubDate": "2026-12-21T11:22:27+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "“Il vino di Palermo è il Monreale”. Il Consorzio ora propone ai ristoranti una wine list tutta dedicata alla Doc",
-        "description": "La presidente Costanza Chirivino racconta come il syrah conviva con catarratto e perricone \"Gli uni sono i vitigni storici, l'altro è quello di vocazione\". La s…",
-        "link": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/monreale-doc-palermo-carta-vini/",
-        "pubDate": "2026-12-21T10:51:33+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Nel 2027 mangeremo molto mais americano",
-        "description": "Le previsioni per il 2027 mostrano un'Europa che produce sempre meno mais, e sempre più dipendente dalle importazioni, soprattutto per i mangimi.\nL'articolo Nel…",
-        "link": "https://www.dissapore.com/notizie/nel-2027-mangeremo-molto-mais-americano/",
-        "pubDate": "2026-12-21T10:38:42+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/bovini-al-pascolo.jpg?width=300&height=150&quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
       }
     ]
   }
