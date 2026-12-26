@@ -1,7 +1,133 @@
 {
-  "generated": "2026-12-26T12:32:33.040473+00:00",
+  "generated": "2026-12-26T21:27:22.239118+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "È morto Antonello Pilloni, l’uomo che ha rivoluzionato la cooperazione del vino in Sardegna",
+        "description": "Per quasi mezzo secolo alla guida della Cantina di Santadi, ha cambiato la storia del Carignano del Sulcis, dell'enologia sarda e del modello cooperativo…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/e-morto-antonello-pilloni/",
+        "pubDate": "2026-12-26T19:52:56+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Canederli: il comfort food che scalda l’anima",
+        "description": "Scopri come preparare pollo e canederli ricetta con brodo vellutato e impasto soffice. Guida completa con tecnica e varianti per cene invernali.…",
+        "link": "https://www.gustoblog.it/2026/12/26/pollo-canederli-ricetta/",
+        "pubDate": "2026-12-26T18:43:52+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Focaccia fatta in casa: le varianti facili che arrivano in tavola in tre ore",
+        "description": "Prepara focaccia fatta in casa in tre ore con ricetta base e varianti di topping. Impasto morbido, tecniche semplici e risultati professionali.…",
+        "link": "https://www.gustoblog.it/2026/12/26/focaccia-fatta-in-casa-varianti/",
+        "pubDate": "2026-12-26T18:23:11+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Oltrepò Pavese in lutto: è morto Pierangelo Boatti, anima di Monsupello",
+        "description": "Ha scritto una delle pagine più importanti della storia del metodo classico italiano. Il ricordo di un produttore fuori dagli schemi…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/e-morto-pierangelo-boatti/",
+        "pubDate": "2026-12-26T18:14:47+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Passatelli in brodo: lo schiacciapatate è il segreto per farli perfetti a casa",
+        "description": "Scopri come preparare i passatelli in brodo ricetta con la tecnica dello schiacciapatate. Ingredienti, proporzioni e metodo tradizionale dell'Emilia-Romagna.…",
+        "link": "https://www.gustoblog.it/2026/12/26/passatelli-brodo-ricetta-schiacciapatate/",
+        "pubDate": "2026-12-26T18:01:03+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Tom yum con gamberi: la zuppa thai che arriva in tavola in 20 minuti",
+        "description": "Ricetta autentica di tom yum con gamberi: scopri come preparare la zuppa thai in 20 minuti con ingredienti reperibili e il perfetto equilibrio di sapori.…",
+        "link": "https://www.gustoblog.it/2026/12/26/tom-yum-gamberi-ricetta/",
+        "pubDate": "2026-12-26T17:42:57+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Il tiramisu di Iginio Massari: come ricreare il capolavoro del maestro pasticcere nella tua cucina",
+        "description": "La ricetta tiramisu di Iginio Massari svela i segreti del maestro pasticcere: temperature, proporzioni e tecnica per ricreare il classico italiano a casa con ri…",
+        "link": "https://www.gustoblog.it/2026/12/26/ricetta-tiramisu-iginio-massari/",
+        "pubDate": "2026-12-26T17:21:53+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Cenone di Capodanno vegetariano: piatti eleganti e sazianti senza carne né pesce",
+        "description": "Scopri come preparare un menu vegetariano di Capodanno elegante e sostanzioso per il 31 dicembre 2026, con antipasti, primi e dolci senza carne né pesce.…",
+        "link": "https://www.gustoblog.it/2026/12/26/menu-vegetariano-capodanno-ricette/",
+        "pubDate": "2026-12-26T16:43:09+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Brodo di ossa Freja: proteine e collagene naturale a tavola ogni giorno",
+        "description": "Il brodo di ossa è un ingrediente funzionale ricco di proteine e collagene naturale. Scopri come usarlo ogni giorno in cucina con Freja Bone Broth.…",
+        "link": "https://www.gustoblog.it/2026/12/26/brodo-ossa-freja-proteine-collagene/",
+        "pubDate": "2026-12-26T16:12:56+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Morto improvvisamente Pierangelo Boatti, anima di Monsupello",
+        "description": "Lutto nel mondo del vino italiano e in particolare in Oltrepò Pavese per la scomparsa improvvisa di Pierangelo Boatti, una delle anime di Monsupello, storica ca…",
+        "link": "https://www.winemag.it/morto-pierangelo-boatti-monsupello-oltrepo-pavese/",
+        "pubDate": "2026-12-26T15:43:30+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Scomparsa-improvvisa-di-Pierangelo-Boatti-erede-di-Carlo-e-alla-guida-della-storica-cantina-Monsupello-simbolo-del-Metodo-classico-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Il make up di Capodanno 2027 punta tutto sulla luce: 3 prodotti per brillare davvero",
+        "description": "Dalla base effetto glow agli occhi metallizzati, fino alle labbra effetto specchio: le tendenze beauty per realizzare un trucco elegante, luminoso e perfetto pe…",
+        "link": "https://www.stylosophy.it/articolo/il-make-up-di-capodanno-2027-punta-tutto-sulla-luce-3-prodotti-per-brillare-davvero/254804/",
+        "pubDate": "2026-12-26T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Non solo frittata e tegamino: le alternative gustose per cuocere le uova in meno di 10 minuti",
+        "description": "Le uova si possono preparare in pochi minuti anche strapazzate, in camicia o al microonde, scegliendo tecniche semplici e ingredienti già disponibili in cucina …",
+        "link": "https://www.gustoblog.it/2026/12/26/non-solo-frittata-e-tegamino-le-alternative-gustose-per-cuocere-le-uova-in-meno-di-10-minuti/",
+        "pubDate": "2026-12-26T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Cosa sono le angulas, i pesci della polemica di Marcos Llorente",
+        "description": "Il calciatore dell'Atlético Madrid le ha servite alla Vigilia e sui social è arrivata qualche critica. Sono anguille giovanissime, costano oltre 1.300 euro al c…",
+        "link": "https://www.dissapore.com/notizie/cosa-sono-le-angulas-i-pesci-della-polemica-di-marcos-llorente/",
+        "pubDate": "2026-12-26T14:11:00+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/angulas-scatoletta-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Food",
+        "source": "Dissapore"
+      },
+      {
+        "title": "Diletta Leotta, a Natale in rosso con il mini dress super sexy FOTO",
+        "description": "Per Natale 2026, Diletta Leotta ha scelto di seguire la tradizione prediligendo il rosso come colore protagonista del suo abito. Ecco qui di seguito tutti i det…",
+        "link": "https://www.stylosophy.it/articolo/diletta-leotta-a-natale-in-rosso-con-il-mini-dress-super-sexy-foto/254801/",
+        "pubDate": "2026-12-26T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Perché dovremmo smettere di mangiare il capitone, anche se di allevamento",
         "description": "Anguilla e capitone sono lo stesso animale, protagonista di un ciclo riproduttivo tanto straordinario quanto misterioso, che ha origine e fine nel Mar dei Sarga…",
@@ -30,42 +156,6 @@
         "source": "Gustoblog"
       },
       {
-        "title": "Incubo farfalline nella pasta: come eliminarle definitivamente senza buttare via nulla",
-        "description": "Quando compaiono farfalline nella dispensa occorre controllare tutte le confezioni di alimenti secchi e scartare quelle che mostrano segni visibili di infestazi…",
-        "link": "https://www.gustoblog.it/2026/12/26/incubo-farfalline-nella-pasta-come-eliminarle-definitivamente-senza-buttare-via-nulla/",
-        "pubDate": "2026-12-26T07:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Crema Chantilly e creme per dolci: le ricette classiche che trasformano ogni dolce in creazione scenografica",
-        "description": "Scopri le creme per dolci ricette fondamentali della pasticceria: Chantilly, crema pasticcera e varianti. Tecniche, proporzioni e conservazione.…",
-        "link": "https://www.gustoblog.it/2026/12/25/creme-dolci-ricette-classiche/",
-        "pubDate": "2026-12-25T18:56:17+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "I cibi che gli editor non smettono di comprare: i migliori acquisti alimentari del 2026",
-        "description": "Scopri i migliori prodotti alimentari 2026 scelti da redattori e food writer: curry liofilizzati, gelati gourmet e ingredienti che tornano nel carrello ogni set…",
-        "link": "https://www.gustoblog.it/2026/12/25/migliori-prodotti-alimentari-2026/",
-        "pubDate": "2026-12-25T18:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Ordine in cucina a fine anno: cosa buttare e cosa donare per non sprecare",
-        "description": "Guida pratica per fare ordine negli armadi e frigorifero a fine anno: criteri di scadenza, cosa donare al banco alimentare e come ridurre lo spreco alimentare.…",
-        "link": "https://www.gustoblog.it/2026/12/25/ordine-cucina-fine-anno-buttare-donare/",
-        "pubDate": "2026-12-25T15:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
         "title": "Camera da letto: i colori da evitare per dormire meglio e valorizzarne lo stile",
         "description": "Scopri quali colori possono trasformare la camera da letto in un ambiente rilassante o, al contrario, disturbare il sonno e rovinare lo stile di questa stanza.…",
         "link": "https://www.stylosophy.it/articolo/camera-da-letto-i-colori-da-evitare-per-dormire-meglio-e-valorizzarne-lo-stile/247901/",
@@ -84,42 +174,6 @@
         "source": "Grazia"
       },
       {
-        "title": "Chi produce il panettone Le Grazie di Esselunga che sta facendo impazzire tutti per il suo gusto unico",
-        "description": "Il panettone basso della linea classica Le Grazie di Esselunga viene prodotto da Maina nello stabilimento di Fossano, in provincia di Cuneo in Piemonte secondo …",
-        "link": "https://www.gustoblog.it/2026/12/25/chi-produce-il-panettone-le-grazie-di-esselunga-che-sta-facendo-impazzire-tutti-per-il-suo-gusto-unico/",
-        "pubDate": "2026-12-25T15:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Pot roast e zuppe: i piatti che riscaldano la tavola in ogni stagione, da preparare oggi per domani",
-        "description": "Scopri come preparare ricette pot roast e zuppe che migliorano con il riposo. Tecniche di cottura lenta, consigli per la cena con ospiti e preparazione anticipa…",
-        "link": "https://www.gustoblog.it/2026/12/25/ricette-pot-roast-zuppe-riscaldano/",
-        "pubDate": "2026-12-25T14:40:04+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Dolci natalizi senza compromessi: 10 cheesecake decadenti e 29 ricette con pasta sfoglia per portare la festa in tavola",
-        "description": "Scopri dolci natalizi ricette facili e scenografiche: 10 cheesecake decadenti con sapori invernali e 29 ricette con pasta sfoglia dolce e salata per il tuo Nata…",
-        "link": "https://www.gustoblog.it/2026/12/25/dolci-natalizi-ricette-cheesecake-pasta-sfoglia/",
-        "pubDate": "2026-12-25T14:26:27+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Natale in pizzeria: impasti veloci e topping a sorpresa per trasformare la cucina in un forno",
-        "description": "Scopri come preparare pizza fatta in casa a Natale con impasti pronti in 1-2 ore, topping natalizi e ricette per 4-6 persone. Un'alternativa conviviale alla tav…",
-        "link": "https://www.gustoblog.it/2026/12/25/pizza-fatta-casa-natale-impasti-veloci/",
-        "pubDate": "2026-12-25T14:13:05+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
         "title": "Kylie Jenner, a Natale in rosso couture: il look firmato Celia Kritharioti",
         "description": "Kylie Jenner, per questo Natale, sceglie il rosso con un look firmato Celia Kritharioti.…",
         "link": "https://www.stylosophy.it/articolo/kylie-jenner-a-natale-in-rosso-couture-il-look-firmato-celia-kritharioti/254798/",
@@ -127,63 +181,27 @@
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
-      },
+      }
+    ],
+    "moda": [
       {
-        "title": "In Italia abbiamo un problema con i prezzi della frutta secca",
-        "description": "I dati CIA segnalano un calo nel prezzo di vendita della frutta secca e un aumento dei costi di produzione che sta mettendo in difficoltà la filiera.\nL'articolo…",
-        "link": "https://www.dissapore.com/notizie/in-italia-abbiamo-un-problema-con-i-prezzi-della-frutta-secca/",
-        "pubDate": "2026-12-25T11:15:06+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/nocciole-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Morettino presenta «Aziza»: il caffè diventa un’opera d’arte e un messaggio di pace",
-        "description": "La torrefazione palermitana Morettino presenta «Aziza», un progetto che unisce ceramica artigianale e caffè d’autore per raccontare l’incontro tra culture diver…",
-        "link": "https://www.winemag.it/morettino-presenta-aziza-il-caffe-diventa-unopera-darte-e-un-messaggio-di-pace/",
-        "pubDate": "2026-12-25T05:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Masterchef 16: i Top e i Flop della puntata a tema AEIOUY",
-        "description": "Tra una prova col pesce e una con la carne, i nuovi concorrenti di Masterchef 16 ci tengono a far vedere che anche loro in fondo sono persone normale e bruciano…",
-        "link": "https://www.dissapore.com/tv/masterchef-16-i-top-e-i-flop-della-puntata-a-tema-aeiouy/",
-        "pubDate": "2026-12-24T22:57:12+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-alle-12.44.46.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "A Natale non rompete le scatole: le confezioni del panettone da tenere per il 2027",
-        "description": "La destagionalizzazione del panettone passa anche dal suo packaging: ecco gli artigiani che, banditi i cliché natalizi, innovando anche sul fronte delle confezi…",
-        "link": "https://www.dissapore.com/spesa/a-natale-non-rompete-le-scatole-le-confezioni-del-panettone-da-tenere-per-il-2027/",
-        "pubDate": "2026-12-24T16:39:45+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/bedussi-panettone-2026-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Food",
-        "source": "Dissapore"
-      },
-      {
-        "title": "La skincare a Natale è Gourmand: trattamenti per la pelle, dolci come un abbraccio",
-        "description": "A Natale la skincare gourmand conquista per i suoi profumi dolci e rassicuranti, perfetti per rendere la routine più piacevole e rassicurante. Creme e trattamen…",
-        "link": "https://www.stylosophy.it/articolo/skincare-natale-gourmand-trattamenti-per-la-pelle-dolci/244750/",
-        "pubDate": "2026-12-24T15:00:00+00:00",
+        "title": "Il make up di Capodanno 2027 punta tutto sulla luce: 3 prodotti per brillare davvero",
+        "description": "Dalla base effetto glow agli occhi metallizzati, fino alle labbra effetto specchio: le tendenze beauty per realizzare un trucco elegante, luminoso e perfetto pe…",
+        "link": "https://www.stylosophy.it/articolo/il-make-up-di-capodanno-2027-punta-tutto-sulla-luce-3-prodotti-per-brillare-davvero/254804/",
+        "pubDate": "2026-12-26T15:00:00+00:00",
         "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
         "cat": "Moda",
         "source": "Stylosophy"
       },
       {
-        "title": "Champagne! Rendez-vous: il Parc de Champagne diventa un palcoscenico a cielo aperto",
-        "description": "Il Parc de Champagne di Reims si prepara a ospitare la prima edizione di Champagne! Rendez-vous, in programma sabato 5 giugno. Per un giorno, il parco diventerà…",
-        "link": "https://www.winemag.it/champagne-rendez-vous-il-parc-de-champagne-diventa-un-palcoscenico-a-cielo-aperto/",
-        "pubDate": "2026-12-24T14:53:09+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      }
-    ],
-    "moda": [
+        "title": "Diletta Leotta, a Natale in rosso con il mini dress super sexy FOTO",
+        "description": "Per Natale 2026, Diletta Leotta ha scelto di seguire la tradizione prediligendo il rosso come colore protagonista del suo abito. Ecco qui di seguito tutti i det…",
+        "link": "https://www.stylosophy.it/articolo/diletta-leotta-a-natale-in-rosso-con-il-mini-dress-super-sexy-foto/254801/",
+        "pubDate": "2026-12-26T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Camera da letto: i colori da evitare per dormire meglio e valorizzarne lo stile",
         "description": "Scopri quali colori possono trasformare la camera da letto in un ambiente rilassante o, al contrario, disturbare il sonno e rovinare lo stile di questa stanza.…",
@@ -345,27 +363,117 @@
         "image": "https://www.grazia.it/content/uploads/2026/12/00_DESKTOP_segno_CAPRICORNO.jpg",
         "cat": "Moda",
         "source": "Grazia"
-      },
-      {
-        "title": "Benefit Gloostick Brow Gel, per una tenuta estrema delle sopracciglia fino a 24 ore",
-        "description": "Si chiama Gloostick Brow Gel ed è la nuova proposta di Benefit per sollevare, modellare e fissare anche le sopracciglia più difficili. Insieme alla matita Preci…",
-        "link": "https://www.stylosophy.it/articolo/benefit-gloostick-brow-gel-per-una-tenuta-estrema-delle-sopracciglia-fino-a-24-ore/254766/",
-        "pubDate": "2026-12-21T16:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Oakley e Palace Skateboards insieme per una capsule collection dedicata alle festività 2026",
-        "description": "Oakley e Palace Skateboards insieme per una capsule collection dedicata alle festività 2026.…",
-        "link": "https://www.stylosophy.it/articolo/oakley-e-palace-skateboards-insieme-per-una-capsule-collection-dedicata-alle-festivita-2026/254762/",
-        "pubDate": "2026-12-21T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
       }
     ],
     "lifestyle": [
+      {
+        "title": "È morto Antonello Pilloni, l’uomo che ha rivoluzionato la cooperazione del vino in Sardegna",
+        "description": "Per quasi mezzo secolo alla guida della Cantina di Santadi, ha cambiato la storia del Carignano del Sulcis, dell'enologia sarda e del modello cooperativo…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/e-morto-antonello-pilloni/",
+        "pubDate": "2026-12-26T19:52:56+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Canederli: il comfort food che scalda l’anima",
+        "description": "Scopri come preparare pollo e canederli ricetta con brodo vellutato e impasto soffice. Guida completa con tecnica e varianti per cene invernali.…",
+        "link": "https://www.gustoblog.it/2026/12/26/pollo-canederli-ricetta/",
+        "pubDate": "2026-12-26T18:43:52+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Focaccia fatta in casa: le varianti facili che arrivano in tavola in tre ore",
+        "description": "Prepara focaccia fatta in casa in tre ore con ricetta base e varianti di topping. Impasto morbido, tecniche semplici e risultati professionali.…",
+        "link": "https://www.gustoblog.it/2026/12/26/focaccia-fatta-in-casa-varianti/",
+        "pubDate": "2026-12-26T18:23:11+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Oltrepò Pavese in lutto: è morto Pierangelo Boatti, anima di Monsupello",
+        "description": "Ha scritto una delle pagine più importanti della storia del metodo classico italiano. Il ricordo di un produttore fuori dagli schemi…",
+        "link": "https://www.gamberorosso.it/notizie/attualita/e-morto-pierangelo-boatti/",
+        "pubDate": "2026-12-26T18:14:47+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Passatelli in brodo: lo schiacciapatate è il segreto per farli perfetti a casa",
+        "description": "Scopri come preparare i passatelli in brodo ricetta con la tecnica dello schiacciapatate. Ingredienti, proporzioni e metodo tradizionale dell'Emilia-Romagna.…",
+        "link": "https://www.gustoblog.it/2026/12/26/passatelli-brodo-ricetta-schiacciapatate/",
+        "pubDate": "2026-12-26T18:01:03+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Tom yum con gamberi: la zuppa thai che arriva in tavola in 20 minuti",
+        "description": "Ricetta autentica di tom yum con gamberi: scopri come preparare la zuppa thai in 20 minuti con ingredienti reperibili e il perfetto equilibrio di sapori.…",
+        "link": "https://www.gustoblog.it/2026/12/26/tom-yum-gamberi-ricetta/",
+        "pubDate": "2026-12-26T17:42:57+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Il tiramisu di Iginio Massari: come ricreare il capolavoro del maestro pasticcere nella tua cucina",
+        "description": "La ricetta tiramisu di Iginio Massari svela i segreti del maestro pasticcere: temperature, proporzioni e tecnica per ricreare il classico italiano a casa con ri…",
+        "link": "https://www.gustoblog.it/2026/12/26/ricetta-tiramisu-iginio-massari/",
+        "pubDate": "2026-12-26T17:21:53+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Cenone di Capodanno vegetariano: piatti eleganti e sazianti senza carne né pesce",
+        "description": "Scopri come preparare un menu vegetariano di Capodanno elegante e sostanzioso per il 31 dicembre 2026, con antipasti, primi e dolci senza carne né pesce.…",
+        "link": "https://www.gustoblog.it/2026/12/26/menu-vegetariano-capodanno-ricette/",
+        "pubDate": "2026-12-26T16:43:09+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Brodo di ossa Freja: proteine e collagene naturale a tavola ogni giorno",
+        "description": "Il brodo di ossa è un ingrediente funzionale ricco di proteine e collagene naturale. Scopri come usarlo ogni giorno in cucina con Freja Bone Broth.…",
+        "link": "https://www.gustoblog.it/2026/12/26/brodo-ossa-freja-proteine-collagene/",
+        "pubDate": "2026-12-26T16:12:56+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Morto improvvisamente Pierangelo Boatti, anima di Monsupello",
+        "description": "Lutto nel mondo del vino italiano e in particolare in Oltrepò Pavese per la scomparsa improvvisa di Pierangelo Boatti, una delle anime di Monsupello, storica ca…",
+        "link": "https://www.winemag.it/morto-pierangelo-boatti-monsupello-oltrepo-pavese/",
+        "pubDate": "2026-12-26T15:43:30+00:00",
+        "image": "https://www.winemag.it/wp-content/uploads/2026/12/Scomparsa-improvvisa-di-Pierangelo-Boatti-erede-di-Carlo-e-alla-guida-della-storica-cantina-Monsupello-simbolo-del-Metodo-classico-2.jpg",
+        "cat": "Vino",
+        "source": "Wine Mag"
+      },
+      {
+        "title": "Non solo frittata e tegamino: le alternative gustose per cuocere le uova in meno di 10 minuti",
+        "description": "Le uova si possono preparare in pochi minuti anche strapazzate, in camicia o al microonde, scegliendo tecniche semplici e ingredienti già disponibili in cucina …",
+        "link": "https://www.gustoblog.it/2026/12/26/non-solo-frittata-e-tegamino-le-alternative-gustose-per-cuocere-le-uova-in-meno-di-10-minuti/",
+        "pubDate": "2026-12-26T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Cosa sono le angulas, i pesci della polemica di Marcos Llorente",
+        "description": "Il calciatore dell'Atlético Madrid le ha servite alla Vigilia e sui social è arrivata qualche critica. Sono anguille giovanissime, costano oltre 1.300 euro al c…",
+        "link": "https://www.dissapore.com/notizie/cosa-sono-le-angulas-i-pesci-della-polemica-di-marcos-llorente/",
+        "pubDate": "2026-12-26T14:11:00+00:00",
+        "image": "https://images.dissapore.com/wp-content/uploads/2026/12/angulas-scatoletta-scaled.jpg?width=660&amp;height=0&amp;quality=75",
+        "cat": "Cucina",
+        "source": "Dissapore"
+      },
       {
         "title": "Perché dovremmo smettere di mangiare il capitone, anche se di allevamento",
         "description": "Anguilla e capitone sono lo stesso animale, protagonista di un ciclo riproduttivo tanto straordinario quanto misterioso, che ha origine e fine nel Mar dei Sarga…",
@@ -389,78 +497,6 @@
         "description": "Scopri come funziona Fresh, il servizio di meal delivery pasti pronti consegnati freschi a casa. Analisi di qualità, varietà di menu e rapporto prezzo.…",
         "link": "https://www.gustoblog.it/2026/12/26/servizio-meal-delivery-pasti-pronti-fresh/",
         "pubDate": "2026-12-26T08:59:49+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Incubo farfalline nella pasta: come eliminarle definitivamente senza buttare via nulla",
-        "description": "Quando compaiono farfalline nella dispensa occorre controllare tutte le confezioni di alimenti secchi e scartare quelle che mostrano segni visibili di infestazi…",
-        "link": "https://www.gustoblog.it/2026/12/26/incubo-farfalline-nella-pasta-come-eliminarle-definitivamente-senza-buttare-via-nulla/",
-        "pubDate": "2026-12-26T07:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Crema Chantilly e creme per dolci: le ricette classiche che trasformano ogni dolce in creazione scenografica",
-        "description": "Scopri le creme per dolci ricette fondamentali della pasticceria: Chantilly, crema pasticcera e varianti. Tecniche, proporzioni e conservazione.…",
-        "link": "https://www.gustoblog.it/2026/12/25/creme-dolci-ricette-classiche/",
-        "pubDate": "2026-12-25T18:56:17+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "I cibi che gli editor non smettono di comprare: i migliori acquisti alimentari del 2026",
-        "description": "Scopri i migliori prodotti alimentari 2026 scelti da redattori e food writer: curry liofilizzati, gelati gourmet e ingredienti che tornano nel carrello ogni set…",
-        "link": "https://www.gustoblog.it/2026/12/25/migliori-prodotti-alimentari-2026/",
-        "pubDate": "2026-12-25T18:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Ordine in cucina a fine anno: cosa buttare e cosa donare per non sprecare",
-        "description": "Guida pratica per fare ordine negli armadi e frigorifero a fine anno: criteri di scadenza, cosa donare al banco alimentare e come ridurre lo spreco alimentare.…",
-        "link": "https://www.gustoblog.it/2026/12/25/ordine-cucina-fine-anno-buttare-donare/",
-        "pubDate": "2026-12-25T15:44:54+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Chi produce il panettone Le Grazie di Esselunga che sta facendo impazzire tutti per il suo gusto unico",
-        "description": "Il panettone basso della linea classica Le Grazie di Esselunga viene prodotto da Maina nello stabilimento di Fossano, in provincia di Cuneo in Piemonte secondo …",
-        "link": "https://www.gustoblog.it/2026/12/25/chi-produce-il-panettone-le-grazie-di-esselunga-che-sta-facendo-impazzire-tutti-per-il-suo-gusto-unico/",
-        "pubDate": "2026-12-25T15:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Pot roast e zuppe: i piatti che riscaldano la tavola in ogni stagione, da preparare oggi per domani",
-        "description": "Scopri come preparare ricette pot roast e zuppe che migliorano con il riposo. Tecniche di cottura lenta, consigli per la cena con ospiti e preparazione anticipa…",
-        "link": "https://www.gustoblog.it/2026/12/25/ricette-pot-roast-zuppe-riscaldano/",
-        "pubDate": "2026-12-25T14:40:04+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Dolci natalizi senza compromessi: 10 cheesecake decadenti e 29 ricette con pasta sfoglia per portare la festa in tavola",
-        "description": "Scopri dolci natalizi ricette facili e scenografiche: 10 cheesecake decadenti con sapori invernali e 29 ricette con pasta sfoglia dolce e salata per il tuo Nata…",
-        "link": "https://www.gustoblog.it/2026/12/25/dolci-natalizi-ricette-cheesecake-pasta-sfoglia/",
-        "pubDate": "2026-12-25T14:26:27+00:00",
-        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
-        "cat": "Food",
-        "source": "Gustoblog"
-      },
-      {
-        "title": "Natale in pizzeria: impasti veloci e topping a sorpresa per trasformare la cucina in un forno",
-        "description": "Scopri come preparare pizza fatta in casa a Natale con impasti pronti in 1-2 ore, topping natalizi e ricette per 4-6 persone. Un'alternativa conviviale alla tav…",
-        "link": "https://www.gustoblog.it/2026/12/25/pizza-fatta-casa-natale-impasti-veloci/",
-        "pubDate": "2026-12-25T14:13:05+00:00",
         "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
         "cat": "Food",
         "source": "Gustoblog"
@@ -506,42 +542,6 @@
         "description": "Il Parc de Champagne di Reims si prepara a ospitare la prima edizione di Champagne! Rendez-vous, in programma sabato 5 giugno. Per un giorno, il parco diventerà…",
         "link": "https://www.winemag.it/champagne-rendez-vous-il-parc-de-champagne-diventa-un-palcoscenico-a-cielo-aperto/",
         "pubDate": "2026-12-24T14:53:09+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "il rilancio di BrewDog sta funzionando?",
-        "description": "Quasi 600.000 sterline in undici giorni e ordini del Black Friday a +45%: la nuova proprietà parla di rimonta. I numeri sono buoni, ma per un vero rilancio del …",
-        "link": "https://www.dissapore.com/notizie/il-rilancio-di-brewdog-sta-funzionando/",
-        "pubDate": "2026-12-24T14:52:12+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2026/09/brewdog-lattine-scaled.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Il vostro caviale di Capodanno è cinese? Ecco come leggere la scatoletta",
-        "description": "Metà del caviale mondiale arriva dalla Cina, e una sola azienda ne fa quasi il 40%. L'origine si può scoprire anche quando nessuno la racconta, ma bisogna saper…",
-        "link": "https://www.dissapore.com/notizie/il-vostro-caviale-di-capodanno-e-cinese-ecco-come-leggere-la-scatoletta/",
-        "pubDate": "2026-12-24T11:59:34+00:00",
-        "image": "https://images.dissapore.com/wp-content/uploads/2017/10/caviale-cinese.jpg?width=660&amp;height=0&amp;quality=75",
-        "cat": "Cucina",
-        "source": "Dissapore"
-      },
-      {
-        "title": "Capodanno al Principe Forte dei Marmi: il cenone firmato dallo chef Valentino Cassanelli",
-        "description": "Il Principe Forte dei Marmi celebra l’arrivo del nuovo anno con una proposta che unisce alta cucina, musica dal vivo e ospitalità. Protagonista della notte di S…",
-        "link": "https://www.winemag.it/capodanno-al-principe-forte-dei-marmi-il-cenone-firmato-dallo-chef-valentino-cassanelli/",
-        "pubDate": "2026-12-24T05:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
-        "cat": "Vino",
-        "source": "Wine Mag"
-      },
-      {
-        "title": "Per entrare nell’Unione europea, la Moldova sfodera… Sei spumanti",
-        "description": "Sei spumanti per entrare nell&#8217;Unione europea. La Moldova affida al vino una parte della propria diplomazia internazionale, celebrando l&#8217;apertura dei…",
-        "link": "https://www.winemag.it/moldova-spumanti-adesione-unione-europea/",
-        "pubDate": "2026-12-24T00:30:00+00:00",
         "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=200&q=70",
         "cat": "Vino",
         "source": "Wine Mag"
