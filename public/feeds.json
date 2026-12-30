@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-30T13:45:17.872958+00:00",
+  "generated": "2026-12-30T23:19:15.302986+00:00",
   "feeds": {
     "offerte": [
+      {
+        "title": "Gli attrezzi che abbiamo amato in cucina: la selezione di dicembre di Gustoblog",
+        "description": "Gli attrezzi cucina che hanno conquistato i redattori di Gustoblog a dicembre: bilancia per caffè, mix pancake, bicchieri da vino e set KBBQ.…",
+        "link": "https://www.gustoblog.it/2026/12/30/attrezzi-cucina-selezione-dicembre/",
+        "pubDate": "2026-12-30T22:21:24+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Nove trulli tra le campagne del Salento e un ristorante che cucina ciò che coltiva",
+        "description": "Ad Alliste le sorelle Erminia e Sabrina accolgono gli ospiti in una tenuta agricola dove gran parte degli ingredienti arriva direttamente dai campi di proprietà…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/erminia-cucina-agricola-alliste-salento/",
+        "pubDate": "2026-12-30T15:31:15+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "I Borghi della Toscana più visitati e apprezzati dai Turisti nel 2026",
+        "description": "Dalla Val d'Orcia alla Maremma, passando per le colline del Chianti, ecco cinque borghi toscani da mettere in agenda nel 2027 tra centri storici, tradizioni loc…",
+        "link": "https://www.stylosophy.it/articolo/i-borghi-della-toscana-piu-visitati-e-apprezzati-dai-turisti-nel-2026/254843/",
+        "pubDate": "2026-12-30T15:31:05+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Spumante ancora caldo? Il modo più veloce per raffreddarlo prima di mezzanotte",
+        "description": "Acqua, ghiaccio e sale possono raffreddare rapidamente lo spumante prima del brindisi. Ecco come preparare il bagno freddo e controllare la temperatura in pochi…",
+        "link": "https://www.gustoblog.it/2026/12/30/spumante-ancora-caldo-il-modo-piu-veloce-per-raffreddarlo-prima-di-mezzanotte/",
+        "pubDate": "2026-12-30T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Jennifer Lopez punta su un look sparkling per le Feste 2026 FOTO",
+        "description": "Anche per le feste 2026 Jennifer Lopez non ha deluso le aspettative sfoggiando un look ad hoc per l&#8217;occasione, scintillante e super glamour. Qui di seguit…",
+        "link": "https://www.stylosophy.it/articolo/jennifer-lopez-punta-su-un-look-sparkling-per-le-feste-2026-foto/254839/",
+        "pubDate": "2026-12-30T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Marito abruzzese e moglie coreana aprono a Pescara il primo ristorante coreano della regione",
+        "description": "Ha Jung Kim e Andrea Caldora hanno aperto Kose, dove preparano ravioli coreani con maiale nero abruzzese e pallotte cacio e ova con acqua di kimchi…",
+        "link": "https://www.gamberorosso.it/notizie/senza-categoria/a-pescara-ce-un-ristorante-coreano-che-cucina-con-il-maiale-nero-abruzzese/",
+        "pubDate": "2026-12-30T13:48:36+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
       {
         "title": "A Napoli hanno fatto il funerale alla mozzarella",
         "description": "Bara, banda e corone fino a piazza del Plebiscito: gli allevatori bufalini chiedono di essere pagati di più. Vediamo quali sono le richieste e le proposte per u…",
@@ -127,63 +181,27 @@
         "image": "https://images.dissapore.com/wp-content/uploads/2026/03/secchio-dellumido.jpg?width=660&amp;height=0&amp;quality=75",
         "cat": "Food",
         "source": "Dissapore"
-      },
-      {
-        "title": "Nell’entroterra ligure c’è una trattoria dove i primi costano al massimo 12 euro e i secondi 14",
-        "description": "Dai mandilli al pesto alla trippa accomodata, fino alle tomaxelle, gli involtini di carne ormai rari nei menu delle trattorie liguri. Un indirizzo dove si mangi…",
-        "link": "https://www.gamberorosso.it/notizie/ristoranti/caccia-ca-bugge-trattoria-campo-ligure/",
-        "pubDate": "2026-12-30T09:46:12+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Gli italiani riscoprono il pranzo fuori porta: in due anni le gite gastronomiche sono quasi triplicate",
-        "description": "Le escursioni gastronomiche in giornata sono passate da 518mila a quasi 1,5 milioni. Quanto spendono gli italiani e quali esperienze preferiscono…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/turismo-enogastronomico-italia-gite-fuori-porta-ristoranti/",
-        "pubDate": "2026-12-30T09:35:57+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il pomodoro coltivato senza acqua che racconta una Sicilia capace di adattarsi alla crisi climatica",
-        "description": "Paesaggi d’Italia sbarca in Sicilia alla scoperta delle Madonie: tra innovazioni agroalimentari e biodiversità ecco come nasce una nuova agricoltura sostenibile…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/publiredazionale-il-pomodoro-coltivato-senza-acqua-che-racconta-una-sicilia-capace-di-adattarsi-alla-crisi-climatica/",
-        "pubDate": "2026-12-30T09:30:23+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Da imprenditore edile a vignaiolo: a 82 anni produce 5mila bottiglie nel Cilento",
-        "description": "Giuseppe Di Pace ha piantato un ettaro e mezzo di Primitivo sulle colline di Acciaroli. Oggi produce due vini da 25 euro e sogna di aprire un agriturismo…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/giuseppe-di-pace-primitivo-cilento-catacascia/",
-        "pubDate": "2026-12-30T09:16:12+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il piatto friulano di formaggio e patate nato dagli scarti e le 4 osterie dove mangiarlo",
-        "description": "Croccante o morbido, accompagnato dalla polenta, il frico è uno dei simboli della cucina friulana. Quattro indirizzi tra Udine, i Colli Orientali e la Carnia…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/miglior-frico-udine-friuli-osterie/",
-        "pubDate": "2026-12-30T09:08:37+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Li criticavano perché facevano la pizza croccante, oggi hanno 400 coperti e aprono a Napoli",
-        "description": "Partiti senza esperienza, i fratelli De Maria hanno conquistato i Tre Spicchi con impasti croccanti e un modello di lavoro che garantisce due giorni liberi a se…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/i-vesuviani-napoli-pizza-croccante-fratelli-de-maria/",
-        "pubDate": "2026-12-30T09:08:17+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
       }
     ],
     "moda": [
+      {
+        "title": "I Borghi della Toscana più visitati e apprezzati dai Turisti nel 2026",
+        "description": "Dalla Val d'Orcia alla Maremma, passando per le colline del Chianti, ecco cinque borghi toscani da mettere in agenda nel 2027 tra centri storici, tradizioni loc…",
+        "link": "https://www.stylosophy.it/articolo/i-borghi-della-toscana-piu-visitati-e-apprezzati-dai-turisti-nel-2026/254843/",
+        "pubDate": "2026-12-30T15:31:05+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
+      {
+        "title": "Jennifer Lopez punta su un look sparkling per le Feste 2026 FOTO",
+        "description": "Anche per le feste 2026 Jennifer Lopez non ha deluso le aspettative sfoggiando un look ad hoc per l&#8217;occasione, scintillante e super glamour. Qui di seguit…",
+        "link": "https://www.stylosophy.it/articolo/jennifer-lopez-punta-su-un-look-sparkling-per-le-feste-2026-foto/254839/",
+        "pubDate": "2026-12-30T14:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
+        "cat": "Moda",
+        "source": "Stylosophy"
+      },
       {
         "title": "Settimana bianca, non partire senza questi 6 alleati beauty: la tua pelle ti ringrazierà!",
         "description": "Freddo, vento, sole e sbalzi di temperatura mettono alla prova la pelle durante le vacanze sulla neve. Ecco i prodotti da mettere in valigia per proteggerla, id…",
@@ -338,24 +356,6 @@
         "source": "Stylosophy"
       },
       {
-        "title": "La skincare a Natale è Gourmand: trattamenti per la pelle, dolci come un abbraccio",
-        "description": "A Natale la skincare gourmand conquista per i suoi profumi dolci e rassicuranti, perfetti per rendere la routine più piacevole e rassicurante. Creme e trattamen…",
-        "link": "https://www.stylosophy.it/articolo/skincare-natale-gourmand-trattamenti-per-la-pelle-dolci/244750/",
-        "pubDate": "2026-12-24T15:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
-        "title": "Chiara Nasti vola a Dubai per Natale: gli scatti in bikini!",
-        "description": "Natale è ufficialmente alle porte! Da stasera (per molti) e poi il 25 e il 26, si apriranno le danze tra pranzi, cene, brindisi, festeggiamenti e tanti bei rega…",
-        "link": "https://www.stylosophy.it/articolo/chiara-nasti-vola-a-dubai-per-natale-gli-scatti-in-bikini/254795/",
-        "pubDate": "2026-12-24T14:00:00+00:00",
-        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=200&q=70",
-        "cat": "Moda",
-        "source": "Stylosophy"
-      },
-      {
         "title": "A Livigno l’inverno è tutto da ballare: GUESS porta la musica ad alta quota",
         "description": "Non solo sci, discese adrenaliniche e panorami da cartolina. La montagna è sempre più una destinazione lifestyle, un luogo in cui moda, musica, design e intratt…",
         "link": "https://www.grazia.it/moda/news-moda/livigno-inverno-ballare-guess-1023464",
@@ -366,6 +366,42 @@
       }
     ],
     "lifestyle": [
+      {
+        "title": "Gli attrezzi che abbiamo amato in cucina: la selezione di dicembre di Gustoblog",
+        "description": "Gli attrezzi cucina che hanno conquistato i redattori di Gustoblog a dicembre: bilancia per caffè, mix pancake, bicchieri da vino e set KBBQ.…",
+        "link": "https://www.gustoblog.it/2026/12/30/attrezzi-cucina-selezione-dicembre/",
+        "pubDate": "2026-12-30T22:21:24+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Nove trulli tra le campagne del Salento e un ristorante che cucina ciò che coltiva",
+        "description": "Ad Alliste le sorelle Erminia e Sabrina accolgono gli ospiti in una tenuta agricola dove gran parte degli ingredienti arriva direttamente dai campi di proprietà…",
+        "link": "https://www.gamberorosso.it/notizie/ristoranti/erminia-cucina-agricola-alliste-salento/",
+        "pubDate": "2026-12-30T15:31:15+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
+      {
+        "title": "Spumante ancora caldo? Il modo più veloce per raffreddarlo prima di mezzanotte",
+        "description": "Acqua, ghiaccio e sale possono raffreddare rapidamente lo spumante prima del brindisi. Ecco come preparare il bagno freddo e controllare la temperatura in pochi…",
+        "link": "https://www.gustoblog.it/2026/12/30/spumante-ancora-caldo-il-modo-piu-veloce-per-raffreddarlo-prima-di-mezzanotte/",
+        "pubDate": "2026-12-30T15:00:00+00:00",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&q=70",
+        "cat": "Food",
+        "source": "Gustoblog"
+      },
+      {
+        "title": "Marito abruzzese e moglie coreana aprono a Pescara il primo ristorante coreano della regione",
+        "description": "Ha Jung Kim e Andrea Caldora hanno aperto Kose, dove preparano ravioli coreani con maiale nero abruzzese e pallotte cacio e ova con acqua di kimchi…",
+        "link": "https://www.gamberorosso.it/notizie/senza-categoria/a-pescara-ce-un-ristorante-coreano-che-cucina-con-il-maiale-nero-abruzzese/",
+        "pubDate": "2026-12-30T13:48:36+00:00",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
+        "cat": "Food",
+        "source": "Gambero Rosso"
+      },
       {
         "title": "A Napoli hanno fatto il funerale alla mozzarella",
         "description": "Bara, banda e corone fino a piazza del Plebiscito: gli allevatori bufalini chiedono di essere pagati di più. Vediamo quali sono le richieste e le proposte per u…",
@@ -506,42 +542,6 @@
         "description": "Le escursioni gastronomiche in giornata sono passate da 518mila a quasi 1,5 milioni. Quanto spendono gli italiani e quali esperienze preferiscono…",
         "link": "https://www.gamberorosso.it/notizie/attualita/turismo-enogastronomico-italia-gite-fuori-porta-ristoranti/",
         "pubDate": "2026-12-30T09:35:57+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il pomodoro coltivato senza acqua che racconta una Sicilia capace di adattarsi alla crisi climatica",
-        "description": "Paesaggi d’Italia sbarca in Sicilia alla scoperta delle Madonie: tra innovazioni agroalimentari e biodiversità ecco come nasce una nuova agricoltura sostenibile…",
-        "link": "https://www.gamberorosso.it/notizie/attualita/publiredazionale-il-pomodoro-coltivato-senza-acqua-che-racconta-una-sicilia-capace-di-adattarsi-alla-crisi-climatica/",
-        "pubDate": "2026-12-30T09:30:23+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Da imprenditore edile a vignaiolo: a 82 anni produce 5mila bottiglie nel Cilento",
-        "description": "Giuseppe Di Pace ha piantato un ettaro e mezzo di Primitivo sulle colline di Acciaroli. Oggi produce due vini da 25 euro e sogna di aprire un agriturismo…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/storie/giuseppe-di-pace-primitivo-cilento-catacascia/",
-        "pubDate": "2026-12-30T09:16:12+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Il piatto friulano di formaggio e patate nato dagli scarti e le 4 osterie dove mangiarlo",
-        "description": "Croccante o morbido, accompagnato dalla polenta, il frico è uno dei simboli della cucina friulana. Quattro indirizzi tra Udine, i Colli Orientali e la Carnia…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/miniguide/miglior-frico-udine-friuli-osterie/",
-        "pubDate": "2026-12-30T09:08:37+00:00",
-        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
-        "cat": "Food",
-        "source": "Gambero Rosso"
-      },
-      {
-        "title": "Li criticavano perché facevano la pizza croccante, oggi hanno 400 coperti e aprono a Napoli",
-        "description": "Partiti senza esperienza, i fratelli De Maria hanno conquistato i Tre Spicchi con impasti croccanti e un modello di lavoro che garantisce due giorni liberi a se…",
-        "link": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/i-vesuviani-napoli-pizza-croccante-fratelli-de-maria/",
-        "pubDate": "2026-12-30T09:08:17+00:00",
         "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200&q=70",
         "cat": "Food",
         "source": "Gambero Rosso"
